@@ -450,7 +450,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
                 <select
                   value={lengthUnit}
                   onChange={(e) => setLengthUnit(e.target.value as 'm' | 'ft')}
-                  className="w-28 rounded-xl border border-line bg-canvas px-2.5 py-2.5 text-xs font-bold text-ink focus:border-accent focus:outline-none"
+                  className="w-36 shrink-0 rounded-xl border border-line bg-canvas px-3 py-2.5 text-xs font-bold text-ink focus:border-accent focus:outline-none"
                 >
                   <option value="m">{dict.calculatorPage.unitM}</option>
                   <option value="ft">{dict.calculatorPage.unitFt}</option>

@@ -69,7 +69,11 @@ export function HomeClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.08 }}
-              className="mt-5 font-display text-5xl font-bold uppercase leading-[0.98] tracking-tight text-white sm:text-6xl md:text-7xl lg:text-[5.25rem]"
+              className={`mt-5 font-display text-5xl font-bold uppercase tracking-tight text-white sm:text-6xl md:text-7xl lg:text-[5.25rem] ${
+                lang === 'hi'
+                  ? 'space-y-2 leading-[1.3] sm:leading-[1.28]'
+                  : 'leading-[0.98]'
+              }`}
             >
               <span className="block">{dict.home.heroTitleLine1}</span>
               <span className="block text-[#FF7A2F]">{dict.home.heroTitleLine2}</span>

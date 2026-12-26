@@ -47,6 +47,28 @@ html[lang='hi'] body {
   line-height: 1.65;
 }
 
+/* Give Devanagari matras generous vertical clearance on all display headings */
+html[lang='hi'] h1.font-display,
+html[lang='hi'] h2.font-display,
+html[lang='hi'] h3.font-display {
+  line-height: 1.28 !important;
+}
+
+/* Consistent inset chevron across every <select> dropdown in Light & Dark modes */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-repeat: no-repeat;
+  background-size: 1rem 1rem;
+  background-position: right 0.75rem center;
+  padding-right: 2.35rem !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23505A6B' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+.dark select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239CA6B8' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
 .blueprint-grid {
   background-size: 40px 40px;
   background-image:

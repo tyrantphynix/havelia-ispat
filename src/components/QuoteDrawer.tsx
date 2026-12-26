@@ -203,7 +203,7 @@ export function QuoteDrawer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                           <select
                             value={item.unit}
                             onChange={(e) => updateUnit(item.id, e.target.value as QuoteUnit)}
-                            className="rounded-lg border border-line bg-surface px-2.5 py-1.5 text-sm font-medium text-ink focus:border-accent focus:outline-none"
+                            className="min-w-[104px] rounded-lg border border-line bg-surface px-3 py-1.5 text-sm font-medium text-ink focus:border-accent focus:outline-none"
                           >
                             {QUOTE_UNITS.map((u) => (
                               <option key={u} value={u}>
