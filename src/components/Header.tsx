@@ -143,8 +143,11 @@ export function Header({ lang, dict }: HeaderProps) {
                 {item.label}
                 {active && (
                   <motion.span
-                    layoutId="nav-active-pill"
-                    className="absolute inset-x-3 bottom-0.5 h-0.5 rounded-full bg-accent"
+                    key={item.href}
+                    initial={{ scaleX: 0, opacity: 0 }}
+                    animate={{ scaleX: 1, opacity: 1 }}
+                    transition={{ duration: 0.2, ease: 'easeOut' }}
+                    className="absolute inset-x-3 bottom-0.5 h-0.5 origin-center rounded-full bg-accent"
                   />
                 )}
               </Link>

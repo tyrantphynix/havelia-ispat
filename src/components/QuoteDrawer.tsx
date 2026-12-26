@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
@@ -19,6 +19,43 @@ import { useQuoteCart } from '@/context/QuoteCartContext';
 import { QUOTE_UNITS, type QuoteUnit } from '@/lib/data';
 import { buildRfqMessage, buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
+
+function CartQtyInput({
+  value,
+  onChange,
+}: {
+  value: number;
+  onChange: (qty: number) => void;
+}) {
+  const [text, setText] = useState(String(value));
+
+  useEffect(() => {
+    setText(String(value));
+  }, [value]);
+
+  return (
+    <input
+      type="number"
+      min={0.1}
+      step="any"
+      inputMode="decimal"
+      value={text}
+      onChange={(e) => {
+        const raw = e.target.value;
+        setText(raw);
+        const n = parseFloat(raw);
+        if (Number.isFinite(n) && n > 0) onChange(n);
+      }}
+      onBlur={() => {
+        const n = parseFloat(text);
+        if (!Number.isFinite(n) || n <= 0) {
+          setText(String(value));
+        }
+      }}
+      className="w-16 bg-transparent text-center text-sm font-semibold text-ink focus:outline-none"
+    />
+  );
+}
 
 export function QuoteDrawer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
   const {
@@ -181,13 +218,9 @@ export function QuoteDrawer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                             >
                               <Minus className="h-3.5 w-3.5" />
                             </button>
-                            <input
-                              type="number"
-                              min={0.1}
-                              step="any"
+                            <CartQtyInput
                               value={item.quantity}
-                              onChange={(e) => updateQty(item.id, parseFloat(e.target.value))}
-                              className="w-16 bg-transparent text-center text-sm font-semibold text-ink focus:outline-none"
+                              onChange={(q) => updateQty(item.id, q)}
                             />
                             <button
                               type="button"

@@ -36,9 +36,14 @@ export function ProductDetailClient({
   dict: Dictionary;
 }) {
   const { addItem, openDrawer } = useQuoteCart();
-  const [qty, setQty] = useState(1);
+  const [qtyInput, setQtyInput] = useState('1');
   const [unit, setUnit] = useState<QuoteUnit>(product.defaultUnit);
   const [added, setAdded] = useState(false);
+
+  const parsedQty = (() => {
+    const n = parseFloat(qtyInput);
+    return Number.isFinite(n) && n > 0 ? n : 1;
+  })();
 
   const categoryLabel =
     dict.categories[product.category as keyof typeof dict.categories] || product.category;
@@ -49,7 +54,7 @@ export function ProductDetailClient({
       slug: product.slug,
       name: product.name.en,
       nameHi: product.name.hi,
-      quantity: qty > 0 ? qty : 1,
+      quantity: parsedQty,
       unit,
     });
     setAdded(true);
@@ -62,7 +67,7 @@ export function ProductDetailClient({
       items: [
         {
           name: product.name[lang],
-          quantity: qty > 0 ? qty : 1,
+          quantity: parsedQty,
           unit,
         },
       ],
@@ -114,8 +119,13 @@ export function ProductDetailClient({
                     type="number"
                     min={0.1}
                     step="any"
-                    value={qty}
-                    onChange={(e) => setQty(parseFloat(e.target.value) || 1)}
+                    inputMode="decimal"
+                    value={qtyInput}
+                    onChange={(e) => setQtyInput(e.target.value)}
+                    onBlur={() => {
+                      const n = parseFloat(qtyInput);
+                      if (!Number.isFinite(n) || n <= 0) setQtyInput('1');
+                    }}
                     className="w-full rounded-xl border border-line bg-canvas px-3 py-2.5 text-sm font-semibold text-ink focus:border-accent focus:outline-none"
                   />
                 </div>

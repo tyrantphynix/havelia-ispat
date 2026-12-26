@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import {
   Calculator,
@@ -58,6 +58,8 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
   const [channelId, setChannelId] = useState<string>(CHANNEL_SECTIONS[1].id);
 
   const [schedule, setSchedule] = useState<ScheduleRow[]>([]);
+  const [highlightSchedule, setHighlightSchedule] = useState(false);
+  const scheduleRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const tParam = searchParams.get('tab') as CalcTab | null;
@@ -179,6 +181,11 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
         totalKg: result.totalKg,
       },
     ]);
+    setHighlightSchedule(true);
+    setTimeout(() => {
+      scheduleRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+    setTimeout(() => setHighlightSchedule(false), 1600);
   };
 
   const removeRow = (id: string) => {
@@ -523,7 +530,14 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
       </div>
 
       {/* Multi-row Schedule */}
-      <div className="mt-10 rounded-2xl border border-line bg-surface p-6">
+      <div
+        ref={scheduleRef}
+        className={`mt-10 scroll-mt-28 rounded-2xl border bg-surface p-6 transition-all duration-300 ${
+          highlightSchedule
+            ? 'border-accent ring-2 ring-accent/40'
+            : 'border-line'
+        }`}
+      >
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 className="font-display text-2xl font-bold uppercase text-ink">
             {dict.calculatorPage.scheduleTitle}
