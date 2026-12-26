@@ -2,7 +2,7 @@
   {
     "slug": "tmt-steel-bars",
     "category": "steel-tmt",
-    "image": "/images/project-infra.jpg",
+    "image": "/images/tmt-bars.jpg",
     "featured": true,
     "defaultUnit": "MT",
     "calculatorType": "tmt",
@@ -64,7 +64,7 @@
   {
     "slug": "pipes-tubes",
     "category": "pipes",
-    "image": "/images/warehouse-hub.jpg",
+    "image": "/images/pipes-tubes.jpg",
     "featured": true,
     "defaultUnit": "MT",
     "calculatorType": "pipe",
@@ -157,7 +157,7 @@
   {
     "slug": "colour-roofing-sheets",
     "category": "roofing",
-    "image": "/images/steel-coils.jpg",
+    "image": "/images/roofing-sheets.jpg",
     "featured": true,
     "defaultUnit": "Sheets",
     "calculatorType": "plate",
@@ -188,7 +188,7 @@
   {
     "slug": "profile-sheets",
     "category": "roofing",
-    "image": "/images/warehouse-hub.jpg",
+    "image": "/images/roofing-sheets.jpg",
     "featured": false,
     "defaultUnit": "Sheets",
     "calculatorType": "plate",
