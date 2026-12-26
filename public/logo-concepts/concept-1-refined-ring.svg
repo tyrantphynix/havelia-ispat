@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="64" fill="#0E1522"/>
+  <!-- Concept 1: Precision Forged Ring (Direct refined evolution of current logo) -->
+  <circle cx="256" cy="256" r="172" fill="none" stroke="#F46A16" stroke-width="32"/>
+  <circle cx="256" cy="256" r="142" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+  <!-- Clean architectural break notch in outer ring -->
+  <line x1="358" y1="358" x2="410" y2="410" stroke="#0E1522" stroke-width="16"/>
+  <!-- Razor-sharp Devanagari 'ह' -->
+  <text
+    x="256"
+    y="328"
+    text-anchor="middle"
+    font-family="'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Devanagari Sangam MN', sans-serif"
+    font-size="258"
+    font-weight="700"
+    fill="#FFFFFF"
+  >ह</text>
+</svg>

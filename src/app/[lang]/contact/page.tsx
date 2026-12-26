@@ -1,0 +1,53 @@
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { PageHeader } from '@/components/MotionPrimitives';
+import { ContactClient } from '@/components/ContactClient';
+import { company } from '@/lib/data';
+import { getDictionary, isValidLang } from '@/lib/i18n';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  if (!isValidLang(lang)) return {};
+  return {
+    title:
+      lang === 'hi'
+        ? 'संपर्क करें व कोटेशन लें — एमईटी सिटी व गुरुग्राम'
+        : 'Contact & Request a Quote — Reliance MET City & Gurugram',
+    description:
+      lang === 'hi'
+        ? 'रिलायंस एमईटी सिटी (झज्जर) और गुरुग्राम शाखा का पता, फ़ोन नंबर और ऑनलाइन कोटेशन अनुरोध।'
+        : 'Get live steel, TMT, roofing & cement quotes from Havelia Ispat branches in Reliance MET City (Jhajjar) and Gurugram.',
+    alternates: {
+      canonical: `${company.domain}/${lang}/contact/`,
+      languages: { en: `${company.domain}/en/contact/`, hi: `${company.domain}/hi/contact/` },
+    },
+  };
+}
+
+export default async function ContactPage({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  if (!isValidLang(lang)) notFound();
+  const dict = getDictionary(lang);
+
+  return (
+    <>
+      <PageHeader
+        eyebrow={dict.contactPage.eyebrow}
+        title={dict.contactPage.title}
+        subtitle={dict.contactPage.subtitle}
+      />
+      <section className="bg-canvas">
+        <ContactClient lang={lang} dict={dict} />
+      </section>
+    </>
+  );
+}
+

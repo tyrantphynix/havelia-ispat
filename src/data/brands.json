@@ -1,0 +1,227 @@
+[
+  {
+    "id": "jindal-steel-power",
+    "name": "Jindal Steel & Power",
+    "shortCode": "JSP",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#C4551A",
+    "logoSrc": "/images/brands/jindal-steel-power.png",
+    "summary": {
+      "en": "Structural beams, rails, plates, and high-strength TMT steel bars.",
+      "hi": "स्ट्रक्चरल बीम, प्लेट और हाई-स्ट्रेंथ टीएमटी स्टील बार।"
+    },
+    "productSlugs": ["tmt-steel-bars", "steel-sections-angles", "structural-channels", "steel-plates-sheets"]
+  },
+  {
+    "id": "jsw",
+    "name": "JSW Steel",
+    "shortCode": "JSW",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#1E5AA8",
+    "logoSrc": "/images/brands/jsw.png",
+    "summary": {
+      "en": "Hot-rolled & cold-rolled coils, sheets, colour roofing, and TMT bars.",
+      "hi": "एचआर/सीआर कॉइल, शीट्स, कलर रूफिंग और टीएमटी बार।"
+    },
+    "productSlugs": ["steel-coils", "steel-plates-sheets", "colour-roofing-sheets", "tmt-steel-bars", "chequered-plates"]
+  },
+  {
+    "id": "sail",
+    "name": "SAIL",
+    "shortCode": "SAIL",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#1B4A82",
+    "logoSrc": "/images/brands/sail.png",
+    "summary": {
+      "en": "Trusted government-enterprise structural steel, plates, channels, and angles.",
+      "hi": "विश्वसनीय स्ट्रक्चरल स्टील, प्लेट, चैनल और एंगल।"
+    },
+    "productSlugs": ["steel-sections-angles", "structural-channels", "steel-plates-sheets", "chequered-plates", "tmt-steel-bars"]
+  },
+  {
+    "id": "rathi",
+    "name": "Rathi Steel",
+    "shortCode": "RATHI",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#B32B2B",
+    "logoSrc": "/images/brands/rathi.png",
+    "summary": {
+      "en": "Precision TMT bars and rebars known across North India for consistency.",
+      "hi": "उत्तर भारत में प्रसिद्ध उच्च गुणवत्ता वाले टीएमटी सरिया।"
+    },
+    "productSlugs": ["tmt-steel-bars", "steel-stock-sections"]
+  },
+  {
+    "id": "maithan-steel",
+    "name": "Maithan Steel",
+    "shortCode": "MAITHAN",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#C93326",
+    "logoSrc": "/images/brands/maithan-steel.png",
+    "summary": {
+      "en": "High-ductility TMT reinforcement steel for residential and industrial RCC works.",
+      "hi": "रेजिडेंशियल और इंडस्ट्रियल आरसीसी निर्माण के लिए डक्टाइल टीएमटी बार।"
+    },
+    "productSlugs": ["tmt-steel-bars"]
+  },
+  {
+    "id": "tata-tiscon",
+    "name": "Tata Tiscon",
+    "shortCode": "TISCON",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#1F5D99",
+    "logoSrc": "/images/brands/tata-tiscon.png",
+    "summary": {
+      "en": "Super-ductile TMT rebars engineered for seismic resilience and superior bond strength.",
+      "hi": "भूकंप-रोधी और बेहतर ग्रिप वाले सुपर डक्टाइल टीएमटी सरिया।"
+    },
+    "productSlugs": ["tmt-steel-bars"]
+  },
+  {
+    "id": "jindal-hissar",
+    "name": "Jindal Hissar",
+    "shortCode": "JINDAL",
+    "group": "pipes-structural",
+    "origin": "India",
+    "accent": "#CC2929",
+    "logoSrc": "/images/brands/jindal-hissar.png",
+    "summary": {
+      "en": "Renowned mild steel, galvanized pipes, and industrial tubular sections.",
+      "hi": "प्रसिद्ध एमएस, जीआई पाइप और इंडस्ट्रियल ट्यूबलर सेक्शन।"
+    },
+    "productSlugs": ["pipes-tubes", "steel-stock-sections"]
+  },
+  {
+    "id": "apl-apollo",
+    "name": "APL Apollo",
+    "shortCode": "APOLLO",
+    "group": "pipes-structural",
+    "origin": "India",
+    "accent": "#0C9AB3",
+    "logoSrc": "/images/brands/apl-apollo.png",
+    "summary": {
+      "en": "Structural steel tubes (SHS/RHS/CHS) and pre-galvanized pipes for PEB & fabrication.",
+      "hi": "पीईबी और फैब्रिकेशन के लिए एसएचएस/आरएचएस/सीएचएस पाइप और ट्यूब।"
+    },
+    "productSlugs": ["pipes-tubes", "profile-sheets", "metal-roofing-sheets"]
+  },
+  {
+    "id": "tata-structura",
+    "name": "Tata Structura",
+    "shortCode": "STRUCTURA",
+    "group": "pipes-structural",
+    "origin": "India",
+    "accent": "#2E4A7D",
+    "logoSrc": "/images/brands/tata-structura.png",
+    "summary": {
+      "en": "High-yield hollow structural sections built for warehouses, canopies, and modern sheds.",
+      "hi": "गोदाम, कैनोपी और आधुनिक शेड के लिए उच्च-क्षमता वाले हॉलो सेक्शन।"
+    },
+    "productSlugs": ["pipes-tubes", "steel-sections-angles", "structural-channels"]
+  },
+  {
+    "id": "ultratech",
+    "name": "UltraTech Cement",
+    "shortCode": "ULTRATECH",
+    "group": "cement",
+    "origin": "India",
+    "accent": "#C98D00",
+    "logoSrc": "/images/brands/ultratech.png",
+    "summary": {
+      "en": "India's flagship OPC/PPC cement for structural concreting, plaster, and industrial floors.",
+      "hi": "स्ट्रक्चरल कंक्रीट, प्लास्टर और इंडस्ट्रियल फ्लोरिंग के लिए प्रमुख सीमेंट।"
+    },
+    "productSlugs": ["cement-building-materials", "waterproofing-solutions"]
+  },
+  {
+    "id": "ambuja-cement",
+    "name": "Ambuja Cement",
+    "shortCode": "AMBUJA",
+    "group": "cement",
+    "origin": "India",
+    "accent": "#D48400",
+    "logoSrc": "/images/brands/ambuja-cement.png",
+    "summary": {
+      "en": "High compressive strength cement designed for durable foundations and slabs.",
+      "hi": "मजबूत नींव और स्लैब के लिए उच्च क्षमता वाला सीमेंट।"
+    },
+    "productSlugs": ["cement-building-materials"]
+  },
+  {
+    "id": "jk-lakshmi",
+    "name": "JK Lakshmi Cement",
+    "shortCode": "JK LAKSHMI",
+    "group": "cement",
+    "origin": "India",
+    "accent": "#A61E22",
+    "logoSrc": "/images/brands/jk-lakshmi.png",
+    "summary": {
+      "en": "Reliable OPC and PPC grades trusted for consistent setting and finish quality.",
+      "hi": "निरंतर सेटिंग और उत्कृष्ट फिनिश के लिए भरोसेमंद ओपीसी/पीपीसी सीमेंट।"
+    },
+    "productSlugs": ["cement-building-materials"]
+  },
+  {
+    "id": "jk-super-strong",
+    "name": "JK Super Strong",
+    "shortCode": "JK SUPER",
+    "group": "cement",
+    "origin": "India",
+    "accent": "#C41E22",
+    "logoSrc": "/images/brands/jk-super-strong.png",
+    "summary": {
+      "en": "High-early-strength cement suited for rapid commercial and heavy civil work.",
+      "hi": "तेज कमर्शियल और हेवी सिविल निर्माण के लिए हाई-स्ट्रेंथ सीमेंट।"
+    },
+    "productSlugs": ["cement-building-materials"]
+  },
+  {
+    "id": "jsw-cement",
+    "name": "JSW Cement",
+    "shortCode": "JSW CEM",
+    "group": "cement",
+    "origin": "India",
+    "accent": "#1B569D",
+    "logoSrc": "/images/brands/jsw-cement.png",
+    "summary": {
+      "en": "Eco-efficient green slag cement engineered for long-term corrosion resistance.",
+      "hi": "दीर्घकालिक मजबूती और जंग-रोधी क्षमता के लिए ग्रीन स्लैग सीमेंट।"
+    },
+    "productSlugs": ["cement-building-materials"]
+  },
+  {
+    "id": "dr-fixit",
+    "name": "Dr. Fixit",
+    "shortCode": "DR. FIXIT",
+    "group": "waterproofing",
+    "origin": "India",
+    "accent": "#1B65B0",
+    "logoSrc": "/images/brands/dr-fixit.png",
+    "summary": {
+      "en": "Complete waterproofing coatings, damp-proof compounds, and concrete admixtures.",
+      "hi": "संपूर्ण वॉटरप्रूफिंग कोटिंग, डैम्प-प्रूफ और कंक्रीट एडमिक्सचर।"
+    },
+    "productSlugs": ["waterproofing-solutions"]
+  },
+  {
+    "id": "fosroc",
+    "name": "Fosroc",
+    "shortCode": "FOSROC",
+    "group": "waterproofing",
+    "origin": "India",
+    "accent": "#C62828",
+    "logoSrc": "/images/brands/fosroc.png",
+    "summary": {
+      "en": "Industrial construction chemicals, non-shrink grouts, sealants, and repair mortars.",
+      "hi": "इंडस्ट्रियल कंस्ट्रक्शन केमिकल, ग्राउट, सीलेंट और रिपेयर मोर्टार।"
+    },
+    "productSlugs": ["waterproofing-solutions"]
+  }
+]
+

@@ -1,0 +1,273 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "brands": "Brands",
+    "calculator": "Calculator",
+    "projects": "Gallery",
+    "downloads": "Downloads",
+    "contact": "Contact",
+    "quoteCart": "Quote List",
+    "getQuote": "Get a Quote"
+  },
+  "common": {
+    "callNow": "Call Now",
+    "callDirector": "Call Director",
+    "callSales": "Call Sales",
+    "whatsapp": "WhatsApp",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "viewSpecs": "View Specs",
+    "addToQuote": "Add to Quote",
+    "addedToQuote": "Added to List",
+    "requestQuote": "Request Quote",
+    "openMap": "Open in Google Maps",
+    "downloadPdf": "Download PDF",
+    "sendWhatsApp": "Send on WhatsApp",
+    "backToProducts": "Back to Products",
+    "since": "Since",
+    "all": "All",
+    "searchPlaceholder": "Search TMT bars, pipes, roofing, cement...",
+    "noResults": "No matching products found. Try clearing filters.",
+    "clearFilters": "Clear Filters",
+    "indicativeNote": "Specifications shown are standard industry references. Confirm exact grades, sizes, and mill test certificates with our sales desk."
+  },
+  "categories": {
+    "all": "All Products",
+    "steel-tmt": "Steel & TMT",
+    "structural": "Structural Steel",
+    "pipes": "Pipes & Tubes",
+    "plates-coils": "Plates & Coils",
+    "roofing": "Roofing Sheets",
+    "hardware": "Fasteners & Wire",
+    "cement": "Cement",
+    "waterproofing": "Waterproofing"
+  },
+  "brandGroups": {
+    "all": "All Brands",
+    "steel-tmt": "Steel & TMT Bars",
+    "pipes-structural": "Pipes & Structural Tubes",
+    "cement": "Cement Brands",
+    "waterproofing": "Waterproofing & Chemicals"
+  },
+  "projectCategories": {
+    "all": "All",
+    "industrial": "Industrial & Warehouses",
+    "commercial": "Commercial & Infra",
+    "residential": "Residential",
+    "bulk-supply": "Bulk Material Supply"
+  },
+  "home": {
+    "eyebrow": "Reliance MET City, Jhajjar & Gurugram • Since 1999",
+    "heroTitleLine1": "BUILD STRONG.",
+    "heroTitleLine2": "BUILD WITH TRUST.",
+    "heroSubtitle": "Authorized multi-brand stockist for TMT steel bars, structural sections, hollow pipes, HR/CR plates, coils, colour roofing sheets, cement, and waterproofing — powering factories, warehouses, and homes across Delhi-NCR.",
+    "ctaPrimary": "Explore Product Catalog",
+    "ctaSecondary": "Steel Weight Calculator",
+    "ctaQuote": "Request Bulk Quote",
+    "heroBadge1": "16+ Authorized Brands",
+    "heroBadge2": "2 Strategic NCR Hubs",
+    "heroBadge3": "Fast Site Dispatch",
+    "brandsEyebrow": "Authorized Partner Brands",
+    "brandsTitle": "Direct From India's Most Trusted Manufacturers",
+    "brandsSubtitle": "Genuine, mill-certified steel, cement, and construction chemical brands stocked under one roof.",
+    "categoriesEyebrow": "Our Product Portfolio",
+    "categoriesTitle": "Complete Steel & Building Material Solutions",
+    "categoriesSubtitle": "From heavy industrial PEB warehouses to residential RCC slabs — order mixed loads from a single dependable supplier.",
+    "featuredTitle": "High-Demand Yard Inventory",
+    "calcBannerEyebrow": "Interactive Engineering Tool",
+    "calcBannerTitle": "Estimate Steel Weight & Tonnage in 10 Seconds",
+    "calcBannerText": "Calculate nominal weight for TMT bars, MS plates, pipes, tubes, flats, angles, and channels — then add the estimate straight to your quote list or send it on WhatsApp.",
+    "calcBannerCta": "Open Steel Calculator",
+    "whyEyebrow": "Why Builders Choose Us",
+    "whyTitle": "Built For Serious Procurement & Reliable Site Delivery",
+    "whyItems": [
+      {
+        "title": "100% Genuine Branded Stock",
+        "desc": "Direct sourcing across 16+ top manufacturers including Tata, JSW, Jindal, SAIL, APL Apollo, UltraTech & Dr. Fixit."
+      },
+      {
+        "title": "Dual-Hub NCR Logistics",
+        "desc": "Rapid dispatches from both our new Reliance MET City (Jhajjar) hub and our established Gurugram center."
+      },
+      {
+        "title": "Mixed-Load Convenience",
+        "desc": "Combine TMT bars, structural steel, roofing, fasteners, cement, and waterproofing in one coordinated GST invoice."
+      },
+      {
+        "title": "Transparent Pricing & Support",
+        "desc": "Quick live-rate quotes from our director and sales desk — serving both bulk industrial projects and individual builders."
+      }
+    ],
+    "locationsEyebrow": "Two Strategic Locations",
+    "locationsTitle": "Closer To Your Project Site",
+    "locationsSubtitle": "Faster turnaround and lower freight across Reliance MET City, Jhajjar, Farukhnagar, Gurugram, and Delhi-NCR.",
+    "projectsEyebrow": "Supply Showcase",
+    "projectsTitle": "Powering Industrial, Commercial & Residential Builds",
+    "finalCtaEyebrow": "Ready To Order?",
+    "finalCtaTitle": "Get Today's Live Steel & Cement Quotation",
+    "finalCtaText": "Build your material list in minutes or speak directly with our team for project pricing and dispatch timelines."
+  },
+  "about": {
+    "eyebrow": "About Havelia Ispat",
+    "title": "Over Two Decades of Dependable Construction Supply",
+    "subtitle": "Havelia Ispat Trading Private Limited has served industrial developers, warehouse contractors, fabricators, and homeowners across Delhi-NCR since 1999.",
+    "storyTitle": "Built On Trust, Stock Depth & Timely Dispatch",
+    "storyP1": "What began as a focused building-material business in Gurugram has grown into a trusted multi-brand steel and infrastructure supply partner serving factories, PEB warehouses, logistics parks, commercial towers, and residential developments.",
+    "storyP2": "With the launch of our dedicated branch inside Reliance MET City, Jhajjar, we now bring our 16+ brand portfolio and ready steel-yard stock even closer to one of North India's fastest-growing industrial corridors.",
+    "timelineTitle": "Our Journey",
+    "timeline": [
+      {
+        "year": "1999",
+        "title": "Foundation in Gurugram",
+        "desc": "Started supplying quality steel, TMT bars, and cement to contractors and local builders across Gurugram."
+      },
+      {
+        "year": "2010s",
+        "title": "Multi-Brand Portfolio Expansion",
+        "desc": "Expanded into structural steel, hollow tubes, HR/CR plates, roofing sheets, fasteners, and waterproofing chemicals."
+      },
+      {
+        "year": "Growth",
+        "title": "Serving Industrial NCR",
+        "desc": "Trusted supply partner for warehouses, godowns, factories, fabricators, and commercial RCC projects."
+      },
+      {
+        "year": "Now",
+        "title": "New Reliance MET City Hub",
+        "desc": "Opened Sector 7B, Reliance MET City (Jhajjar) branch for rapid industrial dispatch alongside our Gurugram hub."
+      }
+    ],
+    "teamEyebrow": "Direct Leadership Access",
+    "teamTitle": "Speak Directly With Our Decision Makers",
+    "teamSubtitle": "No call-center delays — get live rates, stock confirmation, and dispatch scheduling straight from our team.",
+    "industriesTitle": "Industries & Buyers We Serve",
+    "industries": [
+      "PEB Warehouses & Godowns",
+      "Manufacturing Factories & Plants",
+      "Logistics Parks & Cold Stores",
+      "Civil & RCC Contractors",
+      "Steel Fabricators & OEMs",
+      "Independent Homes & Villas"
+    ]
+  },
+  "productsPage": {
+    "eyebrow": "Product Catalog",
+    "title": "Steel, Structural, Roofing & Construction Materials",
+    "subtitle": "Browse all 16 core product lines. Filter by category or authorized brand, inspect reference specs, and add items to your combined Quote List.",
+    "brandFilterLabel": "Filter by Brand",
+    "allBrands": "All Brands",
+    "showingCount": "Showing {count} product lines",
+    "availableBrands": "Available Brands",
+    "referenceSpecs": "Reference Specifications",
+    "keyApplications": "Typical Applications",
+    "quantity": "Quantity",
+    "unit": "Unit",
+    "needWeightCalc": "Not sure about tonnage? Estimate weight in our Steel Calculator.",
+    "relatedProducts": "Related Materials"
+  },
+  "brandsPage": {
+    "eyebrow": "Authorized Portfolio",
+    "title": "16+ Trusted Manufacturing Partners",
+    "subtitle": "Every order is backed by genuine, mill-certified materials from India's most respected steel, pipe, cement, and construction chemical brands. Click any brand to view matching products.",
+    "viewProducts": "View Matching Products",
+    "logoSwapNote": "Official brand marks displayed as supplied for identification. Higher-resolution SVG/PNG files can be replaced anytime inside public/images/brands/."
+  },
+  "calculatorPage": {
+    "eyebrow": "Interactive Tool",
+    "title": "Steel Weight & Tonnage Calculator",
+    "subtitle": "Quickly estimate approximate steel weights using standard engineering density (7,850 kg/m³) and IS nominal formulas. Add multiple items to build a material schedule and request a live quote.",
+    "tabTmt": "TMT / Round Bar",
+    "tabPlate": "Plate / Sheet",
+    "tabPipe": "Round Pipe (CHS)",
+    "tabTube": "Square / Rect Tube",
+    "tabFlat": "Flat / Square Bar",
+    "tabAngle": "Angle (ISA)",
+    "tabChannel": "Channel (ISMC)",
+    "diameter": "Diameter (mm)",
+    "outerDiameter": "Outer Diameter OD (mm)",
+    "width": "Width (mm)",
+    "height": "Height (mm)",
+    "thickness": "Thickness (mm)",
+    "length": "Length per Piece",
+    "pieces": "Quantity (Pieces)",
+    "standardSection": "Standard Section",
+    "unitM": "Meters (m)",
+    "unitFt": "Feet (ft)",
+    "unitWeight": "Weight / Meter",
+    "perPiece": "Weight / Piece",
+    "totalWeight": "Calculated Weight",
+    "addRow": "Add to Estimate Table",
+    "scheduleTitle": "Your Estimate Schedule",
+    "emptySchedule": "No items added yet. Use the calculator to add steel sections and see your combined tonnage.",
+    "totalKg": "Total Weight (kg)",
+    "totalMt": "Total Tonnage (MT)",
+    "addAllToCart": "Add Schedule to Quote List",
+    "sendEstimateWa": "Send Estimate on WhatsApp",
+    "clearSchedule": "Clear Table",
+    "disclaimer": "Weights shown are theoretical estimates based on standard mild steel density (7.85 g/cm³) and nominal IS section tables. Actual rolling weights carry standard mill tolerances."
+  },
+  "projectsPage": {
+    "eyebrow": "Supply Gallery",
+    "title": "Representative Projects & Yard Supplies",
+    "subtitle": "Explore the industrial, commercial, residential, and bulk material categories supplied by Havelia Ispat across NCR.",
+    "clickToExpand": "Click any image to view larger",
+    "close": "Close",
+    "noteBanner": "Gallery uses curated industrial visuals until final site photographs are uploaded. Swap files easily inside public/images/ or src/data/projects.json."
+  },
+  "downloadsPage": {
+    "eyebrow": "Downloads & Brochures",
+    "title": "Company Profiles & Product Reference Flyers",
+    "subtitle": "Download clean, shareable PDFs for your procurement team, architects, or WhatsApp inquiries. Replace with final print-designed catalogues anytime inside public/downloads/.",
+    "downloadNote": "Need a custom quotation sheet or brand mill test certificate (MTC)? Reach out directly to our sales desk."
+  },
+  "contactPage": {
+    "eyebrow": "Contact & Request a Quote",
+    "title": "Two Strategic Hubs. Direct Response.",
+    "subtitle": "Visit our Reliance MET City (Jhajjar) or Gurugram branch, call our team directly, or submit your material list for today's live quote.",
+    "formTitle": "Request a Quotation (RFQ)",
+    "formSubtitle": "Your Quote List items are attached automatically. Submit via email or send straight to WhatsApp.",
+    "preferredBranch": "Preferred Dispatch Branch",
+    "name": "Full Name",
+    "company": "Company / Firm Name (Optional)",
+    "phone": "Phone / WhatsApp Number",
+    "email": "Email Address (Optional)",
+    "deliveryLocation": "Delivery Site Location",
+    "message": "Material Requirements / Notes",
+    "messagePlaceholder": "Share sizes, brands, approximate tonnage, and expected delivery date...",
+    "attachedItems": "Attached Quote List Items",
+    "noAttached": "No items in Quote List yet — browse products or type your requirements below.",
+    "submitEmail": "Send Inquiry via Email",
+    "submitWhatsApp": "Send Inquiry on WhatsApp",
+    "submitting": "Sending...",
+    "successTitle": "Inquiry Sent Successfully!",
+    "successBody": "Thank you. Our sales desk will contact you shortly. For urgent rates, tap WhatsApp or call us directly.",
+    "unconfiguredNote": "Email endpoint is ready to connect (add NEXT_PUBLIC_FORM_ENDPOINT for Web3Forms/Formspree). Meanwhile, WhatsApp sends your full formatted RFQ immediately.",
+    "validationError": "Please enter your name and a valid phone number."
+  },
+  "quoteDrawer": {
+    "title": "Your Quote List (RFQ)",
+    "subtitle": "Combine steel, roofing, cement & hardware for 1 quick quote",
+    "emptyTitle": "Your quote list is empty",
+    "emptyDesc": "Add products from the Catalog or estimates from the Steel Calculator to request combined pricing.",
+    "browseProducts": "Browse Products",
+    "openCalc": "Open Steel Calculator",
+    "notes": "Project / Delivery Note (optional)",
+    "notesPlaceholder": "e.g., Delivery at Sector 7B MET City within 3 days",
+    "sendWhatsApp": "Send Combined RFQ on WhatsApp",
+    "proceedForm": "Proceed to Contact Form",
+    "clear": "Clear All",
+    "remove": "Remove",
+    "items": "items"
+  },
+  "footer": {
+    "aboutText": "Authorized multi-brand stockist and supplier of steel, TMT bars, structural sections, hollow pipes, plates, coils, roofing sheets, cement, and waterproofing chemicals across Gurugram, Reliance MET City, and Delhi-NCR since 1999.",
+    "quickLinks": "Quick Links",
+    "locations": "Our Branches",
+    "directContact": "Direct Contact",
+    "rights": "All rights reserved.",
+    "domainPending": "Planned website: haveliaispat.com"
+  }
+}
+

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "company-profile",
+    "category": {
+      "en": "Company Profile",
+      "hi": "कंपनी प्रोफाइल"
+    },
+    "title": {
+      "en": "Havelia Ispat — Company Overview & Brand Portfolio",
+      "hi": "हवेलिया इस्पात — कंपनी परिचय व ब्रांड पोर्टफोलियो"
+    },
+    "description": {
+      "en": "Complete overview of our 16 authorized partner brands, core product categories, Reliance MET City & Gurugram branch details, and direct sales contacts.",
+      "hi": "हमारे 16 ब्रांड साझेदारों, मुख्य उत्पाद श्रेणियों, रिलायंस एमईटी सिटी व गुरुग्राम शाखाओं और संपर्क विवरण की संपूर्ण जानकारी।"
+    },
+    "pages": "Starter PDF",
+    "file": "/downloads/havelia-ispat-company-profile.pdf",
+    "fileSize": "Starter Edition"
+  },
+  {
+    "id": "steel-structural-sheet",
+    "category": {
+      "en": "Category Flyer",
+      "hi": "कैटेगरी फ़्लायर"
+    },
+    "title": {
+      "en": "Structural Steel, Pipes, Plates & Coils Reference",
+      "hi": "स्ट्रक्चरल स्टील, पाइप, प्लेट व कॉइल विवरण"
+    },
+    "description": {
+      "en": "Quick WhatsApp-friendly reference covering MS angles, channels, SHS/RHS/CHS pipes, HR/CR plates, chequered plates, and standard sizes.",
+      "hi": "एमएस एंगल, चैनल, SHS/RHS/CHS पाइप, HR/CR प्लेट, चेकर्ड प्लेट और मानक साइज़ का संक्षिप्त विवरण।"
+    },
+    "pages": "Starter PDF",
+    "file": "/downloads/havelia-ispat-structural-steel-guide.pdf",
+    "fileSize": "Starter Edition"
+  },
+  {
+    "id": "tmt-cement-sheet",
+    "category": {
+      "en": "Category Flyer",
+      "hi": "कैटेगरी फ़्लायर"
+    },
+    "title": {
+      "en": "TMT Steel Bars, Cement & Waterproofing Guide",
+      "hi": "टीएमटी सरिया, सीमेंट व वॉटरप्रूफिंग गाइड"
+    },
+    "description": {
+      "en": "Quick reference covering Fe 500D/550D TMT brands, standard weight per meter chart, OPC/PPC cement lines, and Dr. Fixit / Fosroc solutions.",
+      "hi": "Fe 500D/550D टीएमटी ब्रांड, प्रति मीटर वज़न चार्ट, OPC/PPC सीमेंट और डॉ. फिक्सिट / फॉसरोक समाधान।"
+    },
+    "pages": "Starter PDF",
+    "file": "/downloads/havelia-ispat-tmt-cement-guide.pdf",
+    "fileSize": "Starter Edition"
+  },
+  {
+    "id": "roofing-hardware-sheet",
+    "category": {
+      "en": "Category Flyer",
+      "hi": "कैटेगरी फ़्लायर"
+    },
+    "title": {
+      "en": "Roofing Sheets, Fasteners & Wire Reference",
+      "hi": "रूफिंग शीट्स, फास्टनर व वायर विवरण"
+    },
+    "description": {
+      "en": "Compact sheet for industrial shed builders covering PPGI/PPGL roofing sheets, decking profiles, self-drilling screws, wire mesh, and binding wire.",
+      "hi": "इंडस्ट्रियल शेड निर्माताओं के लिए PPGI/PPGL रूफिंग शीट्स, डेकिंग प्रोफाइल, सेल्फ-ड्रिलिंग स्क्रू, वायर मेश और बाइंडिंग वायर।"
+    },
+    "pages": "Starter PDF",
+    "file": "/downloads/havelia-ispat-roofing-hardware-guide.pdf",
+    "fileSize": "Starter Edition"
+  }
+]
+

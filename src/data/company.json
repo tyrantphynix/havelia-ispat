@@ -1,0 +1,111 @@
+{
+  "_comment": "Edit company contact details, founding year, domain, and team info here — changes update the entire site automatically.",
+  "legalName": "Havelia Ispat Trading Private Limited",
+  "shortName": {
+    "en": "Havelia Ispat",
+    "hi": "हवेलिया इस्पात"
+  },
+  "tagline": {
+    "en": "Build Strong. Build With Trust.",
+    "hi": "मजबूत निर्माण। अटूट विश्वास।"
+  },
+  "foundedYear": 1999,
+  "domain": "https://haveliaispat.com",
+  "email": "haveliaispat@gmail.com",
+  "primaryPhone": "+919310155100",
+  "primaryPhoneDisplay": "+91 93101 55100",
+  "whatsappNumber": "919310155100",
+  "salesWhatsAppNumber": "919817959238",
+  "gstNumber": "",
+  "hours": {
+    "en": "Mon – Sat: 9:00 AM – 7:00 PM",
+    "hi": "सोमवार – शनिवार: सुबह 9:00 – शाम 7:00 बजे"
+  },
+  "sundayHours": {
+    "en": "Sunday: Closed (Prior appointment for bulk dispatch)",
+    "hi": "रविवार: बंद (बल्क डिस्पैच केवल पूर्व सूचना पर)"
+  },
+  "contacts": [
+    {
+      "id": "munish-garg",
+      "name": "Munish Garg",
+      "nameHi": "मुनीश गर्ग",
+      "initials": "MG",
+      "role": {
+        "en": "Director",
+        "hi": "निदेशक (Director)"
+      },
+      "phone": "+919310155100",
+      "phoneDisplay": "+91 93101 55100",
+      "whatsapp": "919310155100",
+      "bio": {
+        "en": "Leading Havelia Ispat's growth since 1999 across Gurugram and Reliance MET City with a focus on genuine branded steel, transparent pricing, and dependable bulk supply.",
+        "hi": "1999 से गुरुग्राम और रिलायंस एमईटी सिटी में असली ब्रांडेड स्टील, पारदर्शी मूल्य निर्धारण और भरोसेमंद बल्क सप्लाई के साथ हवेलिया इस्पात का नेतृत्व।"
+      }
+    },
+    {
+      "id": "ankit-suhag",
+      "name": "Ankit Suhag",
+      "nameHi": "अंकित सुहाग",
+      "initials": "AS",
+      "role": {
+        "en": "Sales Manager",
+        "hi": "सेल्स मैनेजर (Sales Manager)"
+      },
+      "phone": "+919817959238",
+      "phoneDisplay": "+91 98179 59238",
+      "whatsapp": "919817959238",
+      "bio": {
+        "en": "Handling project quotations, contractor requirements, material scheduling, and rapid site dispatches across Jhajjar, MET City, and Delhi-NCR.",
+        "hi": "झज्जर, एमईटी सिटी और दिल्ली-एनसीआर में प्रोजेक्ट कोटेशन, कॉन्ट्रैक्टर आवश्यकताएँ, मटेरियल शेड्यूलिंग और त्वरित साइट डिस्पैच का संचालन।"
+      }
+    }
+  ],
+  "stats": [
+    {
+      "value": "25+",
+      "label": {
+        "en": "Years of Industry Trust",
+        "hi": "वर्षों का औद्योगिक विश्वास"
+      },
+      "sub": {
+        "en": "Serving since 1999",
+        "hi": "1999 से निरंतर सेवा"
+      }
+    },
+    {
+      "value": "16+",
+      "label": {
+        "en": "Authorized Leading Brands",
+        "hi": "प्रमुख ब्रांड साझेदार"
+      },
+      "sub": {
+        "en": "Steel, Cement & Waterproofing",
+        "hi": "स्टील, सीमेंट व वॉटरप्रूफिंग"
+      }
+    },
+    {
+      "value": "16",
+      "label": {
+        "en": "Core Product Lines",
+        "hi": "मुख्य उत्पाद श्रेणियाँ"
+      },
+      "sub": {
+        "en": "Ready yard inventory",
+        "hi": "तैयार यार्ड स्टॉक"
+      }
+    },
+    {
+      "value": "2",
+      "label": {
+        "en": "Strategic NCR Hubs",
+        "hi": "प्रमुख एनसीआर केंद्र"
+      },
+      "sub": {
+        "en": "Reliance MET City & Gurugram",
+        "hi": "रिलायंस एमईटी सिटी व गुरुग्राम"
+      }
+    }
+  ]
+}
+

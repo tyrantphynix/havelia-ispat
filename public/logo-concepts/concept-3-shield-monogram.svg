@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="64" fill="#F6F6F3"/>
+  <!-- Concept 3: Architectural Shield (Ideal for light bills, letterheads, helmets & signage) -->
+  <path d="M 106 84 L 406 84 L 406 290 C 406 366 336 418 256 448 C 176 418 106 366 106 290 Z" fill="#111C2D"/>
+  <path d="M 126 104 L 386 104 L 386 284 C 386 348 326 394 256 420 C 186 394 126 348 126 284 Z" fill="none" stroke="#E8611A" stroke-width="9"/>
+  <!-- Razor-sharp Devanagari 'ह' in white -->
+  <text
+    x="256"
+    y="304"
+    text-anchor="middle"
+    font-family="'Kohinoor Devanagari', 'Noto Sans Devanagari', 'Devanagari Sangam MN', sans-serif"
+    font-size="228"
+    font-weight="700"
+    fill="#FFFFFF"
+  >ह</text>
+  <!-- Crisp foundation accent bar -->
+  <rect x="206" y="346" width="100" height="10" rx="3" fill="#F46A16"/>
+</svg>

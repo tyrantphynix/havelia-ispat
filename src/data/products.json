@@ -1,0 +1,498 @@
+[
+  {
+    "slug": "tmt-steel-bars",
+    "category": "steel-tmt",
+    "image": "/images/project-infra.jpg",
+    "featured": true,
+    "defaultUnit": "MT",
+    "calculatorType": "tmt",
+    "name": {
+      "en": "TMT Steel Bars",
+      "hi": "टीएमटी स्टील बार (सरिया)"
+    },
+    "shortDescription": {
+      "en": "High-strength earthquake-resistant TMT reinforcement bars for RCC slabs, columns, beams, and heavy foundations.",
+      "hi": "आरसीसी स्लैब, कॉलम, बीम और मजबूत नींव के लिए हाई-स्ट्रेंथ भूकंप-रोधी टीएमटी सरिया।"
+    },
+    "description": {
+      "en": "We supply genuine mill-certified Thermo-Mechanically Treated (TMT) reinforcement bars from India's most trusted steelmakers. Engineered for superior bendability, weldability, and concrete bond strength, available in ready bundles for residential builds through large industrial RCC floors and warehouses at Reliance MET City and Gurugram.",
+      "hi": "हम देश के प्रमुख स्टील निर्माताओं से असली मिल-सर्टिफाइड टीएमटी सरिया उपलब्ध कराते हैं। उत्कृष्ट मुड़ने की क्षमता, वेल्डिंग और कंक्रीट पकड़ के साथ ये घर निर्माण से लेकर बड़े इंडस्ट्रियल गोदामों और फैक्ट्रियों तक के लिए तैयार बंडलों में उपलब्ध हैं।"
+    },
+    "brands": ["tata-tiscon", "jindal-steel-power", "jsw", "sail", "rathi", "maithan-steel"],
+    "specs": [
+      { "label": { "en": "Grades", "hi": "ग्रेड" }, "value": "Fe 500D / Fe 550D / Fe 600" },
+      { "label": { "en": "Standard Diameters", "hi": "व्यास (साइज़)" }, "value": "8 mm, 10 mm, 12 mm, 16 mm, 20 mm, 25 mm, 32 mm" },
+      { "label": { "en": "Standard Length", "hi": "मानक लंबाई" }, "value": "12 m (40 ft)" },
+      { "label": { "en": "Reference Standard", "hi": "मानक (IS कोड)" }, "value": "IS 1786 (Indicative)" }
+    ],
+    "applications": {
+      "en": ["Factory foundations & plinth beams", "Multi-storey RCC frames & slabs", "Industrial flooring & machine beds", "Independent homes & villas"],
+      "hi": ["फैक्ट्री नींव व प्लिंथ बीम", "बहुमंजिला आरसीसी ढांचा व स्लैब", "इंडस्ट्रियल फ्लोरिंग व मशीन बेड", "मकान व विला निर्माण"]
+    }
+  },
+  {
+    "slug": "steel-sections-angles",
+    "category": "structural",
+    "image": "/images/structural-steel.jpg",
+    "featured": true,
+    "defaultUnit": "MT",
+    "calculatorType": "angle",
+    "name": {
+      "en": "Steel Sections & Angles",
+      "hi": "स्टील सेक्शन व एंगल"
+    },
+    "shortDescription": {
+      "en": "Equal & unequal mild steel angles, joists, I-beams, and structural sections for trusses, towers, and PEB fabrication.",
+      "hi": "ट्रस, टावर और पीईबी फैब्रिकेशन के लिए इक्वल व अनइक्वल एमएस एंगल, आई-बीम और स्ट्रक्चरल सेक्शन।"
+    },
+    "description": {
+      "en": "Ready yard stock of hot-rolled structural steel sections including MS equal/unequal angles (ISA), I-beams (ISMB), H-beams, and universal columns designed for industrial sheds, mezzanines, crane girders, and structural framing.",
+      "hi": "इंडस्ट्रियल शेड, मेज़ानाइन, क्रेन गर्डर और स्ट्रक्चरल फ्रेमिंग के लिए हॉट-रोल्ड एमएस एंगल (ISA), आई-बीम (ISMB), एच-बीम और यूनिवर्सल कॉलम का तैयार स्टॉक।"
+    },
+    "brands": ["jindal-steel-power", "sail", "tata-structura"],
+    "specs": [
+      { "label": { "en": "Profiles", "hi": "प्रोफाइल" }, "value": "Equal / Unequal Angles, ISMB, NPB, WPB" },
+      { "label": { "en": "Angle Sizes", "hi": "एंगल साइज़" }, "value": "25×25×3 mm to 150×150×16 mm" },
+      { "label": { "en": "Material Grade", "hi": "मटेरियल ग्रेड" }, "value": "E250 / E350 (IS 2062)" },
+      { "label": { "en": "Standard Length", "hi": "लंबाई" }, "value": "6 m / 12 m" }
+    ],
+    "applications": {
+      "en": ["PEB warehouse trusses & columns", "Fabricated racks & platforms", "Transmission towers & bracing", "Staircases & industrial supports"],
+      "hi": ["पीईबी गोदाम ट्रस व कॉलम", "फैब्रिकेटेड रैक व प्लेटफॉर्म", "टावर व स्ट्रक्चरल ब्रेसिंग", "सीढ़ियां व इंडस्ट्रियल सपोर्ट"]
+    }
+  },
+  {
+    "slug": "pipes-tubes",
+    "category": "pipes",
+    "image": "/images/warehouse-hub.jpg",
+    "featured": true,
+    "defaultUnit": "MT",
+    "calculatorType": "pipe",
+    "name": {
+      "en": "Pipes & Tubes",
+      "hi": "पाइप व ट्यूब (MS / GI / SHS / RHS)"
+    },
+    "shortDescription": {
+      "en": "Round, square (SHS), and rectangular (RHS) structural hollow sections in black MS and pre-galvanized finishes.",
+      "hi": "ब्लैक एमएस और प्री-गैल्वनाइज्ड फिनिश में राउंड, स्क्वायर (SHS) और रेक्टेंगुलर (RHS) स्ट्रक्चरल पाइप व ट्यूब।"
+    },
+    "description": {
+      "en": "Comprehensive inventory of structural hollow sections, ERW black pipes, and GI pipes sourced from APL Apollo, Tata Structura, and Jindal Hissar — delivering high strength-to-weight efficiency for modern roofing trusses, gates, solar structures, and warehouse framing.",
+      "hi": "एपीएल अपोलो, टाटा स्ट्रक्चरा और जिंदल हिसार से प्राप्त स्ट्रक्चरल हॉलो सेक्शन, ईआरडब्ल्यू ब्लैक पाइप और जीआई पाइप — आधुनिक रूफिंग ट्रस, गेट, सोलर स्ट्रक्चर और गोदाम फ्रेमिंग के लिए सर्वोत्तम।"
+    },
+    "brands": ["apl-apollo", "tata-structura", "jindal-hissar"],
+    "specs": [
+      { "label": { "en": "Types", "hi": "प्रकार" }, "value": "CHS (Round), SHS (Square), RHS (Rectangular), GI / MS ERW" },
+      { "label": { "en": "Wall Thickness", "hi": "मोटाई" }, "value": "1.2 mm to 8.0 mm (Indicative)" },
+      { "label": { "en": "Standard Length", "hi": "लंबाई" }, "value": "6 m (Custom lengths on order)" },
+      { "label": { "en": "Reference Standard", "hi": "मानक (IS कोड)" }, "value": "IS 4923 / IS 1239 / IS 1161" }
+    ],
+    "applications": {
+      "en": ["Industrial shed purlins & columns", "Fire-fighting & utility pipelines", "Canopies, solar mounting & gates", "Scaffolding & fabrication work"],
+      "hi": ["इंडस्ट्रियल शेड पर्लिन व कॉलम", "फायर-फाइटिंग व यूटिलिटी पाइपलाइन", "कैनोपी, सोलर माउंटिंग व गेट", "स्कैफोल्डिंग व फैब्रिकेशन"]
+    }
+  },
+  {
+    "slug": "structural-channels",
+    "category": "structural",
+    "image": "/images/structural-channels.jpg",
+    "featured": true,
+    "defaultUnit": "MT",
+    "calculatorType": "channel",
+    "name": {
+      "en": "Structural Channels",
+      "hi": "स्ट्रक्चरल चैनल (ISMC / C & Z)"
+    },
+    "shortDescription": {
+      "en": "Hot-rolled MS C-channels (ISMC) and cold-formed purlins engineered for industrial sheds, cranes, and mezzanine decks.",
+      "hi": "इंडस्ट्रियल शेड, क्रेन और मेज़ानाइन डेक के लिए हॉट-रोल्ड एमएस चैनल (ISMC) और पर्लिन।"
+    },
+    "description": {
+      "en": "Precision-rolled steel channels supporting high bending loads with clean straightness and dimensional uniformity. Ideal for industrial building purlins, machinery base frames, truck body fabrication, and structural supports.",
+      "hi": "उच्च लोड सहने क्षमता और एकसमान आकार वाले स्टील चैनल। इंडस्ट्रियल बिल्डिंग पर्लिन, मशीन बेस फ्रेम, ट्रक बॉडी फैब्रिकेशन और स्ट्रक्चरल सपोर्ट के लिए उपयुक्त।"
+    },
+    "brands": ["sail", "jindal-steel-power", "tata-structura"],
+    "specs": [
+      { "label": { "en": "Standard Sections", "hi": "सेक्शन" }, "value": "ISMC 75, 100, 125, 150, 200, 250, 300" },
+      { "label": { "en": "Material Grade", "hi": "ग्रेड" }, "value": "IS 2062 E250 / E350" },
+      { "label": { "en": "Standard Length", "hi": "लंबाई" }, "value": "6 m / 12 m" },
+      { "label": { "en": "Finish", "hi": "फिनिश" }, "value": "Hot-Rolled / Pre-Galvanized options" }
+    ],
+    "applications": {
+      "en": ["Mezzanine & crane girder framing", "Roof & wall purlin systems", "Vehicle chassis & trailers", "Heavy equipment skids"],
+      "hi": ["मेज़ानाइन व क्रेन गर्डर फ्रेमिंग", "छत व दीवार पर्लिन सिस्टम", "वाहन चेसिस व ट्रेलर", "भारी मशीनरी स्किड"]
+    }
+  },
+  {
+    "slug": "steel-stock-sections",
+    "category": "structural",
+    "image": "/images/warehouse-hub.jpg",
+    "featured": false,
+    "defaultUnit": "MT",
+    "calculatorType": "flat",
+    "name": {
+      "en": "Steel Stock & Flat Sections",
+      "hi": "स्टील स्टॉक, फ्लैट व बार सेक्शन"
+    },
+    "shortDescription": {
+      "en": "Assorted MS flats, square bars, round bars, and general fabrication steel ready for immediate yard dispatch.",
+      "hi": "तत्काल डिस्पैच के लिए तैयार एमएस फ्लैट, स्क्वायर बार, राउंड बार और फैब्रिकेशन स्टील स्टॉक।"
+    },
+    "description": {
+      "en": "One-stop mixed-load steel supply for fabricators, engineering workshops, and maintenance teams needing flats, bright/MS round bars, square bars, and assorted structural sections without waiting on multiple vendors.",
+      "hi": "फैब्रिकेटर्स, इंजीनियरिंग वर्कशॉप और मेंटेनेंस टीमों के लिए एक ही स्थान पर एमएस फ्लैट, राउंड बार, स्क्वायर बार और विविध स्ट्रक्चरल सेक्शन की तुरंत सप्लाई।"
+    },
+    "brands": ["rathi", "jindal-hissar", "jindal-steel-power", "sail"],
+    "specs": [
+      { "label": { "en": "Items", "hi": "आइटम" }, "value": "MS Flats, Round Bars, Square Bars, Hex Bars" },
+      { "label": { "en": "Flat Widths", "hi": "फ्लैट चौड़ाई" }, "value": "20 mm to 200 mm (3–25 mm thick)" },
+      { "label": { "en": "Standard Length", "hi": "लंबाई" }, "value": "6 m (Approx. 20 ft)" },
+      { "label": { "en": "Supply Mode", "hi": "सप्लाई" }, "value": "Retail pieces to full trailer loads" }
+    ],
+    "applications": {
+      "en": ["Grills, railings & security frames", "Workshop & machinery maintenance", "Embed plates & anchor brackets", "General civil fabrication"],
+      "hi": ["ग्रिल, रेलिंग व सुरक्षा फ्रेम", "वर्कशॉप व मशीनरी मेंटेनेंस", "एम्बेड प्लेट व एंकर ब्रैकेट", "सामान्य सिविल फैब्रिकेशन"]
+    }
+  },
+  {
+    "slug": "colour-roofing-sheets",
+    "category": "roofing",
+    "image": "/images/steel-coils.jpg",
+    "featured": true,
+    "defaultUnit": "Sheets",
+    "calculatorType": "plate",
+    "name": {
+      "en": "Colour Roofing Sheets",
+      "hi": "कलर कोटेड रूफिंग शीट्स"
+    },
+    "shortDescription": {
+      "en": "Weatherproof PPGI / PPGL colour-coated trapezoidal roofing and cladding sheets for factories, godowns, and sheds.",
+      "hi": "फैक्ट्री, गोदाम और शेड के लिए मौसम-रोधी PPGI / PPGL कलर-कोटेड रूफिंग व क्लैडिंग शीट्स।"
+    },
+    "description": {
+      "en": "Durable pre-painted galvanized and galvalume steel sheets featuring corrosion-resistant multi-layer coatings and crisp rib geometry. Available in multiple RAL shades and custom cut-to-length panels for fast leak-proof installation.",
+      "hi": "जंग-रोधी मल्टी-लेयर कोटिंग और मजबूत रिब डिज़ाइन वाली प्री-पेंटेड गैल्वनाइज्ड/गैल्वेल्यूम शीट्स। कई आकर्षक रंगों और कस्टम लंबाई में तुरंत उपलब्ध।"
+    },
+    "brands": ["jsw", "apl-apollo"],
+    "specs": [
+      { "label": { "en": "Coating", "hi": "कोटिंग" }, "value": "PPGI / PPGL (AZ70 – AZ150)" },
+      { "label": { "en": "Thickness", "hi": "मोटाई" }, "value": "0.35 mm, 0.40 mm, 0.45 mm, 0.50 mm, 0.60 mm" },
+      { "label": { "en": "Cover Width", "hi": "कवर चौड़ाई" }, "value": "Approx. 1000 mm – 1060 mm" },
+      { "label": { "en": "Popular Shades", "hi": "प्रमुख रंग" }, "value": "Royal Blue, Brick Red, Off-White, Charcoal, Green" }
+    ],
+    "applications": {
+      "en": ["Industrial warehouses & cold stores", "Logistics parks & factory roofs", "Terrace shades & parking canopies", "Agricultural & poultry sheds"],
+      "hi": ["इंडस्ट्रियल गोदाम व कोल्ड स्टोर", "लॉजिस्टिक्स पार्क व फैक्ट्री छत", "टेरेस शेड व पार्किंग कैनोपी", "कृषि व डेयरी शेड"]
+    }
+  },
+  {
+    "slug": "profile-sheets",
+    "category": "roofing",
+    "image": "/images/warehouse-hub.jpg",
+    "featured": false,
+    "defaultUnit": "Sheets",
+    "calculatorType": "plate",
+    "name": {
+      "en": "Profile & Decking Sheets",
+      "hi": "प्रोफाइल व डेकिंग शीट्स"
+    },
+    "shortDescription": {
+      "en": "Precision roll-formed steel profile panels and composite floor decking sheets for high-load industrial slabs.",
+      "hi": "मजबूत इंडस्ट्रियल स्लैब और क्लैडिंग के लिए रोल-फॉर्म्ड प्रोफाइल व कंपोजिट डेकिंग शीट्स।"
+    },
+    "description": {
+      "en": "Engineered profile cladding and structural metal floor decking sheets that cut concrete curing time and increase load span efficiency across PEB mezzanines, multi-storey offices, and factory roofs.",
+      "hi": "पीईबी मेज़ानाइन, बहुमंजिला ऑफिस और फैक्ट्री छतों में तेज़ और मजबूत निर्माण के लिए प्रोफाइल क्लैडिंग एवं डेकिंग शीट्स।"
+    },
+    "brands": ["jsw", "apl-apollo"],
+    "specs": [
+      { "label": { "en": "Thickness", "hi": "मोटाई" }, "value": "0.50 mm, 0.80 mm, 1.00 mm, 1.20 mm" },
+      { "label": { "en": "Base Steel", "hi": "बेस स्टील" }, "value": "GI / Galvalume High-Tensile" },
+      { "label": { "en": "Lengths", "hi": "लंबाई" }, "value": "Standard 8–20 ft / Custom cut" },
+      { "label": { "en": "Profiles", "hi": "प्रोफाइल" }, "value": "Trapezoidal Wall/Roof & Composite Floor Deck" }
+    ],
+    "applications": {
+      "en": ["Mezzanine composite floor slabs", "Side wall cladding for factories", "Commercial canopies & walkways", "PEB structural roofs"],
+      "hi": ["मेज़ानाइन कंपोजिट स्लैब", "फैक्ट्री साइड वॉल क्लैडिंग", "कमर्शियल कैनोपी व वॉकवे", "पीईबी स्ट्रक्चरल रूफ"]
+    }
+  },
+  {
+    "slug": "metal-roofing-sheets",
+    "category": "roofing",
+    "image": "/images/steel-coils.jpg",
+    "featured": false,
+    "defaultUnit": "Sheets",
+    "calculatorType": "plate",
+    "name": {
+      "en": "Metal Roofing Sheets (GI / Bare)",
+      "hi": "मेटल रूफिंग शीट्स (GI / गैल्वेल्यूम)"
+    },
+    "shortDescription": {
+      "en": "Heavy-duty bare galvanized (GI) and aluzinc corrugated roofing sheets built for long service life.",
+      "hi": "लंबी उम्र और उच्च मजबूती के लिए हेवी-ड्यूटी जीआई व एल्यूज़िंक कोरगेटेड मेटल रूफिंग शीट्स।"
+    },
+    "description": {
+      "en": "Cost-effective bare metal and corrugated galvanized sheets offering heat reflectivity, rust resistance, and strong spanning performance for industrial storage sheds, site offices, and utility enclosures.",
+      "hi": "इंडस्ट्रियल स्टोरेज शेड, साइट ऑफिस और यूटिलिटी एनक्लोज़र के लिए किफायती, जंग-रोधी और मजबूत गैल्वनाइज्ड मेटल रूफिंग शीट्स।"
+    },
+    "brands": ["jsw", "apl-apollo"],
+    "specs": [
+      { "label": { "en": "Material", "hi": "मटेरियल" }, "value": "Bare Galvalume / Galvanized Iron (GI)" },
+      { "label": { "en": "Thickness", "hi": "मोटाई" }, "value": "0.30 mm to 0.80 mm" },
+      { "label": { "en": "Profile", "hi": "प्रोफाइल" }, "value": "Corrugated / Trapezoidal Rib" },
+      { "label": { "en": "Zinc Coating", "hi": "ज़िंक कोटिंग" }, "value": "120 GSM – 275 GSM (Indicative)" }
+    ],
+    "applications": {
+      "en": ["Storage godowns & workshops", "Boundary hoarding & site barricades", "Temp site sheds & labor camps", "Ventilation louvers & trims"],
+      "hi": ["स्टोरेज गोदाम व वर्कशॉप", "बाउंड्री होर्डिंग व साइट बैरिकेड", "अस्थायी साइट शेड", "वेंटिलेशन व ट्रिम्स"]
+    }
+  },
+  {
+    "slug": "steel-plates-sheets",
+    "category": "plates-coils",
+    "image": "/images/steel-plates.jpg",
+    "featured": true,
+    "defaultUnit": "MT",
+    "calculatorType": "plate",
+    "name": {
+      "en": "Steel Plates & Sheets",
+      "hi": "स्टील प्लेट व शीट्स (HR / CR / GI)"
+    },
+    "shortDescription": {
+      "en": "Hot-rolled (HR), cold-rolled (CR), and galvanized (GI) steel plates and sheets for heavy fabrication and industrial OEMs.",
+      "hi": "भारी फैब्रिकेशन और इंडस्ट्रियल उपयोग के लिए हॉट-रोल्ड (HR), कोल्ड-रोल्ड (CR) और जीआई स्टील प्लेट व शीट्स।"
+    },
+    "description": {
+      "en": "Wide thickness range of flat mild-steel plates and precision CR/GI sheets sourced from JSW, SAIL, and Jindal Steel & Power. Suitable for base plates, storage tanks, gussets, ducting, panels, and heavy engineering jobs.",
+      "hi": "जेएसडब्ल्यू, सेल और जिंदल स्टील एंड पावर से प्राप्त विभिन्न मोटाई की एमएस प्लेट व सीआर/जीआई शीट्स। बेस प्लेट, टैंक, डक्टिंग, पैनल और हेवी इंजीनियरिंग कार्यों के लिए उत्तम।"
+    },
+    "brands": ["jsw", "sail", "jindal-steel-power"],
+    "specs": [
+      { "label": { "en": "Grades", "hi": "ग्रेड" }, "value": "IS 2062 E250 / E350, HRPO, CRCA, GI" },
+      { "label": { "en": "Thickness", "hi": "मोटाई" }, "value": "0.5 mm (Sheet) to 50 mm+ (Plate)" },
+      { "label": { "en": "Standard Widths", "hi": "मानक चौड़ाई" }, "value": "1250 mm, 1500 mm, 2000 mm" },
+      { "label": { "en": "Standard Lengths", "hi": "लंबाई" }, "value": "2500 mm, 6300 mm (Cut sizes on request)" }
+    ],
+    "applications": {
+      "en": ["Column base plates & gusset plates", "Silos, tanks & industrial hoppers", "HVAC ducting & electrical panels", "Heavy machinery fabrication"],
+      "hi": ["कॉलम बेस प्लेट व गसेट प्लेट", "साइलो, टैंक व इंडस्ट्रियल हॉपर", "एचवीएसी डक्टिंग व इलेक्ट्रिकल पैनल", "भारी मशीनरी फैब्रिकेशन"]
+    }
+  },
+  {
+    "slug": "chequered-plates",
+    "category": "plates-coils",
+    "image": "/images/chequered-plate.jpg",
+    "featured": false,
+    "defaultUnit": "MT",
+    "calculatorType": "plate",
+    "name": {
+      "en": "Chequered Plates",
+      "hi": "चेकर्ड प्लेट (एंटी-स्लिप)"
+    },
+    "shortDescription": {
+      "en": "Anti-slip diamond & teardrop patterned MS chequered plates for industrial flooring, ramps, stairs, and platforms.",
+      "hi": "इंडस्ट्रियल फ्लोरिंग, रैंप, सीढ़ियों और प्लेटफॉर्म के लिए एंटी-स्लिप डायमंड/टियरड्रॉप चेकर्ड प्लेट।"
+    },
+    "description": {
+      "en": "High-grip raised-tread steel plates designed for heavy foot and forklift traffic in factories, loading docks, walkways, catwalks, and commercial stair treads.",
+      "hi": "फैक्ट्रियों, लोडिंग डॉक, वॉकवे, कैटवॉक और सीढ़ियों में सुरक्षित व मजबूत फ्लोरिंग के लिए एंटी-स्लिप चेकर्ड स्टील प्लेट।"
+    },
+    "brands": ["jsw", "sail"],
+    "specs": [
+      { "label": { "en": "Pattern", "hi": "पैटर्न" }, "value": "Diamond / Teardrop (Anti-Slip)" },
+      { "label": { "en": "Thickness", "hi": "मोटाई" }, "value": "3 mm, 4 mm, 5 mm, 6 mm, 8 mm, 10 mm" },
+      { "label": { "en": "Standard Size", "hi": "मानक आकार" }, "value": "1250 × 2500 mm / 1500 × 6300 mm" },
+      { "label": { "en": "Material", "hi": "मटेरियल" }, "value": "IS 3502 Mild Steel (HR)" }
+    ],
+    "applications": {
+      "en": ["Industrial walkways & mezzanines", "Loading ramps & dock levelers", "Truck & bus body flooring", "Staircase treads & platforms"],
+      "hi": ["इंडस्ट्रियल वॉकवे व मेज़ानाइन", "लोडिंग रैंप व डॉक लेवलर", "ट्रक व वाहन फ्लोरिंग", "सीढ़ी ट्रेड व प्लेटफॉर्म"]
+    }
+  },
+  {
+    "slug": "steel-coils",
+    "category": "plates-coils",
+    "image": "/images/steel-coils.jpg",
+    "featured": false,
+    "defaultUnit": "MT",
+    "calculatorType": "plate",
+    "name": {
+      "en": "Steel Coils (HR / CR / GI)",
+      "hi": "स्टील कॉइल (HR / CR / GI)"
+    },
+    "shortDescription": {
+      "en": "Mill-packed hot-rolled, cold-rolled, and galvanized steel coils for continuous manufacturing, slitting, and roll forming.",
+      "hi": "मैन्युफैक्चरिंग, स्लिटिंग और रोल-फॉर्मिंग के लिए मिल-पैक्ड HR, CR और GI स्टील कॉइल।"
+    },
+    "description": {
+      "en": "Bulk industrial coil supply with consistent gauge tolerance and clean surface quality, ready for tube mills, PEB purlin lines, panel fabricators, and OEM press shops across Reliance MET City and NCR.",
+      "hi": "ट्यूब मिल, पीईबी पर्लिन लाइन, पैनल फैब्रिकेटर और ओईएम उद्योगों के लिए एकसमान मोटाई व उच्च सतह गुणवत्ता वाली बल्क स्टील कॉइल।"
+    },
+    "brands": ["jsw"],
+    "specs": [
+      { "label": { "en": "Types", "hi": "प्रकार" }, "value": "HR Coil, CR Coil, GI Coil, GP / PPGI Coil" },
+      { "label": { "en": "Thickness Range", "hi": "मोटाई" }, "value": "0.40 mm to 12.0 mm" },
+      { "label": { "en": "Standard Widths", "hi": "चौड़ाई" }, "value": "900 mm – 1500 mm (Slit coils available)" },
+      { "label": { "en": "Supply Unit", "hi": "सप्लाई यूनिट" }, "value": "Full coil / Slit / Cut-to-length" }
+    ],
+    "applications": {
+      "en": ["Roll-forming & roofing lines", "Automotive & OEM stamping", "Steel tube & pipe mills", "Electrical enclosures & panels"],
+      "hi": ["रोल-फॉर्मिंग व रूफिंग लाइन", "ऑटोमोटिव व ओईएम स्टैम्पिंग", "स्टील ट्यूब व पाइप मिल", "इलेक्ट्रिकल पैनल व एनक्लोज़र"]
+    }
+  },
+  {
+    "slug": "fasteners-screws",
+    "category": "hardware",
+    "image": "/images/fasteners-screws.jpg",
+    "featured": false,
+    "defaultUnit": "Pieces",
+    "calculatorType": "none",
+    "name": {
+      "en": "Fasteners & Roofing Screws",
+      "hi": "फास्टनर व रूफिंग स्क्रू"
+    },
+    "shortDescription": {
+      "en": "Self-drilling hex roofing screws with EPDM washers, structural HT bolts, anchor fasteners, nuts, and washers.",
+      "hi": "ईपीडीएम वॉशर वाले सेल्फ-ड्रिलिंग रूफिंग स्क्रू, स्ट्रक्चरल बोल्ट, एंकर फास्टनर, नट और वॉशर।"
+    },
+    "description": {
+      "en": "Complete fastening kits engineered for watertight industrial roofing installation and heavy steel-to-steel / steel-to-concrete structural joints.",
+      "hi": "वाटरटाइट इंडस्ट्रियल रूफिंग और भारी स्टील व कंक्रीट जोड़ों के लिए संपूर्ण फास्टनिंग किट।"
+    },
+    "brands": ["apl-apollo", "jsw"],
+    "specs": [
+      { "label": { "en": "Types", "hi": "प्रकार" }, "value": "SDS Roofing Screws, HT Bolts (8.8/10.9), Anchor Bolts, J-Bolts" },
+      { "label": { "en": "Screw Sizes", "hi": "स्क्रू साइज़" }, "value": "25 mm, 35 mm, 50 mm, 65 mm, 75 mm, 100 mm" },
+      { "label": { "en": "Finish", "hi": "फिनिश" }, "value": "Zinc Coated / Ruspert / Galvanized" },
+      { "label": { "en": "Seal", "hi": "वॉशर सील" }, "value": "UV-resistant EPDM bonded washer" }
+    ],
+    "applications": {
+      "en": ["PEB & colour-coated roof fixing", "Column base anchor bolting", "Mezzanine & rack assembly", "Facade & purlin connections"],
+      "hi": ["पीईबी व कलर रूफिंग फिक्सिंग", "कॉलम बेस एंकर बोल्टिंग", "मेज़ानाइन व रैक असेंबली", "फसाद व पर्लिन कनेक्शन"]
+    }
+  },
+  {
+    "slug": "wire-mesh",
+    "category": "hardware",
+    "image": "/images/wire-mesh.jpg",
+    "featured": false,
+    "defaultUnit": "Bundles",
+    "calculatorType": "none",
+    "name": {
+      "en": "Wire Mesh (Welded & GI)",
+      "hi": "वायर मेश (वेल्डेड व GI जाली)"
+    },
+    "shortDescription": {
+      "en": "Galvanized welded wire mesh, chain-link fencing, and floor reinforcement mesh rolls for industrial and civil safety.",
+      "hi": "इंडस्ट्रियल और सिविल सुरक्षा के लिए गैल्वनाइज्ड वेल्डेड वायर मेश, चेन-लिंक फेंसिंग और फ्लोर रीइंफोर्समेंट जाली।"
+    },
+    "description": {
+      "en": "Uniform-aperture welded wire mesh and fencing rolls offering crack control in concrete floors, secure site perimeters, machine guarding, and warehouse partitions.",
+      "hi": "कंक्रीट फ्लोर में क्रैक कंट्रोल, सुरक्षित बाउंड्री फेंसिंग, मशीन गार्डिंग और गोदाम पार्टिशन के लिए एकसमान गुणवत्ता की वेल्डेड वायर मेश।"
+    },
+    "brands": ["jindal-hissar"],
+    "specs": [
+      { "label": { "en": "Types", "hi": "प्रकार" }, "value": "Welded Wire Mesh, Chain-Link, Chicken/Hex Mesh, BRC" },
+      { "label": { "en": "Wire Gauge", "hi": "वायर गेज" }, "value": "10G, 12G, 14G, 16G, 18G" },
+      { "label": { "en": "Finish", "hi": "फिनिश" }, "value": "Galvanized (GI) / MS / PVC Coated" },
+      { "label": { "en": "Supply", "hi": "सप्लाई" }, "value": "Rolls & Flat Panels" }
+    ],
+    "applications": {
+      "en": ["Industrial floor slab crack control", "Factory & plot boundary fencing", "Safety cages & rack backing", "Plaster & waterproofing reinforcement"],
+      "hi": ["इंडस्ट्रियल फ्लोर स्लैब क्रैक कंट्रोल", "फैक्ट्री व प्लॉट बाउंड्री फेंसिंग", "सेफ्टी केज व रैक बैकिंग", "प्लास्टर व वॉटरप्रूफिंग मजबूती"]
+    }
+  },
+  {
+    "slug": "steel-wire",
+    "category": "hardware",
+    "image": "/images/steel-wire.jpg",
+    "featured": false,
+    "defaultUnit": "Kg",
+    "calculatorType": "none",
+    "name": {
+      "en": "Steel Wire & Binding Wire",
+      "hi": "स्टील वायर व बाइंडिंग वायर"
+    },
+    "shortDescription": {
+      "en": "Soft annealed MS binding wire, GI wire, and high-tensile industrial wire coils for rebar tying and general bundling.",
+      "hi": "सरिया बांधने और इंडस्ट्रियल बंडलिंग के लिए सॉफ्ट एनील्ड एमएस बाइंडिंग वायर, जीआई वायर और स्टील वायर कॉइल।"
+    },
+    "description": {
+      "en": "Pliable, break-resistant binding wire and corrosion-resistant galvanized steel wire supplied in convenient 25 kg / 50 kg coils for active construction sites and fabrication yards.",
+      "hi": "साइट पर सरिया बांधने के लिए लचीला, मजबूत बाइंडिंग वायर और जंग-रोधी जीआई स्टील वायर कॉइल (25/50 किग्रा बंडलों में उपलब्ध)।"
+    },
+    "brands": ["rathi", "jindal-hissar"],
+    "specs": [
+      { "label": { "en": "Types", "hi": "प्रकार" }, "value": "MS Annealed Binding Wire, GI Wire, HB Wire" },
+      { "label": { "en": "Common Gauges", "hi": "गेज" }, "value": "18G, 20G, 22G (Binding) / 8G–16G (GI)" },
+      { "label": { "en": "Packing", "hi": "पैकिंग" }, "value": "25 kg / 50 kg coils" },
+      { "label": { "en": "Supply Mode", "hi": "सप्लाई" }, "value": "Ready yard stock" }
+    ],
+    "applications": {
+      "en": ["TMT rebar cage tying", "Fencing & tension lines", "Industrial bundling & packaging", "Precast & civil site usage"],
+      "hi": ["टीएमटी सरिया जाल बांधना", "फेंसिंग व टेंशन लाइन", "इंडस्ट्रियल बंडलिंग व पैकेजिंग", "प्रीकास्ट व सिविल साइट उपयोग"]
+    }
+  },
+  {
+    "slug": "cement-building-materials",
+    "category": "cement",
+    "image": "/images/cement-supplies.jpg",
+    "featured": true,
+    "defaultUnit": "Bags",
+    "calculatorType": "none",
+    "name": {
+      "en": "Cement (OPC / PPC / Slag)",
+      "hi": "सीमेंट (OPC / PPC / स्लैग)"
+    },
+    "shortDescription": {
+      "en": "Fresh batch-coded OPC 43/53, PPC, and slag cement from UltraTech, Ambuja, JK Lakshmi, JK Super Strong & JSW Cement.",
+      "hi": "अल्ट्राटेक, अंबुजा, जेके लक्ष्मी, जेके सुपर स्ट्रॉन्ग और जेएसडब्ल्यू सीमेंट का ताज़ा OPC 43/53, PPC व स्लैग सीमेंट।"
+    },
+    "description": {
+      "en": "Dry-stored, fresh-stock 50 kg cement bags and bulk project orders directly sourced from leading national brands. Timely site unloading for foundations, RCC slabs, brickwork, plaster, and industrial floors.",
+      "hi": "देश के प्रमुख ब्रांडों से ताज़ा 50 किग्रा बैग और बल्क प्रोजेक्ट ऑर्डर। नींव, आरसीसी स्लैब, चिनाई, प्लास्टर और इंडस्ट्रियल फ्लोर के लिए समय पर साइट डिलीवरी।"
+    },
+    "brands": ["ultratech", "ambuja-cement", "jk-lakshmi", "jk-super-strong", "jsw-cement"],
+    "specs": [
+      { "label": { "en": "Grades", "hi": "ग्रेड" }, "value": "OPC 43, OPC 53, PPC, PSC (Slag)" },
+      { "label": { "en": "Packing", "hi": "पैकिंग" }, "value": "50 kg moisture-safe bags / Bulk orders" },
+      { "label": { "en": "Reference Standard", "hi": "मानक (IS कोड)" }, "value": "IS 269 / IS 1489 / IS 455" },
+      { "label": { "en": "Storage", "hi": "भंडारण" }, "value": "Covered dry warehouse pallets" }
+    ],
+    "applications": {
+      "en": ["Structural RCC & slab casting", "Heavy industrial foundations", "Masonry & internal/external plaster", "Paver & precast works"],
+      "hi": ["स्ट्रक्चरल आरसीसी व स्लैब ढलाई", "भारी इंडस्ट्रियल नींव", "चिनाई व प्लास्टर", "पेवर व प्रीकास्ट कार्य"]
+    }
+  },
+  {
+    "slug": "waterproofing-solutions",
+    "category": "waterproofing",
+    "image": "/images/waterproofing.jpg",
+    "featured": false,
+    "defaultUnit": "Pieces",
+    "calculatorType": "none",
+    "name": {
+      "en": "Waterproofing & Construction Chemicals",
+      "hi": "वॉटरप्रूफिंग व कंस्ट्रक्शन केमिकल"
+    },
+    "shortDescription": {
+      "en": "Genuine Dr. Fixit & Fosroc waterproofing coatings, integral admixtures, non-shrink grouts, sealants, and repair mortars.",
+      "hi": "डॉ. फिक्सिट और फॉसरोक की असली वॉटरप्रूफिंग कोटिंग, एडमिक्सचर, नॉन-श्रिंक ग्राउट, सीलेंट और रिपेयर मोर्टार।"
+    },
+    "description": {
+      "en": "Protect roofs, basements, water tanks, and industrial concrete joints from seepage and corrosion with genuine Dr. Fixit and Fosroc construction chemical systems stocked for residential and heavy industrial projects.",
+      "hi": "छतों, बेसमेंट, पानी की टंकियों और इंडस्ट्रियल कंक्रीट जोड़ों को सीलन व जंग से बचाने के लिए डॉ. फिक्सिट और फॉसरोक के असली कंस्ट्रक्शन केमिकल सिस्टम।"
+    },
+    "brands": ["dr-fixit", "fosroc", "ultratech"],
+    "specs": [
+      { "label": { "en": "Categories", "hi": "श्रेणियाँ" }, "value": "Integral LW+, Acrylic/PU Coatings, Grouts, Expansion Sealants" },
+      { "label": { "en": "Packing", "hi": "पैकिंग" }, "value": "1 L, 5 L, 20 L drums & 25 kg bags" },
+      { "label": { "en": "Brands", "hi": "ब्रांड" }, "value": "Dr. Fixit, Fosroc, UltraTech Building Products" },
+      { "label": { "en": "Usage", "hi": "उपयोग" }, "value": "New construction & industrial repair" }
+    ],
+    "applications": {
+      "en": ["Terrace & roof seepage protection", "Basements, retaining walls & sumps", "Machine foundation grouting", "Expansion joints & concrete repairs"],
+      "hi": ["छत व टेरेस सीलन सुरक्षा", "बेसमेंट व पानी की टंकी", "मशीन फाउंडेशन ग्राउटिंग", "एक्सपैंशन जॉइंट व कंक्रीट रिपेयर"]
+    }
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "met-city-peb-shed",
+    "category": "industrial",
+    "image": "/images/warehouse-hub.jpg",
+    "location": {
+      "en": "Reliance MET City, Jhajjar",
+      "hi": "रिलायंस एमईटी सिटी, झज्जर"
+    },
+    "title": {
+      "en": "Industrial PEB Warehouse Supply",
+      "hi": "इंडस्ट्रियल पीईबी गोदाम सामग्री सप्लाई"
+    },
+    "scope": {
+      "en": "Structural Channels, Angles, Hollow Tubes & Colour Roofing Sheets",
+      "hi": "स्ट्रक्चरल चैनल, एंगल, हॉलो ट्यूब व कलर रूफिंग शीट्स"
+    },
+    "note": {
+      "en": "Representative supply showcase — swap with real site photo",
+      "hi": "प्रतिनिधि प्रोजेक्ट दृश्य — वास्तविक साइट फोटो से बदलें"
+    }
+  },
+  {
+    "id": "gurugram-commercial-rcc",
+    "category": "commercial",
+    "image": "/images/project-infra.jpg",
+    "location": {
+      "en": "Gurugram, Haryana",
+      "hi": "गुरुग्राम, हरियाणा"
+    },
+    "title": {
+      "en": "Commercial RCC & Rebar Package",
+      "hi": "कमर्शियल आरसीसी व सरिया सप्लाई पैकेज"
+    },
+    "scope": {
+      "en": "Fe 500D TMT Bars, Binding Wire & OPC/PPC Cement",
+      "hi": "Fe 500D टीएमटी सरिया, बाइंडिंग वायर व सीमेंट"
+    },
+    "note": {
+      "en": "Representative supply showcase — swap with real site photo",
+      "hi": "प्रतिनिधि प्रोजेक्ट दृश्य — वास्तविक साइट फोटो से बदलें"
+    }
+  },
+  {
+    "id": "structural-steel-yard",
+    "category": "bulk-supply",
+    "image": "/images/warehouse-hub.jpg",
+    "location": {
+      "en": "Sector 7B, Reliance MET City",
+      "hi": "सेक्टर 7B, रिलायंस एमईटी सिटी"
+    },
+    "title": {
+      "en": "Multi-Brand Steel Stock & Dispatch",
+      "hi": "मल्टी-ब्रांड स्टील स्टॉक व डिस्पैच हब"
+    },
+    "scope": {
+      "en": "Beams, Plates, Coils & Ready Mixed-Load Dispatches",
+      "hi": "बीम, प्लेट, कॉइल और मिक्स्ड-लोड डिस्पैच"
+    },
+    "note": {
+      "en": "Representative hub visual — swap with real yard photo",
+      "hi": "प्रतिनिधि यार्ड दृश्य — वास्तविक यार्ड फोटो से बदलें"
+    }
+  },
+  {
+    "id": "modern-villa-supply",
+    "category": "residential",
+    "image": "/images/project-residential.jpg",
+    "location": {
+      "en": "Gurugram & Delhi-NCR",
+      "hi": "गुरुग्राम व दिल्ली-एनसीआर"
+    },
+    "title": {
+      "en": "Premium Residential Steel & Cement",
+      "hi": "प्रीमियम रेजिडेंशियल स्टील व सीमेंट सप्लाई"
+    },
+    "scope": {
+      "en": "TMT Steel Bars, Structural Accents, Cement & Waterproofing",
+      "hi": "टीएमटी बार, स्ट्रक्चरल स्टील, सीमेंट व वॉटरप्रूफिंग"
+    },
+    "note": {
+      "en": "Representative build visual — swap with real site photo",
+      "hi": "प्रतिनिधि प्रोजेक्ट दृश्य — वास्तविक साइट फोटो से बदलें"
+    }
+  },
+  {
+    "id": "coil-plate-bulk",
+    "category": "bulk-supply",
+    "image": "/images/steel-coils.jpg",
+    "location": {
+      "en": "Jhajjar & KMP Industrial Belt",
+      "hi": "झज्जर व केएमपी इंडस्ट्रियल बेल्ट"
+    },
+    "title": {
+      "en": "HR / CR / GI Coil & Plate Supply",
+      "hi": "HR / CR / GI कॉइल व प्लेट बल्क सप्लाई"
+    },
+    "scope": {
+      "en": "Mill-Packed Steel Coils, Flat Plates & Chequered Plates",
+      "hi": "मिल-पैक्ड स्टील कॉइल, फ्लैट प्लेट व चेकर्ड प्लेट"
+    },
+    "note": {
+      "en": "Representative material visual — swap with real site photo",
+      "hi": "प्रतिनिधि सामग्री दृश्य — वास्तविक फोटो से बदलें"
+    }
+  },
+  {
+    "id": "factory-roofing-cladding",
+    "category": "industrial",
+    "image": "/images/structural-steel.jpg",
+    "location": {
+      "en": "Farukhnagar & MET City",
+      "hi": "फरुखनगर व एमईटी सिटी"
+    },
+    "title": {
+      "en": "Colour Roofing & Fastener Package",
+      "hi": "कलर रूफिंग व फास्टनर पैकेज"
+    },
+    "scope": {
+      "en": "PPGI/PPGL Profile Sheets, Self-Drilling Screws & Trims",
+      "hi": "PPGI/PPGL प्रोफाइल शीट्स, सेल्फ-ड्रिलिंग स्क्रू व ट्रिम्स"
+    },
+    "note": {
+      "en": "Representative material visual — swap with real site photo",
+      "hi": "प्रतिनिधि सामग्री दृश्य — वास्तविक फोटो से बदलें"
+    }
+  }
+]

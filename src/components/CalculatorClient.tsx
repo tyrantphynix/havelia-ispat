@@ -1,0 +1,638 @@
+'use client';
+
+import React, { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
+import {
+  Calculator,
+  MessageCircle,
+  Plus,
+  ShoppingBag,
+  Trash2,
+} from 'lucide-react';
+import {
+  ANGLE_SECTIONS,
+  CHANNEL_SECTIONS,
+  TMT_DIAMETERS,
+  calcFlatKgPerMeter,
+  calcPipeKgPerMeter,
+  calcPlatePieceKg,
+  calcTmtKgPerMeter,
+  calcTubeKgPerMeter,
+  formatKg,
+  formatMt,
+  toMeters,
+  type CalcTab,
+} from '@/lib/calculator';
+import { useQuoteCart } from '@/context/QuoteCartContext';
+import { buildRfqMessage, buildWhatsAppUrl } from '@/lib/whatsapp';
+import type { Dictionary, Lang } from '@/lib/i18n';
+
+interface ScheduleRow {
+  id: string;
+  label: string;
+  detail: string;
+  totalKg: number;
+}
+
+export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
+  const searchParams = useSearchParams();
+  const { addItems } = useQuoteCart();
+
+  const [tab, setTab] = useState<CalcTab>('tmt');
+  const [length, setLength] = useState<number>(12);
+  const [lengthUnit, setLengthUnit] = useState<'m' | 'ft'>('m');
+  const [pieces, setPieces] = useState<number>(10);
+
+  // Dimension states
+  const [tmtDia, setTmtDia] = useState<number>(12);
+  const [plateWidth, setPlateWidth] = useState<number>(1250);
+  const [plateThick, setPlateThick] = useState<number>(6);
+  const [pipeOd, setPipeOd] = useState<number>(60.3);
+  const [pipeThick, setPipeThick] = useState<number>(3.2);
+  const [tubeW, setTubeW] = useState<number>(50);
+  const [tubeH, setTubeH] = useState<number>(50);
+  const [tubeThick, setTubeThick] = useState<number>(2.5);
+  const [flatW, setFlatW] = useState<number>(50);
+  const [flatThick, setFlatThick] = useState<number>(6);
+  const [angleId, setAngleId] = useState<string>(ANGLE_SECTIONS[4].id);
+  const [channelId, setChannelId] = useState<string>(CHANNEL_SECTIONS[1].id);
+
+  const [schedule, setSchedule] = useState<ScheduleRow[]>([]);
+
+  useEffect(() => {
+    const tParam = searchParams.get('tab') as CalcTab | null;
+    if (
+      tParam &&
+      ['tmt', 'plate', 'pipe', 'tube', 'flat', 'angle', 'channel'].includes(tParam)
+    ) {
+      setTab(tParam);
+    }
+  }, [searchParams]);
+
+  const handleTabChange = (next: CalcTab) => {
+    setTab(next);
+    if (next === 'tmt') {
+      setLength(12);
+      setLengthUnit('m');
+    } else if (next === 'plate') {
+      setLength(2.5);
+      setLengthUnit('m');
+    } else {
+      setLength(6);
+      setLengthUnit('m');
+    }
+  };
+
+  const result = useMemo(() => {
+    const lenM = toMeters(Math.max(0, length || 0), lengthUnit);
+    const qty = Math.max(0, pieces || 0);
+    let kgPerM = 0;
+    let pieceKg = 0;
+    let label = '';
+    let detail = '';
+
+    switch (tab) {
+      case 'tmt':
+        kgPerM = calcTmtKgPerMeter(tmtDia);
+        pieceKg = kgPerM * lenM;
+        label = `TMT / Round Bar (${tmtDia} mm)`;
+        detail = `${tmtDia} mm × ${length}${lengthUnit} × ${qty} pcs`;
+        break;
+      case 'plate':
+        pieceKg = calcPlatePieceKg(lenM, plateWidth, plateThick);
+        kgPerM = lenM > 0 ? pieceKg / lenM : 0;
+        label = `MS Plate / Sheet (${plateThick} mm)`;
+        detail = `${length}${lengthUnit} × ${plateWidth} mm × ${plateThick} mm × ${qty} pcs`;
+        break;
+      case 'pipe':
+        kgPerM = calcPipeKgPerMeter(pipeOd, pipeThick);
+        pieceKg = kgPerM * lenM;
+        label = `Round Pipe CHS (${pipeOd}×${pipeThick} mm)`;
+        detail = `OD ${pipeOd} mm × ${pipeThick} mm × ${length}${lengthUnit} × ${qty} pcs`;
+        break;
+      case 'tube':
+        kgPerM = calcTubeKgPerMeter(tubeW, tubeH, tubeThick);
+        pieceKg = kgPerM * lenM;
+        label = `SHS/RHS Tube (${tubeW}×${tubeH}×${tubeThick} mm)`;
+        detail = `${tubeW}×${tubeH}×${tubeThick} mm × ${length}${lengthUnit} × ${qty} pcs`;
+        break;
+      case 'flat':
+        kgPerM = calcFlatKgPerMeter(flatW, flatThick);
+        pieceKg = kgPerM * lenM;
+        label = `MS Flat / Bar (${flatW}×${flatThick} mm)`;
+        detail = `${flatW}×${flatThick} mm × ${length}${lengthUnit} × ${qty} pcs`;
+        break;
+      case 'angle': {
+        const sec = ANGLE_SECTIONS.find((s) => s.id === angleId) || ANGLE_SECTIONS[0];
+        kgPerM = sec.kgPerMeter;
+        pieceKg = kgPerM * lenM;
+        label = sec.label;
+        detail = `${sec.id} × ${length}${lengthUnit} × ${qty} pcs`;
+        break;
+      }
+      case 'channel': {
+        const sec = CHANNEL_SECTIONS.find((s) => s.id === channelId) || CHANNEL_SECTIONS[0];
+        kgPerM = sec.kgPerMeter;
+        pieceKg = kgPerM * lenM;
+        label = sec.label;
+        detail = `${sec.id} × ${length}${lengthUnit} × ${qty} pcs`;
+        break;
+      }
+    }
+
+    return {
+      kgPerM,
+      pieceKg,
+      totalKg: pieceKg * qty,
+      label,
+      detail,
+    };
+  }, [
+    tab,
+    length,
+    lengthUnit,
+    pieces,
+    tmtDia,
+    plateWidth,
+    plateThick,
+    pipeOd,
+    pipeThick,
+    tubeW,
+    tubeH,
+    tubeThick,
+    flatW,
+    flatThick,
+    angleId,
+    channelId,
+  ]);
+
+  const scheduleTotalKg = schedule.reduce((sum, r) => sum + r.totalKg, 0);
+
+  const addRow = () => {
+    if (result.totalKg <= 0) return;
+    setSchedule((prev) => [
+      ...prev,
+      {
+        id: `${tab}-${Date.now()}`,
+        label: result.label,
+        detail: result.detail,
+        totalKg: result.totalKg,
+      },
+    ]);
+  };
+
+  const removeRow = (id: string) => {
+    setSchedule((prev) => prev.filter((r) => r.id !== id));
+  };
+
+  const handleAddAllToCart = () => {
+    if (schedule.length === 0) return;
+    addItems(
+      schedule.map((r) => ({
+        id: `calc-${r.id}`,
+        name: r.label,
+        quantity: Number((r.totalKg / 1000).toFixed(3)) || 0.01,
+        unit: 'MT',
+        note: `${r.detail} (~${formatKg(r.totalKg)} kg)`,
+      }))
+    );
+  };
+
+  const waUrl = buildWhatsAppUrl(
+    buildRfqMessage({
+      lang,
+      items: schedule.map((r) => ({
+        name: r.label,
+        quantity: Number((r.totalKg / 1000).toFixed(3)),
+        unit: 'MT',
+        note: `${r.detail} — ${formatKg(r.totalKg)} kg`,
+      })),
+      notes:
+        lang === 'hi'
+          ? `कुल अनुमानित वज़न: ${formatKg(scheduleTotalKg)} kg (${formatMt(scheduleTotalKg)} MT)`
+          : `Estimated Total: ${formatKg(scheduleTotalKg)} kg (${formatMt(scheduleTotalKg)} MT)`,
+    })
+  );
+
+  const tabs: { key: CalcTab; label: string }[] = [
+    { key: 'tmt', label: dict.calculatorPage.tabTmt },
+    { key: 'plate', label: dict.calculatorPage.tabPlate },
+    { key: 'pipe', label: dict.calculatorPage.tabPipe },
+    { key: 'tube', label: dict.calculatorPage.tabTube },
+    { key: 'flat', label: dict.calculatorPage.tabFlat },
+    { key: 'angle', label: dict.calculatorPage.tabAngle },
+    { key: 'channel', label: dict.calculatorPage.tabChannel },
+  ];
+
+  const inputClass =
+    'w-full rounded-xl border border-line bg-canvas px-3.5 py-2.5 text-sm font-semibold text-ink focus:border-accent focus:outline-none';
+  const labelClass = 'mb-1.5 block text-xs font-semibold uppercase tracking-wider text-muted';
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      {/* Tabs */}
+      <div className="flex flex-wrap gap-2">
+        {tabs.map((item) => (
+          <button
+            key={item.key}
+            type="button"
+            onClick={() => handleTabChange(item.key)}
+            className={`rounded-xl px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition ${
+              tab === item.key
+                ? 'bg-accent text-white shadow-sm'
+                : 'border border-line bg-surface text-ink/80 hover:border-accent/60 hover:text-ink'
+            }`}
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
+
+      <div className="mt-8 grid gap-8 lg:grid-cols-12">
+        {/* Left: Inputs */}
+        <div className="rounded-2xl border border-line bg-surface p-6 lg:col-span-7">
+          <div className="grid gap-4 sm:grid-cols-2">
+            {tab === 'tmt' && (
+              <div className="sm:col-span-2">
+                <label className={labelClass}>{dict.calculatorPage.diameter}</label>
+                <div className="mb-2 flex flex-wrap gap-2">
+                  {TMT_DIAMETERS.map((d) => (
+                    <button
+                      key={d}
+                      type="button"
+                      onClick={() => setTmtDia(d)}
+                      className={`rounded-lg px-3 py-1.5 text-xs font-bold transition ${
+                        tmtDia === d
+                          ? 'bg-accent text-white'
+                          : 'border border-line bg-canvas text-ink hover:border-accent'
+                      }`}
+                    >
+                      {d} mm
+                    </button>
+                  ))}
+                </div>
+                <input
+                  type="number"
+                  min={1}
+                  step="any"
+                  value={tmtDia}
+                  onChange={(e) => setTmtDia(parseFloat(e.target.value) || 0)}
+                  className={inputClass}
+                />
+              </div>
+            )}
+
+            {tab === 'plate' && (
+              <>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.width}</label>
+                  <input
+                    type="number"
+                    min={1}
+                    step="any"
+                    value={plateWidth}
+                    onChange={(e) => setPlateWidth(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.thickness}</label>
+                  <input
+                    type="number"
+                    min={0.1}
+                    step="any"
+                    value={plateThick}
+                    onChange={(e) => setPlateThick(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+              </>
+            )}
+
+            {tab === 'pipe' && (
+              <>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.outerDiameter}</label>
+                  <input
+                    type="number"
+                    min={1}
+                    step="any"
+                    value={pipeOd}
+                    onChange={(e) => setPipeOd(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.thickness}</label>
+                  <input
+                    type="number"
+                    min={0.1}
+                    step="any"
+                    value={pipeThick}
+                    onChange={(e) => setPipeThick(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+              </>
+            )}
+
+            {tab === 'tube' && (
+              <>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.width}</label>
+                  <input
+                    type="number"
+                    min={1}
+                    step="any"
+                    value={tubeW}
+                    onChange={(e) => setTubeW(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.height}</label>
+                  <input
+                    type="number"
+                    min={1}
+                    step="any"
+                    value={tubeH}
+                    onChange={(e) => setTubeH(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+                <div className="sm:col-span-2">
+                  <label className={labelClass}>{dict.calculatorPage.thickness}</label>
+                  <input
+                    type="number"
+                    min={0.1}
+                    step="any"
+                    value={tubeThick}
+                    onChange={(e) => setTubeThick(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+              </>
+            )}
+
+            {tab === 'flat' && (
+              <>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.width}</label>
+                  <input
+                    type="number"
+                    min={1}
+                    step="any"
+                    value={flatW}
+                    onChange={(e) => setFlatW(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+                <div>
+                  <label className={labelClass}>{dict.calculatorPage.thickness}</label>
+                  <input
+                    type="number"
+                    min={0.1}
+                    step="any"
+                    value={flatThick}
+                    onChange={(e) => setFlatThick(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+              </>
+            )}
+
+            {tab === 'angle' && (
+              <div className="sm:col-span-2">
+                <label className={labelClass}>{dict.calculatorPage.standardSection}</label>
+                <select
+                  value={angleId}
+                  onChange={(e) => setAngleId(e.target.value)}
+                  className={inputClass}
+                >
+                  {ANGLE_SECTIONS.map((s) => (
+                    <option key={s.id} value={s.id}>
+                      {s.label} — {s.kgPerMeter} kg/m
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
+
+            {tab === 'channel' && (
+              <div className="sm:col-span-2">
+                <label className={labelClass}>{dict.calculatorPage.standardSection}</label>
+                <select
+                  value={channelId}
+                  onChange={(e) => setChannelId(e.target.value)}
+                  className={inputClass}
+                >
+                  {CHANNEL_SECTIONS.map((s) => (
+                    <option key={s.id} value={s.id}>
+                      {s.label} — {s.kgPerMeter} kg/m
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
+
+            {/* Common Length + Qty */}
+            <div>
+              <label className={labelClass}>{dict.calculatorPage.length}</label>
+              <div className="flex gap-2">
+                <input
+                  type="number"
+                  min={0.1}
+                  step="any"
+                  value={length}
+                  onChange={(e) => setLength(parseFloat(e.target.value) || 0)}
+                  className={inputClass}
+                />
+                <select
+                  value={lengthUnit}
+                  onChange={(e) => setLengthUnit(e.target.value as 'm' | 'ft')}
+                  className="w-28 rounded-xl border border-line bg-canvas px-2.5 py-2.5 text-xs font-bold text-ink focus:border-accent focus:outline-none"
+                >
+                  <option value="m">{dict.calculatorPage.unitM}</option>
+                  <option value="ft">{dict.calculatorPage.unitFt}</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label className={labelClass}>{dict.calculatorPage.pieces}</label>
+              <input
+                type="number"
+                min={1}
+                step="1"
+                value={pieces}
+                onChange={(e) => setPieces(parseInt(e.target.value, 10) || 0)}
+                className={inputClass}
+              />
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={addRow}
+            disabled={result.totalKg <= 0}
+            className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-5 py-3.5 text-sm font-bold text-white transition hover:bg-accent-hover disabled:opacity-50"
+          >
+            <Plus className="h-4 w-4" />
+            {dict.calculatorPage.addRow}
+          </button>
+        </div>
+
+        {/* Right: Live Result Card */}
+        <div className="flex flex-col justify-between rounded-2xl border border-accent/40 bg-steel-deep p-6 text-white lg:col-span-5">
+          <div>
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#FF9D66]">
+              <Calculator className="h-4 w-4" />
+              {dict.calculatorPage.totalWeight}
+            </div>
+            <div className="mt-4 font-display text-6xl font-bold leading-none text-white sm:text-7xl">
+              {formatKg(result.totalKg)}
+              <span className="ml-2 text-2xl font-semibold text-[#FF9D66]">kg</span>
+            </div>
+            <div className="mt-2 text-lg font-semibold text-white/80">
+              ≈ {formatMt(result.totalKg)} MT
+            </div>
+          </div>
+
+          <div className="mt-8 grid grid-cols-2 gap-3 border-t border-white/15 pt-5">
+            <div className="rounded-xl bg-white/5 p-3.5">
+              <div className="text-[11px] uppercase tracking-wider text-white/60">
+                {dict.calculatorPage.unitWeight}
+              </div>
+              <div className="mt-1 font-display text-2xl font-bold text-[#FF9D66]">
+                {result.kgPerM.toFixed(3)} kg/m
+              </div>
+            </div>
+            <div className="rounded-xl bg-white/5 p-3.5">
+              <div className="text-[11px] uppercase tracking-wider text-white/60">
+                {dict.calculatorPage.perPiece}
+              </div>
+              <div className="mt-1 font-display text-2xl font-bold text-white">
+                {formatKg(result.pieceKg)} kg
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-4 rounded-xl bg-white/5 px-3.5 py-2.5 text-xs text-white/75">
+            {result.label} — {result.detail}
+          </div>
+        </div>
+      </div>
+
+      {/* Multi-row Schedule */}
+      <div className="mt-10 rounded-2xl border border-line bg-surface p-6">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 className="font-display text-2xl font-bold uppercase text-ink">
+            {dict.calculatorPage.scheduleTitle}
+          </h2>
+          {schedule.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setSchedule([])}
+              className="text-xs font-semibold text-red-500 hover:underline"
+            >
+              {dict.calculatorPage.clearSchedule}
+            </button>
+          )}
+        </div>
+
+        {schedule.length === 0 ? (
+          <p className="mt-4 rounded-xl border border-dashed border-line bg-canvas px-4 py-8 text-center text-sm text-muted">
+            {dict.calculatorPage.emptySchedule}
+          </p>
+        ) : (
+          <>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead className="border-b border-line bg-subtle/60 text-xs uppercase tracking-wider text-muted">
+                  <tr>
+                    <th className="px-4 py-3">#</th>
+                    <th className="px-4 py-3">Item</th>
+                    <th className="px-4 py-3">Spec</th>
+                    <th className="px-4 py-3 text-right">kg</th>
+                    <th className="px-4 py-3 text-right">MT</th>
+                    <th className="px-4 py-3" />
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {schedule.map((row, idx) => (
+                    <tr key={row.id}>
+                      <td className="px-4 py-3 text-muted">{idx + 1}</td>
+                      <td className="px-4 py-3 font-semibold text-ink">{row.label}</td>
+                      <td className="px-4 py-3 text-muted">{row.detail}</td>
+                      <td className="px-4 py-3 text-right font-semibold text-ink">
+                        {formatKg(row.totalKg)}
+                      </td>
+                      <td className="px-4 py-3 text-right font-semibold text-accent">
+                        {formatMt(row.totalKg)}
+                      </td>
+                      <td className="px-4 py-3 text-right">
+                        <button
+                          type="button"
+                          onClick={() => removeRow(row.id)}
+                          aria-label="Remove row"
+                          className="rounded p-1 text-muted hover:text-red-500"
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <div className="mt-5 flex flex-col items-start justify-between gap-4 border-t border-line pt-5 sm:flex-row sm:items-center">
+              <div className="flex flex-wrap gap-6">
+                <div>
+                  <div className="text-xs font-semibold uppercase tracking-wider text-muted">
+                    {dict.calculatorPage.totalKg}
+                  </div>
+                  <div className="font-display text-3xl font-bold text-ink">
+                    {formatKg(scheduleTotalKg)} kg
+                  </div>
+                </div>
+                <div>
+                  <div className="text-xs font-semibold uppercase tracking-wider text-muted">
+                    {dict.calculatorPage.totalMt}
+                  </div>
+                  <div className="font-display text-3xl font-bold text-accent">
+                    {formatMt(scheduleTotalKg)} MT
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={handleAddAllToCart}
+                  className="inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-bold text-white transition hover:bg-accent-hover"
+                >
+                  <ShoppingBag className="h-4 w-4" />
+                  {dict.calculatorPage.addAllToCart}
+                </button>
+                <a
+                  href={waUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#1F9D55] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#198246]"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  {dict.calculatorPage.sendEstimateWa}
+                </a>
+              </div>
+            </div>
+          </>
+        )}
+      </div>
+
+      <p className="mt-6 rounded-xl border border-line bg-subtle/70 px-4 py-3 text-xs leading-relaxed text-muted">
+        {dict.calculatorPage.disclaimer}
+      </p>
+    </div>
+  );
+}
+
