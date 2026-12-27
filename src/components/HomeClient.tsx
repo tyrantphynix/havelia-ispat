@@ -25,7 +25,7 @@ import { buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
 export function HomeClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
-  const featuredProducts = products.filter((p) => p.featured).slice(0, 6);
+  const featuredProducts = products.filter((p) => p.featured).slice(0, 9);
   const featuredProjects = projects.slice(0, 4);
   const whyIcons = [ShieldCheck, MapPin, Layers, Truck];
 
@@ -167,8 +167,8 @@ export function HomeClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
           />
         </div>
 
-        <div className="marquee-wrap relative mt-4 overflow-hidden py-2">
-          <div className="marquee-track gap-4 px-2">
+        <div className="marquee-wrap relative mt-6 overflow-hidden py-4">
+          <div className="marquee-track gap-5 px-2.5">
             {[...brands, ...brands].map((brand, i) => (
               <Link
                 key={`${brand.id}-${i}`}

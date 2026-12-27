@@ -26,10 +26,10 @@ export function Footer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
           {/* Brand */}
           <div className="lg:col-span-4">
             <Link href={`/${lang}`} className="inline-flex items-center gap-3">
-              <LogoMark className="h-10 w-10" />
+              <LogoMark className="h-11 w-11" />
               <div>
-                <div className="font-display text-2xl font-bold uppercase tracking-wide text-white">
-                  {company.shortName[lang]}
+                <div className="font-display text-xl font-bold uppercase leading-tight tracking-wide text-white sm:text-2xl">
+                  {company.footerDisplayName}
                 </div>
                 <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#FF7A2F]">
                   {dict.common.since} {company.foundedYear} • {company.tagline[lang]}

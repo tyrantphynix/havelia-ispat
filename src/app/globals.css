@@ -94,7 +94,7 @@ select {
 .marquee-track {
   display: flex;
   width: max-content;
-  animation: hi-marquee 34s linear infinite;
+  animation: hi-marquee 48s linear infinite;
 }
 
 .marquee-wrap:hover .marquee-track {

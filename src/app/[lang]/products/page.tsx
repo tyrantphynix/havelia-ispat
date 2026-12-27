@@ -20,8 +20,8 @@ export async function generateMetadata({
         : 'Products Catalog — Steel, TMT, Pipes, Plates, Roofing & Cement',
     description:
       lang === 'hi'
-        ? 'हवेलिया इस्पात की 16 मुख्य उत्पाद श्रेणियाँ देखें और सीधे कोट लिस्ट में जोड़ें।'
-        : 'Browse 16 core steel, structural, roofing, hardware, cement & waterproofing product lines and build your combined RFQ quote list.',
+        ? 'आरएमसी सहित हवेलिया इस्पात की 17 मुख्य उत्पाद श्रेणियाँ देखें और सीधे कोट लिस्ट में जोड़ें।'
+        : 'Browse 17 core steel, structural, roofing, hardware, cement, waterproofing & RMC product lines and build your combined RFQ quote list.',
     alternates: {
       canonical: `${company.domain}/${lang}/products/`,
       languages: {

@@ -4,6 +4,7 @@ import productsJson from '@/data/products.json';
 import brandsJson from '@/data/brands.json';
 import projectsJson from '@/data/projects.json';
 import downloadsJson from '@/data/downloads.json';
+import clientsJson from '@/data/clients.json';
 
 export type QuoteUnit = 'MT' | 'Kg' | 'Pieces' | 'Bundles' | 'Bags' | 'Sheets';
 
@@ -87,6 +88,7 @@ export const products = productsJson as Product[];
 export const brands = brandsJson as Brand[];
 export const projects = projectsJson as ProjectItem[];
 export const downloads = downloadsJson as DownloadItem[];
+export const clients = clientsJson;
 
 export const QUOTE_UNITS: QuoteUnit[] = ['MT', 'Kg', 'Pieces', 'Bundles', 'Bags', 'Sheets'];
 

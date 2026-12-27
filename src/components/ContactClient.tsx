@@ -433,20 +433,22 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
                     >
                       <Phone className="h-4 w-4" />
                     </a>
-                    <a
-                      href={buildWhatsAppUrl(
-                        lang === 'hi'
-                          ? `नमस्ते ${person.nameHi} जी, मुझे कोटेशन चाहिए।`
-                          : `Hello ${person.name}, I would like to request a quote.`,
-                        person.whatsapp
-                      )}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={`WhatsApp ${person.name}`}
-                      className="rounded-lg bg-[#1F9D55] p-2 text-white hover:bg-[#198246]"
-                    >
-                      <MessageCircle className="h-4 w-4" />
-                    </a>
+                    {person.whatsapp && (
+                      <a
+                        href={buildWhatsAppUrl(
+                          lang === 'hi'
+                            ? `नमस्ते ${person.nameHi} जी, मुझे कोटेशन चाहिए।`
+                            : `Hello ${person.name}, I would like to request a quote.`,
+                          person.whatsapp
+                        )}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`WhatsApp ${person.name}`}
+                        className="rounded-lg bg-[#1F9D55] p-2 text-white hover:bg-[#198246]"
+                      >
+                        <MessageCircle className="h-4 w-4" />
+                      </a>
+                    )}
                   </div>
                 </div>
               ))}

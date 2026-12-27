@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: '%s | Havelia Ispat',
   },
   description:
-    'Authorized multi-brand stockist of TMT steel bars, structural sections, hollow pipes, HR/CR plates, coils, colour roofing sheets, cement & waterproofing in Reliance MET City (Jhajjar) & Gurugram since 1999.',
+    'Authorized multi-brand stockist of TMT steel bars, structural sections, hollow pipes, HR/CR plates, coils, colour roofing sheets, cement, waterproofing & RMC — Pan-India direct warehouse dispatch from Jharsa (Gurugram) & Reliance MET City (Jhajjar).',
 };
 
 const themeInitScript = `

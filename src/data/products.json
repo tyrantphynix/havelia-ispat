@@ -325,8 +325,8 @@
       "hi": "मैन्युफैक्चरिंग, स्लिटिंग और रोल-फॉर्मिंग के लिए मिल-पैक्ड HR, CR और GI स्टील कॉइल।"
     },
     "description": {
-      "en": "Bulk industrial coil supply with consistent gauge tolerance and clean surface quality, ready for tube mills, PEB purlin lines, panel fabricators, and OEM press shops across Reliance MET City and NCR.",
-      "hi": "ट्यूब मिल, पीईबी पर्लिन लाइन, पैनल फैब्रिकेटर और ओईएम उद्योगों के लिए एकसमान मोटाई व उच्च सतह गुणवत्ता वाली बल्क स्टील कॉइल।"
+      "en": "Bulk industrial coil supply with consistent gauge tolerance and clean surface quality, ready for tube mills, PEB purlin lines, panel fabricators, and OEM press shops with direct Pan-India warehouse dispatch.",
+      "hi": "ट्यूब मिल, पीईबी पर्लिन लाइन, पैनल फैब्रिकेटर और ओईएम उद्योगों के लिए एकसमान मोटाई व उच्च सतह गुणवत्ता वाली बल्क स्टील कॉइल — सीधे वेयरहाउस से पैन-इंडिया डिस्पैच।"
     },
     "brands": ["jsw"],
     "specs": [
@@ -493,6 +493,37 @@
     "applications": {
       "en": ["Terrace & roof seepage protection", "Basements, retaining walls & sumps", "Machine foundation grouting", "Expansion joints & concrete repairs"],
       "hi": ["छत व टेरेस सीलन सुरक्षा", "बेसमेंट व पानी की टंकी", "मशीन फाउंडेशन ग्राउटिंग", "एक्सपैंशन जॉइंट व कंक्रीट रिपेयर"]
+    }
+  },
+  {
+    "slug": "rmc-ready-mix-concrete",
+    "category": "cement",
+    "image": "/images/rmc-concrete.jpg",
+    "featured": true,
+    "defaultUnit": "MT",
+    "calculatorType": "none",
+    "name": {
+      "en": "RMC (Ready Mix Concrete)",
+      "hi": "आरएमसी (रेडी मिक्स कंक्रीट)"
+    },
+    "shortDescription": {
+      "en": "Quality-tested Ready Mix Concrete of reputed brands supplied directly via Transit Mixers and boom pumps for project pours.",
+      "hi": "प्रोजेक्ट ढलाई के लिए ट्रांजिट मिक्सर और बूम पंप द्वारा सीधे सप्लाई होने वाला प्रतिष्ठित ब्रांडों का आरएमसी (रेडी मिक्स कंक्रीट)।"
+    },
+    "description": {
+      "en": "We supply batch-controlled Ready Mix Concrete (RMC) of reputed brands for industrial floors, warehouse slabs, foundations, columns, and commercial RCC works — coordinated directly with certified batching plants for timely, consistent pours.",
+      "hi": "हम इंडस्ट्रियल फ्लोर, वेयरहाउस स्लैब, नींव, कॉलम और कमर्शियल आरसीसी कार्यों के लिए प्रतिष्ठित ब्रांडों का गुणवत्ता-नियंत्रित रेडी मिक्स कंक्रीट (RMC) उपलब्ध कराते हैं — समय पर और एकसमान ढलाई के लिए सीधे प्रमाणित बैचिंग प्लांट से समन्वित सप्लाई।"
+    },
+    "brands": ["ultratech", "ambuja-cement", "jsw-cement", "jk-lakshmi"],
+    "specs": [
+      { "label": { "en": "Concrete Grades", "hi": "कंक्रीट ग्रेड" }, "value": "M10, M15, M20, M25, M30, M35, M40, M50+" },
+      { "label": { "en": "Dispatch Mode", "hi": "डिस्पैच माध्यम" }, "value": "Transit Mixer (TM) / Line & Boom Pump" },
+      { "label": { "en": "Supply Source", "hi": "सप्लाई स्रोत" }, "value": "Reputed Certified RMC Brands" },
+      { "label": { "en": "Reference Standard", "hi": "मानक (IS कोड)" }, "value": "IS 4926 (Indicative)" }
+    ],
+    "applications": {
+      "en": ["Industrial factory & warehouse slabs", "Heavy machine & raft foundations", "Multi-storey RCC columns & beams", "Roads, aprons & commercial infrastructure"],
+      "hi": ["इंडस्ट्रियल फैक्ट्री व गोदाम स्लैब", "भारी मशीन व राफ्ट फाउंडेशन", "बहुमंजिला आरसीसी कॉलम व बीम", "सड़क, एप्रन व कमर्शियल इंफ्रास्ट्रक्चर"]
     }
   }
 ]

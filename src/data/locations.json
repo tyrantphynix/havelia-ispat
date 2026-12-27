@@ -1,63 +1,18 @@
 [
   {
-    "id": "met-city",
+    "id": "gurugram",
     "isPrimary": true,
     "badge": {
-      "en": "New Industrial Hub",
-      "hi": "नया इंडस्ट्रियल हब"
+      "en": "Head Office",
+      "hi": "मुख्य कार्यालय"
     },
     "name": {
-      "en": "Reliance MET City Branch, Jhajjar",
-      "hi": "रिलायंस एमईटी सिटी शाखा, झज्जर"
+      "en": "Jharsa, Gurugram Head Office",
+      "hi": "झारसा, गुरुग्राम मुख्य कार्यालय"
     },
     "shortName": {
-      "en": "Reliance MET City",
-      "hi": "रिलायंस एमईटी सिटी"
-    },
-    "address": {
-      "en": "Plot No. 42, Street No. 12, Sector 7B, Reliance MET City, Jhajjar, Haryana 124515",
-      "hi": "प्लॉट नं. 42, गली नं. 12, सेक्टर 7B, रिलायंस एमईटी सिटी, झज्जर, हरियाणा 124515"
-    },
-    "landmark": {
-      "en": "Sector 7B Industrial Zone, Reliance MET City",
-      "hi": "सेक्टर 7B इंडस्ट्रियल ज़ोन, रिलायंस एमईटी सिटी"
-    },
-    "city": "Jhajjar",
-    "state": "Haryana",
-    "postalCode": "124515",
-    "phone": "+919310155100",
-    "phoneDisplay": "+91 93101 55100",
-    "altPhone": "+919817959238",
-    "altPhoneDisplay": "+91 98179 59238",
-    "hours": {
-      "en": "Mon – Sat: 9:00 AM – 7:00 PM",
-      "hi": "सोमवार – शनिवार: सुबह 9:00 – शाम 7:00"
-    },
-    "description": {
-      "en": "Strategically located inside Reliance MET City to provide rapid, same-day steel, structural, roofing, cement, and construction supply to factories, warehouses, and infrastructure contractors.",
-      "hi": "फैक्ट्रियों, गोदामों और इंफ्रास्ट्रक्चर कॉन्ट्रैक्टर्स को स्टील, स्ट्रक्चरल, रूफिंग, सीमेंट और निर्माण सामग्री की त्वरित आपूर्ति के लिए रिलायंस एमईटी सिटी में स्थित।"
-    },
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sector+7B+Reliance+MET+City+Jhajjar+Haryana",
-    "embedUrl": "https://maps.google.com/maps?q=Sector%207B%20Reliance%20MET%20City%20Jhajjar%20Haryana&t=&z=13&ie=UTF8&iwloc=&output=embed",
-    "serviceAreas": {
-      "en": ["Reliance MET City", "Jhajjar", "Farukhnagar", "Badli", "Bahadurgarh", "KMP Corridor"],
-      "hi": ["रिलायंस एमईटी सिटी", "झज्जर", "फरुखनगर", "बादली", "बहादुरगढ़", "केएमपी कॉरिडोर"]
-    }
-  },
-  {
-    "id": "gurugram",
-    "isPrimary": false,
-    "badge": {
-      "en": "Established Branch",
-      "hi": "स्थापित शाखा"
-    },
-    "name": {
-      "en": "Gurugram Head Office (Jharsa Chowk)",
-      "hi": "गुरुग्राम मुख्य कार्यालय (झारसा चौक)"
-    },
-    "shortName": {
-      "en": "Gurugram",
-      "hi": "गुरुग्राम"
+      "en": "Jharsa (Gurugram)",
+      "hi": "झारसा (गुरुग्राम)"
     },
     "address": {
       "en": "Jharsa Chowk, Jharsa Road, Sector 31, Gurugram, Haryana 122001",
@@ -72,23 +27,66 @@
     "postalCode": "122001",
     "phone": "+919310155100",
     "phoneDisplay": "+91 93101 55100",
-    "altPhone": "+919817959238",
-    "altPhoneDisplay": "+91 98179 59238",
+    "altPhone": "+919312855111",
+    "altPhoneDisplay": "+91 93128 55111",
     "hours": {
       "en": "Mon – Sat: 9:00 AM – 7:00 PM",
       "hi": "सोमवार – शनिवार: सुबह 9:00 – शाम 7:00"
     },
     "description": {
-      "en": "Our long-standing Gurugram center serving commercial builders, residential developers, fabricators, and contractors across Gurugram, Sohna, Manesar, and Delhi-NCR.",
-      "hi": "गुरुग्राम, सोहना, मानेसर और दिल्ली-एनसीआर के कमर्शियल बिल्डरों, रेजिडेंशियल डेवलपर्स, फैब्रिकेटर्स और ठेकेदारों की सेवा करने वाला हमारा स्थापित केंद्र।"
+      "en": "Our long-standing Head Office coordinating Pan-India project dispatches directly from company warehouses, alongside local retail and contractor supply in Delhi-NCR.",
+      "hi": "कंपनी वेयरहाउस से सीधे पैन-इंडिया प्रोजेक्ट डिस्पैच के साथ-साथ दिल्ली-एनसीआर में रिटेल व कॉन्ट्रैक्टर सप्लाई का समन्वय करने वाला हमारा स्थापित मुख्य कार्यालय।"
     },
     "googleMapsUrl": "https://share.google/3mz2ngLLKIVlnVwDM",
     "embedUrl": "https://maps.google.com/maps?q=Havelia%20Ispat%20Trading%20Private%20Limited%20Gurugram%20Haryana&t=&z=14&ie=UTF8&iwloc=&output=embed",
     "serviceAreas": {
-      "en": ["Gurugram", "Manesar", "Sohna", "Dwarka Expressway", "Golf Course Ext.", "Delhi-NCR"],
-      "hi": ["गुरुग्राम", "मानेसर", "सोहना", "द्वारका एक्सप्रेसवे", "गोल्फ कोर्स एक्सटेंशन", "दिल्ली-एनसीआर"]
+      "en": ["Pan India Project Supplies", "Direct Mill/Warehouse Dispatch", "Local Retail (Delhi-NCR)", "Gurugram & Manesar"],
+      "hi": ["पैन-इंडिया प्रोजेक्ट सप्लाई", "डायरेक्ट मिल/वेयरहाउस डिस्पैच", "लोकल रिटेल (दिल्ली-एनसीआर)", "गुरुग्राम व मानेसर"]
+    }
+  },
+  {
+    "id": "met-city",
+    "isPrimary": false,
+    "badge": {
+      "en": "Industrial Hub",
+      "hi": "इंडस्ट्रियल हब"
     },
-    "_note": "Address updated directly from client visiting card (HO.: Jharsa Chowk, Jharsa Road, Sector 31, Gurugram - 122001)."
+    "name": {
+      "en": "Reliance MET City Branch, Jhajjar",
+      "hi": "रिलायंस एमईटी सिटी शाखा, झज्जर"
+    },
+    "shortName": {
+      "en": "MET City (Jhajjar)",
+      "hi": "एमईटी सिटी (झज्जर)"
+    },
+    "address": {
+      "en": "Plot No. 42, Street No. 12, Sector 7B, Reliance MET City, Jhajjar, Haryana 124515",
+      "hi": "प्लॉट नं. 42, गली नं. 12, सेक्टर 7B, रिलायंस एमईटी सिटी, झज्जर, हरियाणा 124515"
+    },
+    "landmark": {
+      "en": "Sector 7B Industrial Zone, Reliance MET City",
+      "hi": "सेक्टर 7B इंडस्ट्रियल ज़ोन, रिलायंस एमईटी सिटी"
+    },
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "postalCode": "124515",
+    "phone": "+919310155100",
+    "phoneDisplay": "+91 93101 55100",
+    "altPhone": "+919312855111",
+    "altPhoneDisplay": "+91 93128 55111",
+    "hours": {
+      "en": "Mon – Sat: 9:00 AM – 7:00 PM",
+      "hi": "सोमवार – शनिवार: सुबह 9:00 – शाम 7:00"
+    },
+    "description": {
+      "en": "Strategically positioned inside Reliance MET City to support factories, PEB warehouses, and Pan-India project orders with fast, coordinated company-warehouse dispatches.",
+      "hi": "फैक्ट्रियों, पीईबी गोदामों और पैन-इंडिया प्रोजेक्ट ऑर्डर के लिए कंपनी वेयरहाउस से तेज़ एवं व्यवस्थित डिस्पैच हेतु रिलायंस एमईटी सिटी में स्थित।"
+    },
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sector+7B+Reliance+MET+City+Jhajjar+Haryana",
+    "embedUrl": "https://maps.google.com/maps?q=Sector%207B%20Reliance%20MET%20City%20Jhajjar%20Haryana&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    "serviceAreas": {
+      "en": ["Pan India Bulk Orders", "Reliance MET City", "Jhajjar & Farukhnagar", "KMP Corridor"],
+      "hi": ["पैन-इंडिया बल्क ऑर्डर", "रिलायंस एमईटी सिटी", "झज्जर व फरुखनगर", "केएमपी कॉरिडोर"]
+    }
   }
 ]
-

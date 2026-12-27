@@ -1,9 +1,21 @@
 'use client';
 
 import React, { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ChevronLeft, ChevronRight, MapPin, Maximize2, X } from 'lucide-react';
-import { projects } from '@/lib/data';
+import {
+  ArrowRight,
+  Building2,
+  ChevronLeft,
+  ChevronRight,
+  Globe2,
+  MapPin,
+  Maximize2,
+  Search,
+  Truck,
+  X,
+} from 'lucide-react';
+import { clients, projects } from '@/lib/data';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
 const PROJECT_KEYS = ['all', 'industrial', 'commercial', 'residential', 'bulk-supply'] as const;
@@ -11,8 +23,12 @@ const PROJECT_KEYS = ['all', 'industrial', 'commercial', 'residential', 'bulk-su
 export function ProjectsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
   const [filter, setFilter] = useState<string>('all');
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
+  const [clientQuery, setClientQuery] = useState('');
 
   const visible = filter === 'all' ? projects : projects.filter((p) => p.category === filter);
+  const filteredClients = clients.names.filter((c) =>
+    c.toLowerCase().includes(clientQuery.trim().toLowerCase())
+  );
 
   useEffect(() => {
     if (lightboxIdx === null) return;
@@ -31,7 +47,90 @@ export function ProjectsClient({ lang, dict }: { lang: Lang; dict: Dictionary })
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-      {/* Filters */}
+      {/* Highlights Strip: Pan India + RMC */}
+      <div className="mb-10 grid gap-4 md:grid-cols-2">
+        <div className="flex items-start gap-4 rounded-2xl border border-accent/35 bg-accent-soft/60 p-5 dark:bg-accent-soft">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-accent text-white">
+            <Globe2 className="h-5 w-5" />
+          </div>
+          <div>
+            <div className="font-display text-xl font-bold uppercase tracking-wide text-ink">
+              {clients.panIndiaBadge[lang]}
+            </div>
+            <p className="mt-1 text-xs leading-relaxed text-muted">
+              {lang === 'hi'
+                ? 'कंपनी वेयरहाउस से सीधे पूरे भारत में प्रोजेक्ट ऑर्डर की डिस्पैच (दिल्ली-एनसीआर में रिटेल सुविधा उपलब्ध)।'
+                : 'Most project material is dispatched directly from company warehouses across India, with local retail available in Delhi-NCR.'}
+            </p>
+          </div>
+        </div>
+
+        <Link
+          href={`/${lang}/products/rmc-ready-mix-concrete`}
+          className="group flex items-start justify-between gap-4 rounded-2xl border border-line bg-surface p-5 transition hover:border-accent hover:shadow-industrial"
+        >
+          <div className="flex items-start gap-4">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-steel-deep text-[#FF7A2F]">
+              <Truck className="h-5 w-5" />
+            </div>
+            <div>
+              <div className="font-display text-xl font-bold uppercase tracking-wide text-ink group-hover:text-accent">
+                {lang === 'hi' ? 'आरएमसी (रेडी मिक्स कंक्रीट)' : 'RMC (Ready Mix Concrete)'}
+              </div>
+              <p className="mt-1 text-xs leading-relaxed text-muted">
+                {clients.rmcCallout[lang]}
+              </p>
+            </div>
+          </div>
+          <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-accent transition group-hover:translate-x-0.5" />
+        </Link>
+      </div>
+
+      {/* Satisfied Clients Directory */}
+      <section className="mb-16 rounded-2xl border border-line bg-surface p-6 sm:p-8">
+        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-accent">
+              <span className="h-0.5 w-6 bg-accent" />
+              {lang === 'hi' ? 'विश्वसनीय ग्राहक सूची' : 'Clientele & Partnerships'}
+            </span>
+            <h2 className="mt-2 font-display text-3xl font-bold uppercase leading-tight text-ink sm:text-4xl">
+              {clients.headline[lang]}
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm text-muted">
+              {clients.subheadline[lang]}
+            </p>
+          </div>
+          <div className="relative w-full md:w-64">
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
+            <input
+              type="text"
+              value={clientQuery}
+              onChange={(e) => setClientQuery(e.target.value)}
+              placeholder={lang === 'hi' ? 'क्लाइंट नाम खोजें...' : 'Filter client list...'}
+              className="w-full rounded-xl border border-line bg-canvas py-2 pl-9 pr-3 text-sm text-ink placeholder:text-muted/75 focus:border-accent focus:outline-none"
+            />
+          </div>
+        </div>
+
+        <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {filteredClients.map((clientName) => (
+            <div
+              key={clientName}
+              className="flex items-center gap-3 rounded-xl border border-line bg-canvas px-4 py-3 text-sm font-semibold text-ink transition hover:border-accent/50"
+            >
+              <Building2 className="h-4 w-4 shrink-0 text-accent" />
+              <span>{clientName}</span>
+            </div>
+          ))}
+        </div>
+
+        <p className="mt-5 text-center text-sm font-semibold italic text-muted">
+          {clients.moreText[lang]}
+        </p>
+      </section>
+
+      {/* Supply Gallery Filters */}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap gap-2">
           {PROJECT_KEYS.map((key) => {
@@ -67,7 +166,7 @@ export function ProjectsClient({ lang, dict }: { lang: Lang; dict: Dictionary })
         <span className="text-xs text-muted">{dict.projectsPage.clickToExpand}</span>
       </div>
 
-      {/* Grid */}
+      {/* Photo Grid */}
       <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {visible.map((item, idx) => (
           <button
@@ -154,7 +253,7 @@ export function ProjectsClient({ lang, dict }: { lang: Lang; dict: Dictionary })
               <img
                 src={activeItem.image}
                 alt={activeItem.title[lang]}
-                className="max-h-[70vh] w-full object-contain bg-black"
+                className="max-h-[70vh] w-full bg-black object-contain"
               />
               <div className="p-5 text-white">
                 <div className="text-xs font-semibold uppercase tracking-wider text-[#FF9D66]">
@@ -185,4 +284,3 @@ export function ProjectsClient({ lang, dict }: { lang: Lang; dict: Dictionary })
     </div>
   );
 }
-

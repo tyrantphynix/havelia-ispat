@@ -14,12 +14,12 @@ export async function generateMetadata({
   return {
     title:
       lang === 'hi'
-        ? 'हवेलिया इस्पात | स्टील, टीएमटी, पाइप, रूफिंग व सीमेंट सप्लायर (रिलायंस एमईटी सिटी व गुरुग्राम)'
-        : 'Havelia Ispat | Steel, TMT Bars, Pipes, Roofing & Cement — MET City & Gurugram',
+        ? 'हवेलिया इस्पात | स्टील, टीएमटी, पाइप, रूफिंग, सीमेंट व RMC (पैन-इंडिया सप्लाई)'
+        : 'Havelia Ispat | Steel, TMT Bars, Pipes, Roofing, Cement & RMC — Pan India',
     description:
       lang === 'hi'
-        ? '1999 से रिलायंस एमईटी सिटी (झज्जर) और गुरुग्राम में 16+ प्रमुख ब्रांडों के टीएमटी सरिया, स्ट्रक्चरल स्टील, पाइप, प्लेट, कॉइल, रूफिंग शीट्स और सीमेंट के अधिकृत स्टॉकिस्ट।'
-        : 'Authorized multi-brand stockist for TMT steel bars, structural sections, hollow pipes, plates, coils, colour roofing sheets, cement & waterproofing in Reliance MET City (Jhajjar) & Gurugram.',
+        ? '27+ वर्षों का विश्वास — झारसा (गुरुग्राम) व रिलायंस एमईटी सिटी (झज्जर) से 16+ प्रमुख ब्रांडों के टीएमटी, स्ट्रक्चरल स्टील, पाइप, प्लेट, कॉइल, रूफिंग, सीमेंट व आरएमसी की पैन-इंडिया सप्लाई।'
+        : 'Authorized multi-brand stockist for TMT bars, structural steel, pipes, plates, coils, roofing sheets, cement, waterproofing & RMC — Pan-India warehouse dispatch from Jharsa (Gurugram) & MET City (Jhajjar).',
     alternates: {
       canonical: `${company.domain}/${lang}/`,
       languages: {

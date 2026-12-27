@@ -5,7 +5,7 @@
     "products": "Products",
     "brands": "Brands",
     "calculator": "Calculator",
-    "projects": "Gallery",
+    "projects": "Projects",
     "downloads": "Downloads",
     "contact": "Contact",
     "quoteCart": "Quote List",
@@ -14,7 +14,7 @@
   "common": {
     "callNow": "Call Now",
     "callDirector": "Call Director",
-    "callSales": "Call Sales",
+    "callSales": "Call Sales Office",
     "whatsapp": "WhatsApp",
     "viewAll": "View All",
     "learnMore": "Learn More",
@@ -41,8 +41,8 @@
     "plates-coils": "Plates & Coils",
     "roofing": "Roofing Sheets",
     "hardware": "Fasteners & Wire",
-    "cement": "Cement",
-    "waterproofing": "Waterproofing"
+    "cement": "Cement & RMC",
+    "waterproofing": "Waterproofing & Flooring"
   },
   "brandGroups": {
     "all": "All Brands",
@@ -59,16 +59,16 @@
     "bulk-supply": "Bulk Material Supply"
   },
   "home": {
-    "eyebrow": "Reliance MET City, Jhajjar & Gurugram • Since 1999",
+    "eyebrow": "Jharsa (Gurugram) & MET City (Jhajjar) • Pan India Supplies",
     "heroTitleLine1": "BUILD STRONG.",
     "heroTitleLine2": "BUILD WITH TRUST.",
-    "heroSubtitle": "Authorized multi-brand stockist for TMT steel bars, structural sections, hollow pipes, HR/CR plates, coils, colour roofing sheets, cement, and waterproofing — powering factories, warehouses, and homes across Delhi-NCR.",
+    "heroSubtitle": "Authorized multi-brand stockist for TMT steel bars, structural sections, hollow pipes, HR/CR plates, coils, colour roofing sheets, cement, waterproofing, and RMC (Ready Mix Concrete) — with direct company-warehouse dispatch across India and retail in Delhi-NCR.",
     "ctaPrimary": "Explore Product Catalog",
     "ctaSecondary": "Steel Weight Calculator",
     "ctaQuote": "Request Bulk Quote",
     "heroBadge1": "16+ Authorized Brands",
-    "heroBadge2": "2 Strategic NCR Hubs",
-    "heroBadge3": "Fast Site Dispatch",
+    "heroBadge2": "Pan India Project Supplies",
+    "heroBadge3": "Direct Warehouse Dispatch",
     "brandsEyebrow": "Authorized Partner Brands",
     "brandsTitle": "Direct From India's Most Trusted Manufacturers",
     "brandsSubtitle": "Genuine, mill-certified steel, cement, and construction chemical brands stocked under one roof.",
@@ -88,8 +88,8 @@
         "desc": "Direct sourcing across 16+ top manufacturers including Tata, JSW, Jindal, SAIL, APL Apollo, UltraTech & Dr. Fixit."
       },
       {
-        "title": "Dual-Hub NCR Logistics",
-        "desc": "Rapid dispatches from both our new Reliance MET City (Jhajjar) hub and our established Gurugram center."
+        "title": "Pan-India Direct Dispatch",
+        "desc": "Direct company-warehouse dispatches for project orders across India, supported by our Jharsa (Gurugram) Head Office and Reliance MET City (Jhajjar) hub."
       },
       {
         "title": "Mixed-Load Convenience",
@@ -102,41 +102,41 @@
     ],
     "locationsEyebrow": "Two Strategic Locations",
     "locationsTitle": "Closer To Your Project Site",
-    "locationsSubtitle": "Faster turnaround and lower freight across Reliance MET City, Jhajjar, Farukhnagar, Gurugram, and Delhi-NCR.",
-    "projectsEyebrow": "Supply Showcase",
-    "projectsTitle": "Powering Industrial, Commercial & Residential Builds",
+    "locationsSubtitle": "Coordinated Pan-India dispatches from company warehouses, plus local retail supply in Delhi-NCR from our Jharsa (Gurugram) Head Office and Jhajjar hub.",
+    "projectsEyebrow": "Projects & Clients",
+    "projectsTitle": "Powering Industrial, Commercial & Residential Builds Across India",
     "finalCtaEyebrow": "Ready To Order?",
     "finalCtaTitle": "Get Today's Live Steel & Cement Quotation",
     "finalCtaText": "Build your material list in minutes or speak directly with our team for project pricing and dispatch timelines."
   },
   "about": {
     "eyebrow": "About Havelia Ispat",
-    "title": "Over Two Decades of Dependable Construction Supply",
-    "subtitle": "Havelia Ispat Trading Private Limited has served industrial developers, warehouse contractors, fabricators, and homeowners across Delhi-NCR since 1999.",
-    "storyTitle": "Built On Trust, Stock Depth & Timely Dispatch",
-    "storyP1": "What began as a focused building-material business in Gurugram has grown into a trusted multi-brand steel and infrastructure supply partner serving factories, PEB warehouses, logistics parks, commercial towers, and residential developments.",
-    "storyP2": "With the launch of our dedicated branch inside Reliance MET City, Jhajjar, we now bring our 16+ brand portfolio and ready steel-yard stock even closer to one of North India's fastest-growing industrial corridors.",
+    "title": "27+ Years of Dependable Construction Supply",
+    "subtitle": "Havelia Ispat Trading Pvt. Ltd. supplies steel, structural materials, cement, waterproofing, and RMC across India — starting work in 1999 and formally incorporating in 2004.",
+    "storyTitle": "Built On Trust, Direct Dispatch & Pan-India Reach",
+    "storyP1": "Beginning in 1999 with dedicated construction-material trading in Gurugram, we opened our formal office and established Havelia Ispat Trading Pvt. Ltd. in 2004. Today, most project dispatches move directly from company warehouses across India, while local retail continues across Delhi-NCR.",
+    "storyP2": "Operating from our Head Office at Jharsa Chowk (Gurugram) alongside our industrial branch at Sector 7B, Reliance MET City (Jhajjar), we now supply 16+ leading brands, 17 product lines, and reputed-brand RMC (Ready Mix Concrete) for factories, PEB warehouses, contractors, and homeowners.",
     "timelineTitle": "Our Journey",
     "timeline": [
       {
         "year": "1999",
-        "title": "Foundation in Gurugram",
-        "desc": "Started supplying quality steel, TMT bars, and cement to contractors and local builders across Gurugram."
+        "title": "Started the Work",
+        "desc": "Began groundwork and construction-material trading in Gurugram — supplying steel, TMT bars, and cement to local builders and contractors."
       },
       {
-        "year": "2010s",
-        "title": "Multi-Brand Portfolio Expansion",
-        "desc": "Expanded into structural steel, hollow tubes, HR/CR plates, roofing sheets, fasteners, and waterproofing chemicals."
+        "year": "2004",
+        "title": "Formal Office & Company Incorporation",
+        "desc": "Opened our dedicated office at Jharsa, Gurugram and formally incorporated the company to scale structured multi-brand supply operations."
       },
       {
         "year": "Growth",
-        "title": "Serving Industrial NCR",
-        "desc": "Trusted supply partner for warehouses, godowns, factories, fabricators, and commercial RCC projects."
+        "title": "Pan-India Project Supplies",
+        "desc": "Expanded into structural steel, hollow pipes, HR/CR plates, coils, roofing sheets, waterproofing, and RMC — dispatching directly from company warehouses across India."
       },
       {
         "year": "Now",
-        "title": "New Reliance MET City Hub",
-        "desc": "Opened Sector 7B, Reliance MET City (Jhajjar) branch for rapid industrial dispatch alongside our Gurugram hub."
+        "title": "Jharsa HO & Reliance MET City Hub",
+        "desc": "Serving Pan-India industrial & commercial projects from our Jharsa (Gurugram) Head Office and new Sector 7B, Reliance MET City (Jhajjar) branch."
       }
     ],
     "teamEyebrow": "Direct Leadership Access",
@@ -155,7 +155,7 @@
   "productsPage": {
     "eyebrow": "Product Catalog",
     "title": "Steel, Structural, Roofing & Construction Materials",
-    "subtitle": "Browse all 16 core product lines. Filter by category or authorized brand, inspect reference specs, and add items to your combined Quote List.",
+    "subtitle": "Browse all 17 core product lines including RMC (Ready Mix Concrete). Filter by category or authorized brand, inspect reference specs, and add items to your combined Quote List.",
     "brandFilterLabel": "Filter by Brand",
     "allBrands": "All Brands",
     "showingCount": "Showing {count} product lines",
@@ -209,9 +209,9 @@
     "disclaimer": "Weights shown are theoretical estimates based on standard mild steel density (7.85 g/cm³) and nominal IS section tables. Actual rolling weights carry standard mill tolerances."
   },
   "projectsPage": {
-    "eyebrow": "Supply Gallery",
-    "title": "Representative Projects & Yard Supplies",
-    "subtitle": "Explore the industrial, commercial, residential, and bulk material categories supplied by Havelia Ispat across NCR.",
+    "eyebrow": "Projects & Clients",
+    "title": "Pan-India Projects, Supplies & Trusted Clients",
+    "subtitle": "Explore our industrial, commercial, residential, and bulk project supplies — plus satisfied homeowners, builders, institutions, and contractors we have served across India.",
     "clickToExpand": "Click any image to view larger",
     "close": "Close",
     "noteBanner": "Gallery uses curated industrial visuals until final site photographs are uploaded. Swap files easily inside public/images/ or src/data/projects.json."
@@ -225,7 +225,7 @@
   "contactPage": {
     "eyebrow": "Contact & Request a Quote",
     "title": "Two Strategic Hubs. Direct Response.",
-    "subtitle": "Visit our Reliance MET City (Jhajjar) or Gurugram branch, call our team directly, or submit your material list for today's live quote.",
+    "subtitle": "Visit our Jharsa (Gurugram) Head Office or Reliance MET City (Jhajjar) branch, call directly, or send your material list for today's live Pan-India quote.",
     "formTitle": "Request a Quotation (RFQ)",
     "formSubtitle": "Your Quote List items are attached automatically. Submit via email or send straight to WhatsApp.",
     "preferredBranch": "Preferred Dispatch Branch",
@@ -262,7 +262,7 @@
     "items": "items"
   },
   "footer": {
-    "aboutText": "Authorized multi-brand stockist and supplier of steel, TMT bars, structural sections, hollow pipes, plates, coils, roofing sheets, cement, and waterproofing chemicals across Gurugram, Reliance MET City, and Delhi-NCR since 1999.",
+    "aboutText": "Authorized multi-brand stockist & supplier of steel, TMT bars, structural sections, hollow pipes, plates, coils, roofing sheets, cement, waterproofing, and RMC — Pan-India direct warehouse dispatch & retail in Delhi-NCR. 27+ years of trust (started 1999, incorporated 2004).",
     "quickLinks": "Quick Links",
     "locations": "Our Branches",
     "directContact": "Direct Contact",
