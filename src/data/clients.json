@@ -4,8 +4,8 @@
     "hi": "संतुष्ट मकान मालिक, बिल्डर्स व कॉन्ट्रैक्टर्स"
   },
   "subheadline": {
-    "en": "Trusted across Pan-India project supplies — from industrial plants and educational trusts to corporate builders and civil contractors.",
-    "hi": "पैन-इंडिया प्रोजेक्ट सप्लाई में विश्वसनीय — इंडस्ट्रियल प्लांट और शैक्षणिक ट्रस्ट से लेकर कॉर्पोरेट बिल्डर्स और सिविल कॉन्ट्रैक्टर्स तक।"
+    "en": "Trusted across Pan-India project supplies — from industrial plants, automotive networks, and educational trusts to civil contractors and developers.",
+    "hi": "पैन-इंडिया प्रोजेक्ट सप्लाई में विश्वसनीय — इंडस्ट्रियल प्लांट, ऑटोमोटिव नेटवर्क और शैक्षणिक ट्रस्ट से लेकर सिविल कॉन्ट्रैक्टर्स व डेवलपर्स तक।"
   },
   "moreText": {
     "en": "…and many more private and government contractors across India.",
@@ -15,40 +15,216 @@
     "en": "Pan India Deals in Project Supplies",
     "hi": "पैन-इंडिया प्रोजेक्ट सप्लाई सेवाएँ"
   },
-  "rmcCallout": {
-    "en": "We also provide RMC (Ready Mix Concrete) of reputed brands.",
-    "hi": "हम प्रतिष्ठित ब्रांडों का आरएमसी (रेडी मिक्स कंक्रीट) भी उपलब्ध कराते हैं।"
+  "categories": {
+    "all": { "en": "All Clients", "hi": "सभी क्लाइंट्स" },
+    "infra": { "en": "Infrastructure & Civil", "hi": "इंफ्रास्ट्रक्चर व सिविल" },
+    "auto": { "en": "Automotive & Industrial", "hi": "ऑटोमोटिव व इंडस्ट्रियल" },
+    "institutions": { "en": "Education, Trusts & Hospitality", "hi": "शिक्षा, ट्रस्ट व हॉस्पिटैलिटी" },
+    "corporate": { "en": "Corporate, Interiors & Precast", "hi": "कॉर्पोरेट, इंटीरियर्स व प्रीकास्ट" }
   },
-  "names": [
-    "Aapno Ghar",
-    "Aditya Raj Contractors",
-    "Bamrah Infrastructure Private Limited",
-    "Chotu Ram Bhawan, Sector 32, Gurugram",
-    "Cypher Capital Holdings Private Limited",
-    "DPG College, Gurugram",
-    "Gian Sagar Educational and Charitable Trust, Punjab",
-    "Global Engineering Contracts (India)",
-    "Hawa Ev Private Limited",
-    "Jugal Kishore Global Nexus LLP, Jhajjar",
-    "Kapeesh Engineers and Contractor",
-    "Kariwala Brothers Aquastructure Pvt. Ltd.",
-    "Kilhor Constructions Company",
-    "Kinetic Engineering Solutions",
-    "Kripa Automation India Private Limited",
-    "M.K. Constructions Civil Contractor",
-    "Nav Nirman Engineers & Contracts",
-    "NCR Motors India Private Limited",
-    "Saanvi Interiors and Realtors",
-    "Sam (India) Infrastructure LLP",
-    "Sphereindia Infrastructure Private Limited",
-    "Star Mercantile Private Limited",
-    "Surabh Ferro Concrete (P) Ltd.",
-    "Swastik Auto Engineering",
-    "Swastik Motocorp Private Limited",
-    "Swede Auto Pvt Ltd",
-    "The Earth Saviours Foundation",
-    "VAM Construction",
-    "VMS Infratech Private Limited"
+  "items": [
+    {
+      "name": "Aapno Ghar",
+      "initials": "AG",
+      "sector": "institutions",
+      "location": "Sector 77, NH-48, Gurugram",
+      "summary": "Resort, Water & Amusement Park"
+    },
+    {
+      "name": "Aditya Raj Contractors",
+      "initials": "AR",
+      "sector": "infra",
+      "location": "Basai Road, Gurugram",
+      "summary": "Civil Construction & Building Contractor"
+    },
+    {
+      "name": "Bamrah Infrastructure Private Limited",
+      "initials": "BI",
+      "sector": "infra",
+      "location": "Noida & North India",
+      "summary": "Water Supply, Sewerage & Steel Infrastructure"
+    },
+    {
+      "name": "Chotu Ram Bhawan, Sector 32, Gurugram",
+      "initials": "CR",
+      "sector": "institutions",
+      "location": "Sector 32, Gurugram",
+      "summary": "Community Landmark & Institutional Building"
+    },
+    {
+      "name": "Cypher Capital Holdings Private Limited",
+      "initials": "CC",
+      "sector": "corporate",
+      "location": "Gurugram, Haryana",
+      "summary": "Investment & Holdings Enterprise"
+    },
+    {
+      "name": "DPG College, Gurugram",
+      "initials": "DP",
+      "sector": "institutions",
+      "location": "Gurugram, Haryana",
+      "summary": "Engineering, Law & Degree College Campus"
+    },
+    {
+      "name": "Gian Sagar Educational and Charitable Trust, Punjab",
+      "initials": "GS",
+      "sector": "institutions",
+      "location": "Banur / Rajpura, Punjab",
+      "summary": "Medical, Dental, Nursing & Physiotherapy Trust"
+    },
+    {
+      "name": "Global Engineering Contracts (India)",
+      "initials": "GE",
+      "sector": "infra",
+      "location": "Pan India",
+      "summary": "Engineering & Turnkey Contracting"
+    },
+    {
+      "name": "Hawa Ev Private Limited",
+      "initials": "HE",
+      "sector": "auto",
+      "location": "IMT Manesar, Gurugram",
+      "summary": "Electric Vehicle & Electrical Equipment"
+    },
+    {
+      "name": "Jugal Kishore Global Nexus LLP, Jhajjar",
+      "initials": "JK",
+      "sector": "auto",
+      "location": "Jhajjar & Gurugram, Haryana",
+      "summary": "Industrial Manufacturing & Stainless Steel Supply"
+    },
+    {
+      "name": "Kapeesh Engineers and Contractor",
+      "initials": "KE",
+      "sector": "infra",
+      "location": "Palam Vihar Road, Gurugram",
+      "summary": "Structural & Civil Engineering Contractor"
+    },
+    {
+      "name": "Kariwala Brothers Aquastructure Pvt. Ltd.",
+      "initials": "KB",
+      "sector": "infra",
+      "location": "New Delhi",
+      "summary": "Water Treatment Plants & Civil Aquastructure"
+    },
+    {
+      "name": "Kilhor Constructions Company",
+      "initials": "KC",
+      "sector": "infra",
+      "location": "Jharsa, Gurugram",
+      "summary": "Warehouses, PEB Sheds, Roads & RMC Works"
+    },
+    {
+      "name": "Kinetic Engineering Solutions",
+      "initials": "KS",
+      "sector": "auto",
+      "location": "Haryana & NCR Belt",
+      "summary": "Precision Fabrication & Sheet Metal Engineering"
+    },
+    {
+      "name": "Kripa Automation India Private Limited",
+      "initials": "KA",
+      "sector": "auto",
+      "location": "Manesar / Sector 82, Gurugram",
+      "summary": "Industrial Automation & Robotic Welding Lines"
+    },
+    {
+      "name": "M.K. Constructions Civil Contractor",
+      "initials": "MK",
+      "sector": "infra",
+      "location": "Pan India",
+      "summary": "Civil & Structural Construction Contractor"
+    },
+    {
+      "name": "Nav Nirman Engineers & Contracts",
+      "initials": "NN",
+      "sector": "infra",
+      "location": "Sohna Road, South Gurugram",
+      "summary": "Architectural GRC & Turnkey Engineering"
+    },
+    {
+      "name": "NCR Motors India Private Limited",
+      "initials": "NM",
+      "sector": "auto",
+      "location": "Sector 16 & Sohna Road, Gurugram",
+      "summary": "Authorized Automobile Dealership & Service"
+    },
+    {
+      "name": "Saanvi Interiors and Realtors",
+      "initials": "SI",
+      "sector": "corporate",
+      "location": "Sector 110, Dwarka Exp., Gurugram",
+      "summary": "Turnkey Interiors & Real Estate Advisory"
+    },
+    {
+      "name": "Sam (India) Infrastructure LLP",
+      "initials": "SM",
+      "sector": "infra",
+      "location": "Delhi & Gurugram",
+      "summary": "Major Civil, Metro & Data Centre Infrastructure"
+    },
+    {
+      "name": "Sphereindia Infrastructure Private Limited",
+      "initials": "SP",
+      "sector": "infra",
+      "location": "Sector 67, Gurugram",
+      "summary": "EPC Infrastructure & Structural Construction"
+    },
+    {
+      "name": "Star Mercantile Private Limited",
+      "initials": "ST",
+      "sector": "corporate",
+      "location": "New Delhi & Pan India",
+      "summary": "Turnkey Stone, Interiors & Landmark Civil Works"
+    },
+    {
+      "name": "Surabh Ferro Concrete (P) Ltd.",
+      "initials": "SF",
+      "sector": "corporate",
+      "location": "Sector 104, Dhanwapur, Gurugram",
+      "summary": "Precast RCC Walls, Drains, Pavers & Blocks"
+    },
+    {
+      "name": "Swastik Auto Engineering",
+      "initials": "SA",
+      "sector": "auto",
+      "location": "IMT Manesar, Gurugram",
+      "summary": "Industrial Racks, Sheet Metal & Fabrication"
+    },
+    {
+      "name": "Swastik Motocorp Private Limited",
+      "initials": "SW",
+      "sector": "auto",
+      "location": "Sector 82 & Sector 66, Gurugram",
+      "summary": "Maruti Suzuki ARENA Dealership Network"
+    },
+    {
+      "name": "Swede Auto Pvt Ltd",
+      "initials": "SV",
+      "sector": "auto",
+      "location": "Hero Honda Chowk & Golf Course Rd, Gurugram",
+      "summary": "Authorized Volvo Cars Dealership & Service"
+    },
+    {
+      "name": "The Earth Saviours Foundation",
+      "initials": "ES",
+      "sector": "institutions",
+      "location": "Bandhwari, Gurugram",
+      "summary": "Registered NGO, Shelter Home & Welfare Trust"
+    },
+    {
+      "name": "VAM Construction",
+      "initials": "VC",
+      "sector": "infra",
+      "location": "Sector 10A, Gurugram",
+      "summary": "Residential & Commercial Civil Contractor"
+    },
+    {
+      "name": "VMS Infratech Private Limited",
+      "initials": "VM",
+      "sector": "infra",
+      "location": "Sector 48, Gurugram",
+      "summary": "Civil Engineering & Building Construction"
+    }
   ]
 }
-

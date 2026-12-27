@@ -35,6 +35,7 @@
     "origin": "India",
     "accent": "#1B4A82",
     "logoSrc": "/images/brands/sail.png",
+    "logoScale": "lg",
     "summary": {
       "en": "Trusted government-enterprise structural steel, plates, channels, and angles.",
       "hi": "विश्वसनीय स्ट्रक्चरल स्टील, प्लेट, चैनल और एंगल।"
@@ -49,6 +50,7 @@
     "origin": "India",
     "accent": "#B32B2B",
     "logoSrc": "/images/brands/rathi.png",
+    "logoScale": "xl",
     "summary": {
       "en": "Precision TMT bars and rebars known across North India for consistency.",
       "hi": "उत्तर भारत में प्रसिद्ध उच्च गुणवत्ता वाले टीएमटी सरिया।"
@@ -77,6 +79,7 @@
     "origin": "India",
     "accent": "#1F5D99",
     "logoSrc": "/images/brands/tata-tiscon.png",
+    "logoScale": "xl",
     "summary": {
       "en": "Super-ductile TMT rebars engineered for seismic resilience and superior bond strength.",
       "hi": "भूकंप-रोधी और बेहतर ग्रिप वाले सुपर डक्टाइल टीएमटी सरिया।"
@@ -133,6 +136,7 @@
     "origin": "India",
     "accent": "#C98D00",
     "logoSrc": "/images/brands/ultratech.png",
+    "logoScale": "lg",
     "summary": {
       "en": "India's flagship OPC/PPC cement for structural concreting, plaster, and industrial floors.",
       "hi": "स्ट्रक्चरल कंक्रीट, प्लास्टर और इंडस्ट्रियल फ्लोरिंग के लिए प्रमुख सीमेंट।"
@@ -147,6 +151,7 @@
     "origin": "India",
     "accent": "#D48400",
     "logoSrc": "/images/brands/ambuja-cement.png",
+    "logoScale": "lg",
     "summary": {
       "en": "High compressive strength cement designed for durable foundations and slabs.",
       "hi": "मजबूत नींव और स्लैब के लिए उच्च क्षमता वाला सीमेंट।"
@@ -161,6 +166,7 @@
     "origin": "India",
     "accent": "#A61E22",
     "logoSrc": "/images/brands/jk-lakshmi.png",
+    "logoScale": "xl",
     "summary": {
       "en": "Reliable OPC and PPC grades trusted for consistent setting and finish quality.",
       "hi": "निरंतर सेटिंग और उत्कृष्ट फिनिश के लिए भरोसेमंद ओपीसी/पीपीसी सीमेंट।"
@@ -203,6 +209,7 @@
     "origin": "India",
     "accent": "#1B65B0",
     "logoSrc": "/images/brands/dr-fixit.png",
+    "logoScale": "lg",
     "summary": {
       "en": "Complete waterproofing coatings, damp-proof compounds, and concrete admixtures.",
       "hi": "संपूर्ण वॉटरप्रूफिंग कोटिंग, डैम्प-प्रूफ और कंक्रीट एडमिक्सचर।"

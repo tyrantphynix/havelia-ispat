@@ -2,7 +2,7 @@
   {
     "id": "met-city-peb-shed",
     "category": "industrial",
-    "image": "/images/warehouse-hub.jpg",
+    "image": "/images/waterproofing.jpg",
     "location": {
       "en": "Reliance MET City, Jhajjar",
       "hi": "रिलायंस एमईटी सिटी, झज्जर"
@@ -107,7 +107,7 @@
   {
     "id": "factory-roofing-cladding",
     "category": "industrial",
-    "image": "/images/structural-steel.jpg",
+    "image": "/images/roofing-sheets.jpg",
     "location": {
       "en": "Farukhnagar & MET City",
       "hi": "फरुखनगर व एमईटी सिटी"

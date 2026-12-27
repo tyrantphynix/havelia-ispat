@@ -36,6 +36,7 @@ export interface Brand {
   origin: string;
   accent: string;
   logoSrc: string;
+  logoScale?: 'md' | 'lg' | 'xl';
   summary: { en: string; hi: string };
   productSlugs: string[];
 }
