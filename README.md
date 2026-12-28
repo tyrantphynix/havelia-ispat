@@ -12,7 +12,7 @@ npm run build
 
 ## Where To Edit Content (No React Code Changes Needed)
 All data lives in `src/data/`:
-- `company.json` — Legal name, founding year (`1999`), planned domain (`haveliaispat.com`), email (`haveliaispat@gmail.com`), Director & Sales Manager phones/WhatsApp, stats, and hours.
+- `company.json` — Legal name, founding year (`1999`), domain (`haveliaispat.com`), email (`info@haveliaispat.com`), Director & Sales Office phones/WhatsApp, stats, and hours.
 - `locations.json` — Both branches (**Reliance MET City, Jhajjar** & **Gurugram Jharsa Chowk**). Update the Gurugram street text/pin if needed after confirming `https://share.google/3mz2ngLLKIVlnVwDM`.
 - `products.json` — All 16 product lines (bilingual titles/descriptions, indicative specs, brand IDs, images, default RFQ units).
 - `brands.json` — All 16 partner brands. Add official PNG/SVG files to `public/images/brands/` and set `logoSrc` to replace typographic tiles automatically.
