@@ -13,6 +13,12 @@ export interface ProductSpec {
   value: string;
 }
 
+export interface ExtraBrand {
+  name: string;
+  accent?: string;
+  note?: { en: string; hi: string };
+}
+
 export interface Product {
   slug: string;
   category: string;
@@ -24,6 +30,7 @@ export interface Product {
   shortDescription: { en: string; hi: string };
   description: { en: string; hi: string };
   brands: string[];
+  extraBrands?: ExtraBrand[];
   specs: ProductSpec[];
   applications: { en: string[]; hi: string[] };
 }
@@ -32,7 +39,7 @@ export interface Brand {
   id: string;
   name: string;
   shortCode: string;
-  group: 'steel-tmt' | 'pipes-structural' | 'cement' | 'waterproofing';
+  group: 'steel-tmt' | 'pipes-structural' | 'cement' | 'waterproofing' | 'boards-panels';
   origin: string;
   accent: string;
   logoSrc: string;

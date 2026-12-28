@@ -7,12 +7,12 @@
       "hi": "मुख्य कार्यालय"
     },
     "name": {
-      "en": "Jharsa, Gurugram Head Office",
-      "hi": "झारसा, गुरुग्राम मुख्य कार्यालय"
+      "en": "Gurugram Head Office",
+      "hi": "गुरुग्राम मुख्य कार्यालय"
     },
     "shortName": {
-      "en": "Jharsa (Gurugram)",
-      "hi": "झारसा (गुरुग्राम)"
+      "en": "Gurugram",
+      "hi": "गुरुग्राम"
     },
     "address": {
       "en": "Jharsa Chowk, Jharsa Road, Sector 31, Gurugram, Haryana 122001",
@@ -56,8 +56,8 @@
       "hi": "रिलायंस एमईटी सिटी शाखा, झज्जर"
     },
     "shortName": {
-      "en": "MET City (Jhajjar)",
-      "hi": "एमईटी सिटी (झज्जर)"
+      "en": "Reliance MET City (Jhajjar)",
+      "hi": "रिलायंस एमईटी सिटी (झज्जर)"
     },
     "address": {
       "en": "Plot No. 42, Street No. 12, Sector 7B, Reliance MET City, Jhajjar, Haryana 124515",

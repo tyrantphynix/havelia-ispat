@@ -1,5 +1,19 @@
 [
   {
+    "id": "maithan-steel",
+    "name": "Maithan Steel",
+    "shortCode": "MAITHAN",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#C93326",
+    "logoSrc": "/images/brands/maithan-steel.png",
+    "summary": {
+      "en": "High-ductility TMT reinforcement steel for residential and industrial RCC works.",
+      "hi": "रेजिडेंशियल और इंडस्ट्रियल आरसीसी निर्माण के लिए डक्टाइल टीएमटी बार।"
+    },
+    "productSlugs": ["tmt-steel-bars"]
+  },
+  {
     "id": "jindal-steel-power",
     "name": "Jindal Steel & Power",
     "shortCode": "JSP",
@@ -58,20 +72,6 @@
     "productSlugs": ["tmt-steel-bars", "steel-stock-sections"]
   },
   {
-    "id": "maithan-steel",
-    "name": "Maithan Steel",
-    "shortCode": "MAITHAN",
-    "group": "steel-tmt",
-    "origin": "India",
-    "accent": "#C93326",
-    "logoSrc": "/images/brands/maithan-steel.png",
-    "summary": {
-      "en": "High-ductility TMT reinforcement steel for residential and industrial RCC works.",
-      "hi": "रेजिडेंशियल और इंडस्ट्रियल आरसीसी निर्माण के लिए डक्टाइल टीएमटी बार।"
-    },
-    "productSlugs": ["tmt-steel-bars"]
-  },
-  {
     "id": "tata-tiscon",
     "name": "Tata Tiscon",
     "shortCode": "TISCON",
@@ -83,6 +83,21 @@
     "summary": {
       "en": "Super-ductile TMT rebars engineered for seismic resilience and superior bond strength.",
       "hi": "भूकंप-रोधी और बेहतर ग्रिप वाले सुपर डक्टाइल टीएमटी सरिया।"
+    },
+    "productSlugs": ["tmt-steel-bars"]
+  },
+  {
+    "id": "kamdhenu",
+    "name": "Kamdhenu",
+    "shortCode": "KAMDHENU",
+    "group": "steel-tmt",
+    "origin": "India",
+    "accent": "#A10000",
+    "logoSrc": "/images/brands/kamdhenu.svg",
+    "logoScale": "lg",
+    "summary": {
+      "en": "High-strength earthquake-resistant TMT steel bars trusted across India.",
+      "hi": "देश भर में विश्वसनीय हाई-स्ट्रेंथ व भूकंप-रोधी कामधेनु टीएमटी सरिया।"
     },
     "productSlugs": ["tmt-steel-bars"]
   },
@@ -141,7 +156,7 @@
       "en": "India's flagship OPC/PPC cement for structural concreting, plaster, and industrial floors.",
       "hi": "स्ट्रक्चरल कंक्रीट, प्लास्टर और इंडस्ट्रियल फ्लोरिंग के लिए प्रमुख सीमेंट।"
     },
-    "productSlugs": ["cement-building-materials", "waterproofing-solutions"]
+    "productSlugs": ["cement-building-materials", "waterproofing-solutions", "aac-blocks"]
   },
   {
     "id": "ambuja-cement",
@@ -155,6 +170,21 @@
     "summary": {
       "en": "High compressive strength cement designed for durable foundations and slabs.",
       "hi": "मजबूत नींव और स्लैब के लिए उच्च क्षमता वाला सीमेंट।"
+    },
+    "productSlugs": ["cement-building-materials"]
+  },
+  {
+    "id": "bangur-cement",
+    "name": "Bangur Cement",
+    "shortCode": "BANGUR",
+    "group": "cement",
+    "origin": "India",
+    "accent": "#0072BC",
+    "logoSrc": "/images/brands/bangur-cement.svg",
+    "logoScale": "lg",
+    "summary": {
+      "en": "Reliable OPC/PPC cement from Shree Cement delivering consistent strength and finish.",
+      "hi": "श्री सीमेंट का भरोसेमंद बांगड़ सीमेंट — निरंतर मजबूती और उत्कृष्ट फिनिश।"
     },
     "productSlugs": ["cement-building-materials"]
   },
@@ -202,6 +232,36 @@
     "productSlugs": ["cement-building-materials"]
   },
   {
+    "id": "everest",
+    "name": "Everest",
+    "shortCode": "EVEREST",
+    "group": "boards-panels",
+    "origin": "India",
+    "accent": "#004A98",
+    "logoSrc": "/images/brands/everest.svg",
+    "logoScale": "lg",
+    "summary": {
+      "en": "Fiber cement boards, Rapicon prefab wall panels, and modern dry-wall building solutions.",
+      "hi": "फाइबर सीमेंट बोर्ड, रैपिकॉन प्रीफैब वॉल पैनल और आधुनिक ड्राई-वॉल समाधान।"
+    },
+    "productSlugs": ["fiber-cement-boards-rapicon-panels"]
+  },
+  {
+    "id": "hil",
+    "name": "HIL",
+    "shortCode": "HIL",
+    "group": "boards-panels",
+    "origin": "India",
+    "accent": "#D61F26",
+    "logoSrc": "/images/brands/hil.svg",
+    "logoScale": "lg",
+    "summary": {
+      "en": "Birla Aerocon (HIL / BirlaNu) fiber cement boards, wall panels, and lightweight AAC blocks.",
+      "hi": "बिरला एयरोकॉन (HIL) फाइबर सीमेंट बोर्ड, वॉल पैनल और हल्के एएसी ब्लॉक।"
+    },
+    "productSlugs": ["fiber-cement-boards-rapicon-panels", "aac-blocks"]
+  },
+  {
     "id": "dr-fixit",
     "name": "Dr. Fixit",
     "shortCode": "DR. FIXIT",
@@ -231,4 +291,3 @@
     "productSlugs": ["waterproofing-solutions"]
   }
 ]
-

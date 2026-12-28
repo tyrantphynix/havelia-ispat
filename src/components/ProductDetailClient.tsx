@@ -234,18 +234,42 @@ export function ProductDetailClient({
         </div>
 
         {/* Available Brands */}
-        <div className="mt-12">
-          <h2 className="font-display text-2xl font-bold uppercase text-ink">
-            {dict.productsPage.availableBrands}
-          </h2>
-          <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-            {productBrands.map((brand) => (
-              <Link key={brand.id} href={`/${lang}/products?brand=${brand.id}`}>
-                <BrandTile brand={brand} />
-              </Link>
-            ))}
+        {(productBrands.length > 0 || (product.extraBrands && product.extraBrands.length > 0)) && (
+          <div className="mt-12">
+            <h2 className="font-display text-2xl font-bold uppercase text-ink">
+              {dict.productsPage.availableBrands}
+            </h2>
+            <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+              {productBrands.map((brand) => (
+                <Link key={brand.id} href={`/${lang}/products?brand=${brand.id}`}>
+                  <BrandTile brand={brand} />
+                </Link>
+              ))}
+              {product.extraBrands?.map((eb) => (
+                <div
+                  key={eb.name}
+                  className="relative flex flex-col justify-between overflow-hidden rounded-xl border border-line bg-surface p-5"
+                >
+                  <span
+                    className="absolute left-0 top-0 h-full w-1"
+                    style={{ backgroundColor: eb.accent || '#475569' }}
+                    aria-hidden="true"
+                  />
+                  <div className="pl-2">
+                    <div className="font-display text-xl font-bold uppercase leading-tight text-ink">
+                      {eb.name}
+                    </div>
+                    {eb.note && (
+                      <div className="mt-1 text-xs font-medium text-muted">
+                        {eb.note[lang]}
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
         {/* Related */}
         {related.length > 0 && (

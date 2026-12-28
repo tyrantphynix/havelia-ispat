@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <rect width="360" height="120" fill="#FFFFFF"/>
+  <!-- Red badge emblem -->
+  <rect x="34" y="18" width="118" height="84" rx="12" fill="#D61F26"/>
+  <text x="93" y="74" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900" letter-spacing="2" fill="#FFFFFF">HIL</text>
+  <!-- Yellow accent bar -->
+  <rect x="168" y="24" width="6" height="72" rx="3" fill="#F5B301"/>
+  <!-- Brand label -->
+  <text x="188" y="57" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" letter-spacing="0.5" fill="#1E293B">BIRLA</text>
+  <text x="188" y="83" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" letter-spacing="0.5" fill="#0C7D46">AEROCON</text>
+  <text x="188" y="99" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#64748B">CK BIRLA GROUP</text>
+</svg>

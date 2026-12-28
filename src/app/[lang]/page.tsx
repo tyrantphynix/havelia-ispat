@@ -18,8 +18,8 @@ export async function generateMetadata({
         : 'Havelia Ispat | Steel, TMT Bars, Pipes, Roofing, Cement & RMC — Pan India',
     description:
       lang === 'hi'
-        ? '27+ वर्षों का विश्वास — झारसा (गुरुग्राम) व रिलायंस एमईटी सिटी (झज्जर) से 16+ प्रमुख ब्रांडों के टीएमटी, स्ट्रक्चरल स्टील, पाइप, प्लेट, कॉइल, रूफिंग, सीमेंट व आरएमसी की पैन-इंडिया सप्लाई।'
-        : 'Authorized multi-brand stockist for TMT bars, structural steel, pipes, plates, coils, roofing sheets, cement, waterproofing & RMC — Pan-India warehouse dispatch from Jharsa (Gurugram) & MET City (Jhajjar).',
+        ? '27+ वर्षों का विश्वास — गुरुग्राम एवं रिलायंस एमईटी सिटी (झज्जर) से 20+ प्रमुख ब्रांडों के टीएमटी, स्ट्रक्चरल स्टील, पाइप, प्लेट, कॉइल, रूफिंग, सीमेंट, प्रीकास्ट, एएसी ब्लॉक, बोर्ड, इंसुलेशन व आरएमसी की पैन इंडिया सप्लाई।'
+        : 'Authorized multi-brand stockist for TMT bars, structural steel, pipes, plates, coils, roofing sheets, cement, precast solutions, AAC blocks, fiber cement boards, heat insulation, waterproofing & RMC — Pan India supply from Gurugram & Reliance MET City (Jhajjar).',
     alternates: {
       canonical: `${company.domain}/${lang}/`,
       languages: {

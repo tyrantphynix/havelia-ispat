@@ -21,6 +21,7 @@ export function ProductCard({
 
   const categoryLabel =
     dict.categories[product.category as keyof typeof dict.categories] || product.category;
+  const brandCount = product.brands.length + (product.extraBrands?.length || 0);
 
   const handleAdd = () => {
     addItem({
@@ -51,9 +52,11 @@ export function ProductCard({
         <span className="absolute left-3 top-3 rounded-md bg-steel-deep/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-white backdrop-blur-sm">
           {categoryLabel}
         </span>
-        <span className="absolute bottom-3 right-3 rounded-md bg-white/90 px-2 py-0.5 text-[11px] font-bold text-[#11161F]">
-          {product.brands.length} {lang === 'hi' ? 'ब्रांड' : product.brands.length === 1 ? 'Brand' : 'Brands'}
-        </span>
+        {brandCount > 0 && (
+          <span className="absolute bottom-3 right-3 rounded-md bg-white/90 px-2 py-0.5 text-[11px] font-bold text-[#11161F]">
+            {brandCount} {lang === 'hi' ? 'ब्रांड' : brandCount === 1 ? 'Brand' : 'Brands'}
+          </span>
+        )}
       </Link>
 
       <div className="flex flex-1 flex-col p-5">

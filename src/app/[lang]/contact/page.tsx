@@ -15,12 +15,12 @@ export async function generateMetadata({
   return {
     title:
       lang === 'hi'
-        ? 'संपर्क करें व कोटेशन लें — झारसा (गुरुग्राम) व एमईटी सिटी'
-        : 'Contact & Request a Quote — Jharsa (Gurugram) & MET City',
+        ? 'संपर्क करें व कोटेशन लें — गुरुग्राम व रिलायंस एमईटी सिटी'
+        : 'Contact & Request a Quote — Gurugram & Reliance MET City',
     description:
       lang === 'hi'
-        ? 'झारसा (गुरुग्राम) मुख्य कार्यालय व रिलायंस एमईटी सिटी (झज्जर) शाखा से पैन-इंडिया लाइव कोटेशन लें।'
-        : 'Get Pan-India live steel, TMT, roofing, cement & RMC quotes from Havelia Ispat — Jharsa (Gurugram) Head Office & Reliance MET City (Jhajjar).',
+        ? 'गुरुग्राम मुख्य कार्यालय व रिलायंस एमईटी सिटी (झज्जर) शाखा से पैन इंडिया लाइव कोटेशन लें।'
+        : 'Get Pan India live steel, TMT, roofing, cement, precast, boards & RMC quotes from Havelia Ispat — Gurugram Head Office & Reliance MET City (Jhajjar).',
     alternates: {
       canonical: `${company.domain}/${lang}/contact/`,
       languages: { en: `${company.domain}/en/contact/`, hi: `${company.domain}/hi/contact/` },

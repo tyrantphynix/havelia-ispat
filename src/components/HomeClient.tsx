@@ -160,7 +160,7 @@ export function HomeClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                 href={`/${lang}/brands`}
                 className="inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-4 py-2.5 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent"
               >
-                {dict.common.viewAll} (16)
+                {dict.common.viewAll} ({brands.length})
                 <ArrowRight className="h-4 w-4" />
               </Link>
             }

@@ -3,6 +3,7 @@ import localFont from 'next/font/local';
 import './globals.css';
 import { ThemeProvider } from '@/context/ThemeContext';
 import { QuoteCartProvider } from '@/context/QuoteCartContext';
+import { IntroLoader } from '@/components/IntroLoader';
 import { company } from '@/lib/data';
 
 const displayFont = localFont({
@@ -38,7 +39,7 @@ export const metadata: Metadata = {
     template: '%s | Havelia Ispat',
   },
   description:
-    'Authorized multi-brand stockist of TMT steel bars, structural sections, hollow pipes, HR/CR plates, coils, colour roofing sheets, cement, waterproofing & RMC — Pan-India direct warehouse dispatch from Jharsa (Gurugram) & Reliance MET City (Jhajjar).',
+    'Authorized multi-brand stockist of TMT steel bars, structural sections, hollow pipes, HR/CR plates, coils, colour roofing sheets, cement, waterproofing, precast solutions, AAC blocks, fiber cement boards, heat insulation & RMC — Pan India supply from Gurugram & Reliance MET City (Jhajjar).',
 };
 
 const themeInitScript = `
@@ -73,6 +74,7 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body className="min-h-screen bg-canvas font-sans text-ink antialiased selection:bg-accent selection:text-white">
+        <IntroLoader />
         <ThemeProvider>
           <QuoteCartProvider>{children}</QuoteCartProvider>
         </ThemeProvider>

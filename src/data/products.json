@@ -18,7 +18,7 @@
       "en": "We supply genuine mill-certified Thermo-Mechanically Treated (TMT) reinforcement bars from India's most trusted steelmakers. Engineered for superior bendability, weldability, and concrete bond strength, available in ready bundles for residential builds through large industrial RCC floors and warehouses at Reliance MET City and Gurugram.",
       "hi": "हम देश के प्रमुख स्टील निर्माताओं से असली मिल-सर्टिफाइड टीएमटी सरिया उपलब्ध कराते हैं। उत्कृष्ट मुड़ने की क्षमता, वेल्डिंग और कंक्रीट पकड़ के साथ ये घर निर्माण से लेकर बड़े इंडस्ट्रियल गोदामों और फैक्ट्रियों तक के लिए तैयार बंडलों में उपलब्ध हैं।"
     },
-    "brands": ["tata-tiscon", "jindal-steel-power", "jsw", "sail", "rathi", "maithan-steel"],
+    "brands": ["maithan-steel", "tata-tiscon", "jindal-steel-power", "jsw", "sail", "rathi", "kamdhenu"],
     "specs": [
       { "label": { "en": "Grades", "hi": "ग्रेड" }, "value": "Fe 500D / Fe 550D / Fe 600" },
       { "label": { "en": "Standard Diameters", "hi": "व्यास (साइज़)" }, "value": "8 mm, 10 mm, 12 mm, 16 mm, 20 mm, 25 mm, 32 mm" },
@@ -445,14 +445,14 @@
       "hi": "सीमेंट (OPC / PPC / स्लैग)"
     },
     "shortDescription": {
-      "en": "Fresh batch-coded OPC 43/53, PPC, and slag cement from UltraTech, Ambuja, JK Lakshmi, JK Super Strong & JSW Cement.",
-      "hi": "अल्ट्राटेक, अंबुजा, जेके लक्ष्मी, जेके सुपर स्ट्रॉन्ग और जेएसडब्ल्यू सीमेंट का ताज़ा OPC 43/53, PPC व स्लैग सीमेंट।"
+      "en": "Fresh batch-coded OPC 43/53, PPC, and slag cement from UltraTech, Ambuja, Bangur, JK Lakshmi, JK Super Strong & JSW Cement.",
+      "hi": "अल्ट्राटेक, अंबुजा, बांगड़, जेके लक्ष्मी, जेके सुपर स्ट्रॉन्ग और जेएसडब्ल्यू सीमेंट का ताज़ा OPC 43/53, PPC व स्लैग सीमेंट।"
     },
     "description": {
       "en": "Dry-stored, fresh-stock 50 kg cement bags and bulk project orders directly sourced from leading national brands. Timely site unloading for foundations, RCC slabs, brickwork, plaster, and industrial floors.",
       "hi": "देश के प्रमुख ब्रांडों से ताज़ा 50 किग्रा बैग और बल्क प्रोजेक्ट ऑर्डर। नींव, आरसीसी स्लैब, चिनाई, प्लास्टर और इंडस्ट्रियल फ्लोर के लिए समय पर साइट डिलीवरी।"
     },
-    "brands": ["ultratech", "ambuja-cement", "jk-lakshmi", "jk-super-strong", "jsw-cement"],
+    "brands": ["ultratech", "ambuja-cement", "bangur-cement", "jk-lakshmi", "jk-super-strong", "jsw-cement"],
     "specs": [
       { "label": { "en": "Grades", "hi": "ग्रेड" }, "value": "OPC 43, OPC 53, PPC, PSC (Slag)" },
       { "label": { "en": "Packing", "hi": "पैकिंग" }, "value": "50 kg moisture-safe bags / Bulk orders" },
@@ -524,6 +524,140 @@
     "applications": {
       "en": ["Industrial factory & warehouse slabs", "Heavy machine & raft foundations", "Multi-storey RCC columns & beams", "Roads, aprons & commercial infrastructure"],
       "hi": ["इंडस्ट्रियल फैक्ट्री व गोदाम स्लैब", "भारी मशीन व राफ्ट फाउंडेशन", "बहुमंजिला आरसीसी कॉलम व बीम", "सड़क, एप्रन व कमर्शियल इंफ्रास्ट्रक्चर"]
+    }
+  },
+  {
+    "slug": "precast-solutions",
+    "category": "precast-panels",
+    "image": "/images/precast-solutions.jpg",
+    "featured": false,
+    "defaultUnit": "Pieces",
+    "calculatorType": "none",
+    "name": {
+      "en": "Precast Solutions",
+      "hi": "प्रीकास्ट समाधान (Precast Solutions)"
+    },
+    "shortDescription": {
+      "en": "Factory-cast precast concrete boundary walls, hollow-core slabs, box culverts, drains & structural beams from Surabh Ferro.",
+      "hi": "सुरभ फेरो (Surabh Ferro) के फैक्ट्री-कास्ट प्रीकास्ट बाउंड्री वॉल, हॉलो-कोर स्लैब, बॉक्स कल्वर्ट, ड्रेन व स्ट्रक्चरल बीम।"
+    },
+    "description": {
+      "en": "Precision-engineered precast concrete elements supplied in partnership with Surabh Ferro Concrete (P) Ltd. Factory curing delivers uniform strength, faster site installation, minimal wastage, and reliable schedules for factories, warehouses, roads, and infrastructure projects.",
+      "hi": "सुरभ फेरो कंक्रीट प्रा. लि. (Surabh Ferro) के सहयोग से सटीक गुणवत्ता वाले प्रीकास्ट कंक्रीट उत्पाद। फैक्ट्री क्योरिंग के कारण एकसमान मजबूती, तेज़ साइट इंस्टॉलेशन, कम वेस्टेज और औद्योगिक एवं इंफ्रा प्रोजेक्ट्स के लिए समय पर सप्लाई।"
+    },
+    "brands": [],
+    "extraBrands": [
+      {
+        "name": "Surabh Ferro Concrete (P) Ltd.",
+        "accent": "#475569",
+        "note": {
+          "en": "Precast Concrete Partner",
+          "hi": "प्रीकास्ट कंक्रीट साझेदार"
+        }
+      }
+    ],
+    "specs": [
+      { "label": { "en": "Partner Brand", "hi": "साझेदार ब्रांड" }, "value": "Surabh Ferro Concrete (P) Ltd." },
+      { "label": { "en": "Product Range", "hi": "उत्पाद श्रेणी" }, "value": "Boundary Walls, Hollow-Core Slabs, U-Drains, Box Culverts, Beams & Columns" },
+      { "label": { "en": "Concrete Grade", "hi": "कंक्रीट ग्रेड" }, "value": "M30 / M40 / M50 (Project-Specific)" },
+      { "label": { "en": "Supply Mode", "hi": "सप्लाई माध्यम" }, "value": "Direct trailer dispatch & custom project orders" }
+    ],
+    "applications": {
+      "en": ["Industrial & warehouse boundary walls", "Fast-track factory roofs & floor slabs", "Stormwater drains, ducts & box culverts", "Commercial & infrastructure frameworks"],
+      "hi": ["इंडस्ट्रियल व गोदाम बाउंड्री वॉल", "तेज़ फैक्ट्री छत व फ्लोर स्लैब", "स्टॉर्मवॉटर ड्रेन व बॉक्स कल्वर्ट", "कमर्शियल व इंफ्रास्ट्रक्चर कार्य"]
+    }
+  },
+  {
+    "slug": "aac-blocks",
+    "category": "precast-panels",
+    "image": "/images/aac-blocks.jpg",
+    "featured": false,
+    "defaultUnit": "Pieces",
+    "calculatorType": "none",
+    "name": {
+      "en": "AAC Blocks",
+      "hi": "एएसी ब्लॉक (AAC Blocks)"
+    },
+    "shortDescription": {
+      "en": "Lightweight, thermal-insulating Autoclaved Aerated Concrete masonry blocks for faster, crack-resistant walls.",
+      "hi": "तेज़ और क्रैक-रोधी चिनाई के लिए हल्के, हीट-इंसुलेटिंग ऑटोक्लेव्ड एयरेटेड कंक्रीट (AAC) ब्लॉक।"
+    },
+    "description": {
+      "en": "Precision-cut AAC blocks that reduce structural dead load, speed up masonry work, improve acoustic & thermal comfort, and cut mortar consumption across residential towers, factories, commercial offices, and industrial sheds.",
+      "hi": "सटीक आकार के एएसी ब्लॉक जो इमारत का डेड लोड कम करते हैं, चिनाई की गति बढ़ाते हैं, बेहतर थर्मल व साउंड इंसुलेशन देते हैं और सीमेंट-मॉर्टार की बचत करते हैं।"
+    },
+    "brands": ["hil", "ultratech"],
+    "specs": [
+      { "label": { "en": "Standard Size", "hi": "मानक आकार" }, "value": "600 × 200 mm (Length × Height)" },
+      { "label": { "en": "Thickness Options", "hi": "मोटाई विकल्प" }, "value": "75 mm, 100 mm, 125 mm, 150 mm, 200 mm, 225 mm" },
+      { "label": { "en": "Dry Density", "hi": "ड्राई डेंसिटी" }, "value": "550 – 650 kg/m³ (Indicative)" },
+      { "label": { "en": "Reference Standard", "hi": "मानक (IS कोड)" }, "value": "IS 2185 (Part 3)" }
+    ],
+    "applications": {
+      "en": ["Multi-storey residential & commercial walls", "Industrial office & warehouse partitions", "Fire-rated & acoustic masonry walls", "Extensions reducing slab dead load"],
+      "hi": ["बहुमंजिला आवासीय व कमर्शियल दीवारें", "इंडस्ट्रियल ऑफिस व गोदाम पार्टिशन", "फायर-रेटेड व साउंडप्रूफ दीवारें", "स्लैब लोड कम करने वाले निर्माण"]
+    }
+  },
+  {
+    "slug": "fiber-cement-boards-rapicon-panels",
+    "category": "precast-panels",
+    "image": "/images/fiber-cement-boards.jpg",
+    "featured": false,
+    "defaultUnit": "Sheets",
+    "calculatorType": "none",
+    "name": {
+      "en": "Fiber Cement Boards & Rapicon Panels",
+      "hi": "फाइबर सीमेंट बोर्ड व रैपिकॉन पैनल"
+    },
+    "shortDescription": {
+      "en": "Genuine Everest & HIL fiber cement boards and Rapicon prefabricated drywall sandwich panels for rapid construction.",
+      "hi": "तेज़ निर्माण के लिए असली एवरेस्ट (Everest) व एचआईएल (HIL) फाइबर सीमेंट बोर्ड और रैपिकॉन प्रीफैब सैंडविच पैनल।"
+    },
+    "description": {
+      "en": "High-performance fiber cement boards and tongue-and-groove prefabricated wall panels from Everest and HIL (Birla Aerocon). Moisture-resistant, termite-proof, and fire-rated solutions built for quick interior partitions, mezzanine decking, false ceilings, cladding, and prefab cabins.",
+      "hi": "एवरेस्ट और एचआईएल (बिरला एयरोकॉन) के उच्च गुणवत्ता वाले फाइबर सीमेंट बोर्ड व टंग-एंड-ग्रूव प्रीफैब वॉल पैनल। नमी-रोधी, दीमक-रोधी व अग्नि-रोधी — तेज़ पार्टिशन, मेज़ानाइन फ्लोरिंग, फॉल्स सीलिंग, क्लैडिंग और प्रीफैब केबिन के लिए उपयुक्त।"
+    },
+    "brands": ["everest", "hil"],
+    "specs": [
+      { "label": { "en": "Authorized Brands", "hi": "अधिकृत ब्रांड" }, "value": "Everest Industries & HIL (Birla Aerocon)" },
+      { "label": { "en": "Board Thickness", "hi": "बोर्ड मोटाई" }, "value": "6 mm, 8 mm, 10 mm, 12 mm, 16 mm, 18 mm" },
+      { "label": { "en": "Panel Thickness", "hi": "पैनल मोटाई" }, "value": "50 mm, 75 mm (Rapicon / Aerocon Wall Panels)" },
+      { "label": { "en": "Key Properties", "hi": "प्रमुख विशेषताएँ" }, "value": "Fire-resistant, moisture & termite-proof, fast dry install" }
+    ],
+    "applications": {
+      "en": ["Rapid interior & office drywall partitions", "Mezzanine floors & heavy-duty boards", "External cladding & soffit ceilings", "Site offices, clean rooms & prefab cabins"],
+      "hi": ["तेज़ इंटीरियर व ऑफिस पार्टिशन", "मेज़ानाइन फ्लोर व हेवी-ड्यूटी बोर्ड", "बाहरी क्लैडिंग व फॉल्स सीलिंग", "साइट ऑफिस, क्लीन रूम व प्रीफैब केबिन"]
+    }
+  },
+  {
+    "slug": "heat-insulation",
+    "category": "waterproofing",
+    "image": "/images/heat-insulation.jpg",
+    "featured": false,
+    "defaultUnit": "Pieces",
+    "calculatorType": "none",
+    "name": {
+      "en": "Heat Insulation",
+      "hi": "हीट इंसुलेशन (Heat Insulation)"
+    },
+    "shortDescription": {
+      "en": "Reflective aluminum foil bubble rolls, glass wool & rock wool thermal insulation for PEB roofs, factories & cold stores.",
+      "hi": "पीईबी छतों, फैक्ट्रियों व कोल्ड स्टोर के लिए रिफ्लेक्टिव एल्युमिनियम बबल फॉइल रोल, ग्लास वूल और रॉक वूल हीट इंसुलेशन।"
+    },
+    "description": {
+      "en": "Industrial-grade roof and wall thermal insulation systems engineered to cut indoor shed temperatures, reduce HVAC energy load, and control condensation across factories, logistics warehouses, commercial complexes, and agricultural sheds.",
+      "hi": "फैक्ट्रियों, लॉजिस्टिक्स गोदामों, कमर्शियल भवनों व शेड के अंदर तापमान कम करने, बिजली खर्च घटाने और कंडेंसेशन रोकने के लिए इंडस्ट्रियल-ग्रेड हीट इंसुलेशन सिस्टम।"
+    },
+    "brands": [],
+    "specs": [
+      { "label": { "en": "Insulation Types", "hi": "प्रकार" }, "value": "Aluminum Bubble Foil, Glass Wool, Rock Wool, XLPE Foam" },
+      { "label": { "en": "Thickness Options", "hi": "मोटाई" }, "value": "4 mm – 12 mm (Bubble/XLPE) | 25 mm – 100 mm (Wool)" },
+      { "label": { "en": "Format", "hi": "पैकिंग / आकार" }, "value": "Rolls, slabs & foil-faced batts" },
+      { "label": { "en": "Primary Benefit", "hi": "मुख्य लाभ" }, "value": "High radiant heat reflection & acoustic damping" }
+    ],
+    "applications": {
+      "en": ["PEB warehouse & factory under-deck roofing", "HVAC ducting & acoustic wall lining", "Cold storage & temperature-controlled rooms", "Commercial sheds & poultry farms"],
+      "hi": ["पीईबी गोदाम व फैक्ट्री अंडर-डेक रूफिंग", "एचवीएसी डक्टिंग व साउंड इंसुलेशन", "कोल्ड स्टोरेज व तापमान-नियंत्रित कक्ष", "कमर्शियल शेड व पोल्ट्री फार्म"]
     }
   }
 ]

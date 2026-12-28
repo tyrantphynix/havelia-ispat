@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <rect width="360" height="120" fill="#FFFFFF"/>
+  <!-- Multi-color ribbon mark -->
+  <g transform="translate(24, 24)">
+    <rect x="0" y="0" width="16" height="72" rx="4" fill="#F26522"/>
+    <rect x="20" y="10" width="16" height="62" rx="4" fill="#009B4D"/>
+    <rect x="40" y="4" width="16" height="68" rx="4" fill="#0072BC"/>
+    <rect x="60" y="18" width="16" height="54" rx="4" fill="#FDB813"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="118" y="64" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="900" letter-spacing="1.5" fill="#004D8F">BANGUR</text>
+  <rect x="118" y="72" width="98" height="4" rx="2" fill="#F26522"/>
+  <rect x="219" y="72" width="94" height="4" rx="2" fill="#009B4D"/>
+  <text x="120" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="6" fill="#334155">CEMENT</text>
+</svg>

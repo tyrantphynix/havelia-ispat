@@ -13,11 +13,11 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!isValidLang(lang)) return {};
   return {
-    title: lang === 'hi' ? 'प्रोजेक्ट्स व क्लाइंट्स' : 'Projects & Trusted Clients',
+    title: lang === 'hi' ? 'क्लाइंट्स व प्रोजेक्ट्स' : 'Clients & Trusted Projects',
     description:
       lang === 'hi'
-        ? 'पैन-इंडिया इंडस्ट्रियल, कमर्शियल, आवासीय व बल्क स्टील सप्लाई तथा संतुष्ट क्लाइंट्स।'
-        : 'Explore Pan-India industrial, commercial, residential, and bulk material supply projects and our satisfied builders, contractors & clients.',
+        ? 'पैन इंडिया सप्लाई तथा हमारे संतुष्ट बिल्डर्स, संस्थान व कॉन्ट्रैक्टर्स।'
+        : 'Explore our satisfied homeowners, builders, institutions & contractors across India with Pan India supply.',
     alternates: {
       canonical: `${company.domain}/${lang}/projects/`,
       languages: { en: `${company.domain}/en/projects/`, hi: `${company.domain}/hi/projects/` },

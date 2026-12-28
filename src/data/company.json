@@ -51,15 +51,15 @@
       "nameHi": "सेल्स ऑफिस",
       "initials": "SO",
       "role": {
-        "en": "Sales Desk (Calls Only)",
-        "hi": "सेल्स डेस्क (केवल कॉल)"
+        "en": "Sales Desk",
+        "hi": "सेल्स डेस्क"
       },
       "phone": "+919312855111",
       "phoneDisplay": "+91 93128 55111",
-      "whatsapp": "",
+      "whatsapp": "919312855111",
       "bio": {
-        "en": "For live rates, material availability, bulk warehouse dispatches, and scheduling across India (retail available locally in Delhi-NCR). For WhatsApp inquiries, please message Munish Garg directly.",
-        "hi": "पैन-इंडिया लाइव रेट, स्टॉक जानकारी, बल्क वेयरहाउस डिस्पैच व शेड्यूलिंग के लिए संपर्क करें (दिल्ली-एनसीआर में रिटेल सुविधा उपलब्ध)। व्हाट्सऐप पूछताछ केवल मुनीश गर्ग जी के नंबर पर भेजें।"
+        "en": "For live rates, material availability, bulk warehouse dispatches, and scheduling across India (retail available locally in Delhi-NCR). Call or WhatsApp our sales desk directly.",
+        "hi": "पैन-इंडिया लाइव रेट, स्टॉक जानकारी, बल्क वेयरहाउस डिस्पैच व शेड्यूलिंग के लिए हमारे सेल्स डेस्क पर सीधे कॉल या व्हाट्सऐप करें (दिल्ली-एनसीआर में रिटेल सुविधा उपलब्ध)।"
       }
     }
   ],
@@ -76,25 +76,25 @@
       }
     },
     {
-      "value": "16+",
+      "value": "20+",
       "label": {
         "en": "Authorized Leading Brands",
         "hi": "प्रमुख ब्रांड साझेदार"
       },
       "sub": {
-        "en": "Steel, Cement, RMC & Chemicals",
-        "hi": "स्टील, सीमेंट, RMC व केमिकल"
+        "en": "Steel, Cement, Boards & RMC",
+        "hi": "स्टील, सीमेंट, बोर्ड व RMC"
       }
     },
     {
-      "value": "17",
+      "value": "21",
       "label": {
         "en": "Core Product Lines",
         "hi": "मुख्य उत्पाद श्रेणियाँ"
       },
       "sub": {
-        "en": "Pan-India & direct dispatch",
-        "hi": "पैन-इंडिया व डायरेक्ट डिस्पैच"
+        "en": "Pan India supply",
+        "hi": "पैन इंडिया सप्लाई"
       }
     },
     {
@@ -104,8 +104,8 @@
         "hi": "प्रमुख केंद्र"
       },
       "sub": {
-        "en": "Jharsa (Gurugram) & Jhajjar",
-        "hi": "झारसा (गुरुग्राम) व झज्जर"
+        "en": "Gurugram & Reliance MET Jhajjar",
+        "hi": "गुरुग्राम एवं रिलायंस एमईटी झज्जर"
       }
     }
   ]

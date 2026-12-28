@@ -8,7 +8,7 @@ import { BrandTile } from './BrandTile';
 import { brands } from '@/lib/data';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
-const GROUP_KEYS = ['all', 'steel-tmt', 'pipes-structural', 'cement', 'waterproofing'] as const;
+const GROUP_KEYS = ['all', 'steel-tmt', 'pipes-structural', 'cement', 'boards-panels', 'waterproofing'] as const;
 
 export function BrandsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
   const [group, setGroup] = useState<string>('all');

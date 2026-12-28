@@ -17,6 +17,7 @@ const CATEGORY_KEYS = [
   'roofing',
   'hardware',
   'cement',
+  'precast-panels',
   'waterproofing',
 ] as const;
 
@@ -49,6 +50,7 @@ export function ProductsClient({ lang, dict }: { lang: Lang; dict: Dictionary })
           p.shortDescription.hi,
           p.category,
           ...p.brands.map((id) => brands.find((b) => b.id === id)?.name || ''),
+          ...(p.extraBrands?.map((b) => b.name) || []),
         ]
           .join(' ')
           .toLowerCase();

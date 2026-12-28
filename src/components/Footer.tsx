@@ -1,8 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
-import { Clock, ExternalLink, Mail, MapPin, Phone } from 'lucide-react';
+import { Clock, ExternalLink, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { LogoMark } from './LogoMark';
 import { company, locations } from '@/lib/data';
+import { buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
 export function Footer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
@@ -110,13 +111,31 @@ export function Footer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                   <div className="mt-0.5 font-semibold text-white">
                     {lang === 'hi' ? person.nameHi : person.name}
                   </div>
-                  <a
-                    href={`tel:${person.phone}`}
-                    className="mt-1 inline-flex items-center gap-1.5 text-sm text-white/85 transition hover:text-[#FF7A2F]"
-                  >
-                    <Phone className="h-3.5 w-3.5 text-[#FF7A2F]" />
-                    {person.phoneDisplay}
-                  </a>
+                  <div className="mt-1.5 flex flex-wrap items-center gap-3">
+                    <a
+                      href={`tel:${person.phone}`}
+                      className="inline-flex items-center gap-1.5 text-sm text-white/85 transition hover:text-[#FF7A2F]"
+                    >
+                      <Phone className="h-3.5 w-3.5 text-[#FF7A2F]" />
+                      {person.phoneDisplay}
+                    </a>
+                    {person.whatsapp && (
+                      <a
+                        href={buildWhatsAppUrl(
+                          lang === 'hi'
+                            ? `नमस्ते ${person.nameHi} जी, मुझे हवेलिया इस्पात से कोटेशन चाहिए।`
+                            : `Hello ${person.name}, I would like to request a quote from Havelia Ispat.`,
+                          person.whatsapp
+                        )}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 rounded-md bg-[#1F9D55]/20 px-2 py-0.5 text-xs font-semibold text-[#5EE393] transition hover:bg-[#1F9D55] hover:text-white"
+                      >
+                        <MessageCircle className="h-3 w-3" />
+                        {dict.common.whatsapp}
+                      </a>
+                    )}
+                  </div>
                 </div>
               ))}
               <a

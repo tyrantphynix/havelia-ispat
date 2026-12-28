@@ -83,8 +83,8 @@ export function Header({ lang, dict }: HeaderProps) {
             <span className="text-white/30">|</span>
             <span className="text-white/75">
               {lang === 'hi'
-                ? 'झारसा (गुरुग्राम) व एमईटी सिटी (झज्जर) • पैन-इंडिया सप्लाई'
-                : 'Jharsa (Gurugram) & MET City (Jhajjar) • Pan India'}
+                ? 'गुरुग्राम एवं रिलायंस एमईटी सिटी (झज्जर)'
+                : 'Gurugram & Reliance MET City (Jhajjar)'}
             </span>
           </div>
           <div className="flex items-center gap-5">

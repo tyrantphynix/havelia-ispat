@@ -27,8 +27,8 @@ export async function generateMetadata({
     title: lang === 'hi' ? 'हमारे बारे में — 27+ वर्षों का विश्वास' : 'About Us — 27+ Years of Trust',
     description:
       lang === 'hi'
-        ? 'हवेलिया इस्पात ट्रेडिंग प्रा. लि. का परिचय — 1999 में कार्य की शुरुआत, 2004 में कंपनी स्थापना, झारसा (गुरुग्राम) व एमईटी सिटी (झज्जर) से पैन-इंडिया सप्लाई।'
-        : 'Learn about Havelia Ispat Trading Pvt. Ltd. — started in 1999, formally incorporated in 2004, delivering Pan-India supplies from Jharsa (Gurugram) & Reliance MET City (Jhajjar).',
+        ? 'हवेलिया इस्पात ट्रेडिंग प्रा. लि. का परिचय — 1999 में कार्य की शुरुआत, 2004 में कंपनी स्थापना, गुरुग्राम एवं रिलायंस एमईटी सिटी (झज्जर) से पैन इंडिया सप्लाई।'
+        : 'Learn about Havelia Ispat Trading Pvt. Ltd. — started in 1999, formally incorporated in 2004, delivering Pan India supply from Gurugram & Reliance MET City (Jhajjar).',
     alternates: {
       canonical: `${company.domain}/${lang}/about/`,
       languages: { en: `${company.domain}/en/about/`, hi: `${company.domain}/hi/about/` },
@@ -161,7 +161,7 @@ export default async function AboutPage({
                       <Phone className="h-3.5 w-3.5" />
                       {person.phoneDisplay}
                     </a>
-                    {person.whatsapp ? (
+                    {person.whatsapp && (
                       <a
                         href={buildWhatsAppUrl(
                           lang === 'hi'
@@ -176,12 +176,6 @@ export default async function AboutPage({
                         <MessageCircle className="h-3.5 w-3.5" />
                         {dict.common.whatsapp}
                       </a>
-                    ) : (
-                      <span className="inline-flex items-center rounded-lg border border-line bg-canvas px-3 py-2 text-xs font-medium text-muted">
-                        {lang === 'hi'
-                          ? 'केवल कॉल (व्हाट्सऐप: मुनीश गर्ग जी)'
-                          : 'Calls only (WhatsApp: Munish Garg)'}
-                      </span>
                     )}
                   </div>
                 </div>
