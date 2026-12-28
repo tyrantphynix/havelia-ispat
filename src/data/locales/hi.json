@@ -243,7 +243,7 @@
     "submitting": "भेजा जा रहा है...",
     "successTitle": "आपका अनुरोध प्राप्त हो गया!",
     "successBody": "धन्यवाद। हमारी सेल्स टीम शीघ्र संपर्क करेगी। त्वरित रेट के लिए व्हाट्सऐप या सीधे कॉल करें।",
-    "unconfiguredNote": "ईमेल फॉर्म Web3Forms/Formspree (NEXT_PUBLIC_FORM_ENDPOINT) से जोड़ने हेतु तैयार है। तब तक व्हाट्सऐप से तुरंत पूर्ण RFQ भेजा जा सकता है।",
+    "unconfiguredNote": "ईमेल फॉर्म Web3Forms (NEXT_PUBLIC_WEB3FORMS_KEY) से जोड़ने हेतु तैयार है। तब तक व्हाट्सऐप से तुरंत पूर्ण RFQ भेजा जा सकता है।",
     "validationError": "कृपया अपना नाम और सही फ़ोन नंबर दर्ज करें।"
   },
   "quoteDrawer": {

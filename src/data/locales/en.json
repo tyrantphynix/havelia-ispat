@@ -243,7 +243,7 @@
     "submitting": "Sending...",
     "successTitle": "Inquiry Sent Successfully!",
     "successBody": "Thank you. Our sales desk will contact you shortly. For urgent rates, tap WhatsApp or call us directly.",
-    "unconfiguredNote": "Email endpoint is ready to connect (add NEXT_PUBLIC_FORM_ENDPOINT for Web3Forms/Formspree). Meanwhile, WhatsApp sends your full formatted RFQ immediately.",
+    "unconfiguredNote": "Email form is ready to connect (add NEXT_PUBLIC_WEB3FORMS_KEY for Web3Forms). Meanwhile, WhatsApp sends your full formatted RFQ immediately.",
     "validationError": "Please enter your name and a valid phone number."
   },
   "quoteDrawer": {

@@ -21,9 +21,9 @@ All data lives in `src/data/`:
 - `locales/en.json` & `locales/hi.json` — 100% of UI labels and page copy in English & Hindi.
 
 ## Wiring the Email Inquiry Form
-1. Create a free form endpoint on [Formspree](https://formspree.io/) or [Web3Forms](https://web3forms.com/).
-2. Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_FORM_ENDPOINT`.
-3. Rebuild & deploy. Even without an endpoint, the form sends a complete formatted RFQ straight to WhatsApp.
+1. Create a free access key on [Web3Forms](https://web3forms.com/) using `info@haveliaispat.com` (250 free submissions/month).
+2. Copy `.env.example` to `.env.local` (and add it in Vercel → Settings → Environment Variables) and set `NEXT_PUBLIC_WEB3FORMS_KEY`.
+3. Rebuild & deploy. Even without a key, the form sends a complete formatted RFQ straight to WhatsApp.
 
 ## Deploying for ₹0
 Because `next.config.ts` uses `output: 'export'`, the `out/` folder contains 100% static HTML/CSS/JS ready for **Vercel**, **Cloudflare Pages**, **Netlify**, or any standard **cPanel / Hostinger** web host.

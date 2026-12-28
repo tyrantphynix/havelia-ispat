@@ -19,7 +19,8 @@ import { company, locations } from '@/lib/data';
 import { buildRfqMessage, buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
-const FORM_ENDPOINT = process.env.NEXT_PUBLIC_FORM_ENDPOINT || '';
+const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
+const WEB3FORMS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || '';
 
 export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
   const { items, notes, openDrawer, clearCart } = useQuoteCart();
@@ -31,6 +32,7 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
   const [email, setEmail] = useState('');
   const [deliveryLocation, setDeliveryLocation] = useState('');
   const [message, setMessage] = useState('');
+  const [botcheck, setBotcheck] = useState(false);
 
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
   const [errorMsg, setErrorMsg] = useState('');
@@ -63,8 +65,8 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
       return;
     }
 
-    if (!FORM_ENDPOINT) {
-      // No backend key wired yet: smoothly open WhatsApp formatted RFQ & show note
+    if (!WEB3FORMS_KEY) {
+      // No Web3Forms access key wired yet: smoothly open WhatsApp formatted RFQ & show note
       window.open(buildWhatsAppUrl(rfqText), '_blank', 'noopener,noreferrer');
       setStatus('success');
       return;
@@ -72,22 +74,33 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
 
     try {
       setStatus('submitting');
-      const res = await fetch(FORM_ENDPOINT, {
+      const res = await fetch(WEB3FORMS_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
+          access_key: WEB3FORMS_KEY,
+          from_name: 'Havelia Ispat Website',
           subject: `RFQ — ${activeBranch.shortName.en} — ${name.trim()}`,
           name: name.trim(),
           company: firm.trim(),
           phone: phone.trim(),
-          email: email.trim(),
+          ...(email.trim() ? { email: email.trim() } : {}),
           branch: activeBranch.name.en,
           deliveryLocation: deliveryLocation.trim(),
           message: rfqText,
+          ...(botcheck ? { botcheck: true } : {}),
         }),
       });
-      if (!res.ok) throw new Error('Request failed');
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.success) throw new Error(data?.message || 'Request failed');
       setStatus('success');
+      setName('');
+      setFirm('');
+      setPhone('');
+      setEmail('');
+      setDeliveryLocation('');
+      setMessage('');
+      setBotcheck(false);
       clearCart();
     } catch {
       setStatus('error');
@@ -252,6 +265,18 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              {/* Hidden honeypot checkbox for Web3Forms spam protection */}
+              <input
+                type="checkbox"
+                name="botcheck"
+                checked={botcheck}
+                onChange={(e) => setBotcheck(e.target.checked)}
+                className="hidden"
+                style={{ display: 'none' }}
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+              />
               <div>
                 <label className={labelClass}>{dict.contactPage.preferredBranch}</label>
                 <div className="grid grid-cols-2 gap-2.5">
@@ -371,7 +396,7 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
                 </button>
               </div>
 
-              {!FORM_ENDPOINT && (
+              {!WEB3FORMS_KEY && (
                 <p className="text-[11px] leading-relaxed text-muted">
                   {dict.contactPage.unconfiguredNote}
                 </p>
