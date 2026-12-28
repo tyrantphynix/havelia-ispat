@@ -1,27 +1,32 @@
 import type { Metadata } from 'next';
-import { Barlow_Condensed, Inter, Noto_Sans_Devanagari } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import { ThemeProvider } from '@/context/ThemeContext';
 import { QuoteCartProvider } from '@/context/QuoteCartContext';
 import { company } from '@/lib/data';
 
-const displayFont = Barlow_Condensed({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
+const displayFont = localFont({
+  src: [
+    { path: '../fonts/barlow-condensed-500.woff2', weight: '500', style: 'normal' },
+    { path: '../fonts/barlow-condensed-600.woff2', weight: '600', style: 'normal' },
+    { path: '../fonts/barlow-condensed-700.woff2', weight: '700', style: 'normal' },
+  ],
   variable: '--font-display',
   display: 'swap',
 });
 
-const sansFont = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+const sansFont = localFont({
+  src: '../fonts/inter-latin.woff2',
+  weight: '400 700',
+  style: 'normal',
   variable: '--font-sans',
   display: 'swap',
 });
 
-const hindiFont = Noto_Sans_Devanagari({
-  subsets: ['devanagari'],
-  weight: ['400', '500', '600', '700'],
+const hindiFont = localFont({
+  src: '../fonts/noto-sans-devanagari.woff2',
+  weight: '400 700',
+  style: 'normal',
   variable: '--font-hindi',
   display: 'swap',
 });
