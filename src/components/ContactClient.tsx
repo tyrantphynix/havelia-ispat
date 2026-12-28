@@ -15,6 +15,7 @@ import {
   ShoppingBag,
 } from 'lucide-react';
 import { useQuoteCart } from '@/context/QuoteCartContext';
+import { InfoTooltip } from './InfoTooltip';
 import { company, locations } from '@/lib/data';
 import { buildRfqMessage, buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
@@ -62,6 +63,15 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
 
     if (!name.trim() || phone.trim().replace(/\D/g, '').length < 8) {
       setErrorMsg(dict.contactPage.validationError);
+      return;
+    }
+
+    if (!email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setErrorMsg(
+        lang === 'hi'
+          ? 'कृपया सही ईमेल पता दर्ज करें।'
+          : 'Please enter a valid email address.'
+      );
       return;
     }
 
@@ -201,9 +211,19 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
       <div className="mt-10 grid gap-8 lg:grid-cols-12">
         {/* RFQ Form */}
         <div className="rounded-2xl border border-line bg-surface p-6 sm:p-8 lg:col-span-7">
-          <h2 className="font-display text-3xl font-bold uppercase text-ink">
-            {dict.contactPage.formTitle}
-          </h2>
+          <div className="flex items-center gap-2.5">
+            <h2 className="font-display text-3xl font-bold uppercase text-ink">
+              {dict.contactPage.formTitle}
+            </h2>
+            <InfoTooltip
+              title={lang === 'hi' ? 'कोटेशन फॉर्म कैसे उपयोग करें' : 'How to Use This Form'}
+              text={
+                lang === 'hi'
+                  ? '1) पसंदीदा शाखा चुनें। 2) नाम, फ़ोन और ईमेल भरें (कोट लिस्ट के आइटम अपने-आप जुड़ जाते हैं)। 3) ईमेल द्वारा अनुरोध भेजें या तुरंत व्हाट्सऐप पर भेजें।'
+                  : '1) Pick a dispatch branch. 2) Enter your name, phone & email (any items in your Quote List attach automatically). 3) Click Send Inquiry via Email or Send on WhatsApp for fastest pricing.'
+              }
+            />
+          </div>
           <p className="mt-1.5 text-sm text-muted">{dict.contactPage.formSubtitle}</p>
 
           {/* Attached Quote Cart summary */}
@@ -212,6 +232,14 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
               <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-ink">
                 <ShoppingBag className="h-4 w-4 text-accent" />
                 {dict.contactPage.attachedItems} ({items.length})
+                <InfoTooltip
+                  title={lang === 'hi' ? 'कोट लिस्ट जोड़ें' : 'Add Items to Quote List'}
+                  text={
+                    lang === 'hi'
+                      ? 'उत्पाद पेज से "+ कोट में जोड़ें" या कैलकुलेटर से अनुमान जोड़कर सभी सामग्री एक ही अनुरोध में भेजें।'
+                      : 'Tap "+ Add to Quote" on any product or "Add Schedule to Quote List" in the Steel Calculator to send multiple items in one RFQ.'
+                  }
+                />
               </span>
               {items.length > 0 ? (
                 <button
@@ -332,11 +360,13 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
                   />
                 </div>
                 <div>
-                  <label className={labelClass}>{dict.contactPage.email}</label>
+                  <label className={labelClass}>{dict.contactPage.email} *</label>
                   <input
                     type="email"
+                    required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
+                    placeholder="name@company.com"
                     className={inputClass}
                   />
                 </div>

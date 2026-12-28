@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { Search, SlidersHorizontal, X } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { ProductCard } from './ProductCard';
+import { InfoTooltip } from './InfoTooltip';
 import { brands, products } from '@/lib/data';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
@@ -97,6 +98,15 @@ export function ProductsClient({ lang, dict }: { lang: Lang; dict: Dictionary })
               </option>
             ))}
           </select>
+          <InfoTooltip
+            align="right"
+            title={lang === 'hi' ? 'कोट लिस्ट कैसे बनाएँ' : 'How to Build a Quote'}
+            text={
+              lang === 'hi'
+                ? 'श्रेणी या ब्रांड से उत्पाद खोजें। किसी भी उत्पाद पर "+ कोट में जोड़ें" दबाएँ, फिर ऊपर "कोट लिस्ट" खोलकर सभी आइटम एक साथ ईमेल या व्हाट्सऐप पर भेजें।'
+                : 'Filter by category or brand, tap "+ Add to Quote" on every item you need, then open "Quote List" in the top bar to send a combined RFQ via Email or WhatsApp.'
+            }
+          />
         </div>
       </div>
 

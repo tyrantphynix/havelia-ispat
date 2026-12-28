@@ -13,6 +13,7 @@ import {
   Star,
 } from 'lucide-react';
 import { locations, reviews } from '@/lib/data';
+import { InfoTooltip } from './InfoTooltip';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
@@ -178,9 +179,19 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
       {/* 2. SUBMIT A REVIEW OR FEEDBACK (MOVED DOWN) + GOOGLE REVIEWS SIDEBAR */}
       <div className="grid gap-8 lg:grid-cols-12">
         <div className="rounded-2xl border border-line bg-surface p-6 sm:p-8 lg:col-span-7">
-          <h2 className="font-display text-3xl font-bold uppercase text-ink">
-            {dict.reviewsPage.formTitle}
-          </h2>
+          <div className="flex items-center gap-2.5">
+            <h2 className="font-display text-3xl font-bold uppercase text-ink">
+              {dict.reviewsPage.formTitle}
+            </h2>
+            <InfoTooltip
+              title={lang === 'hi' ? 'फ़ीडबैक कैसे भेजें' : 'How Reviews Work'}
+              text={
+                lang === 'hi'
+                  ? 'स्टार चुनें, अपना नाम और अनुभव लिखें, और "फ़ीडबैक भेजें" दबाएँ। यह सीधे हमारी टीम को ईमेल हो जाता है (या व्हाट्सऐप पर तुरंत भेजें)।'
+                  : 'Pick 1–5 stars, enter your name and experience, and click Submit Feedback. Your review goes straight to our leadership email (or share via WhatsApp).'
+              }
+            />
+          </div>
           <p className="mt-1.5 text-sm text-muted">{dict.reviewsPage.formSubtitle}</p>
 
           {status === 'success' ? (

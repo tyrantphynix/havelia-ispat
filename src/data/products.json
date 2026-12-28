@@ -128,6 +128,7 @@
   {
     "slug": "steel-stock-sections",
     "category": "structural",
+    "badge": { "en": "Flats & Stock Sections", "hi": "फ्लैट व स्टॉक सेक्शन" },
     "image": "/images/warehouse-hub.jpg",
     "featured": false,
     "defaultUnit": "MT",
@@ -190,7 +191,8 @@
   {
     "slug": "profile-sheets",
     "category": "roofing",
-    "image": "/images/roofing-sheets.jpg",
+    "badge": { "en": "Polycarbonate & Roof Ventilators", "hi": "पॉलीकार्बोनेट व रूफ वेंटिलेटर" },
+    "image": "/images/polycarbonate-ventilators.jpg",
     "featured": false,
     "defaultUnit": "Sheets",
     "calculatorType": "plate",
@@ -221,7 +223,8 @@
   {
     "slug": "metal-roofing-sheets",
     "category": "roofing",
-    "image": "/images/steel-coils.jpg",
+    "badge": { "en": "GI & Bare Roofing", "hi": "जीआई व बेयर रूफिंग" },
+    "image": "/images/gi-roofing-sheets.jpg",
     "featured": false,
     "defaultUnit": "Sheets",
     "calculatorType": "plate",
@@ -252,6 +255,7 @@
   {
     "slug": "steel-plates-sheets",
     "category": "plates-coils",
+    "badge": { "en": "HR / CR / GI Plates", "hi": "HR / CR / GI प्लेट" },
     "image": "/images/steel-plates.jpg",
     "featured": true,
     "defaultUnit": "MT",
@@ -283,6 +287,7 @@
   {
     "slug": "chequered-plates",
     "category": "plates-coils",
+    "badge": { "en": "Chequered Plates", "hi": "चेकर्ड प्लेट" },
     "image": "/images/chequered-plate.jpg",
     "featured": false,
     "defaultUnit": "MT",
@@ -314,6 +319,7 @@
   {
     "slug": "steel-coils",
     "category": "plates-coils",
+    "badge": { "en": "Coils", "hi": "कॉइल" },
     "image": "/images/steel-coils.jpg",
     "featured": false,
     "defaultUnit": "MT",
@@ -345,6 +351,7 @@
   {
     "slug": "fasteners-screws",
     "category": "hardware",
+    "badge": { "en": "Fasteners, Nut-Bolts & Screws", "hi": "फास्टनर, नट-बोल्ट व स्क्रू" },
     "image": "/images/fasteners-screws.jpg",
     "featured": false,
     "defaultUnit": "Pieces",
@@ -376,6 +383,7 @@
   {
     "slug": "wire-mesh",
     "category": "hardware",
+    "badge": { "en": "Weld Mesh & Chain-Link Fencing", "hi": "वेल्ड मेश व चेन-लिंक फेंसिंग" },
     "image": "/images/wire-mesh.jpg",
     "featured": false,
     "defaultUnit": "Bundles",
@@ -407,6 +415,7 @@
   {
     "slug": "steel-wire",
     "category": "hardware",
+    "badge": { "en": "Wire Rope", "hi": "वायर रोप" },
     "image": "/images/steel-wire.jpg",
     "featured": false,
     "defaultUnit": "Kg",
@@ -470,6 +479,7 @@
   {
     "slug": "waterproofing-solutions",
     "category": "waterproofing",
+    "badge": { "en": "Waterproofing & Chemicals", "hi": "वॉटरप्रूफिंग व केमिकल" },
     "image": "/images/waterproofing.jpg",
     "featured": false,
     "defaultUnit": "Pieces",
@@ -533,6 +543,7 @@
   {
     "slug": "precast-solutions",
     "category": "precast-panels",
+    "badge": { "en": "Precast Solutions", "hi": "प्रीकास्ट समाधान" },
     "image": "/images/precast-solutions.jpg",
     "featured": false,
     "defaultUnit": "Pieces",
@@ -574,6 +585,7 @@
   {
     "slug": "aac-blocks",
     "category": "precast-panels",
+    "badge": { "en": "AAC Blocks", "hi": "एएसी ब्लॉक" },
     "image": "/images/aac-blocks.jpg",
     "featured": false,
     "defaultUnit": "Pieces",
@@ -605,6 +617,7 @@
   {
     "slug": "fiber-cement-boards-rapicon-panels",
     "category": "precast-panels",
+    "badge": { "en": "Boards & Panels", "hi": "बोर्ड व पैनल" },
     "image": "/images/fiber-cement-boards.jpg",
     "featured": false,
     "defaultUnit": "Sheets",
@@ -636,6 +649,7 @@
   {
     "slug": "heat-insulation",
     "category": "waterproofing",
+    "badge": { "en": "Heat Insulation", "hi": "हीट इंसुलेशन" },
     "image": "/images/heat-insulation.jpg",
     "featured": false,
     "defaultUnit": "Pieces",

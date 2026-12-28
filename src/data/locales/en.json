@@ -240,7 +240,7 @@
     "name": "Full Name",
     "company": "Company / Firm Name (Optional)",
     "phone": "Phone / WhatsApp Number",
-    "email": "Email Address (Optional)",
+    "email": "Email Address",
     "deliveryLocation": "Delivery Site Location",
     "message": "Material Requirements / Notes",
     "messagePlaceholder": "Share sizes, brands, approximate tonnage, and expected delivery date...",

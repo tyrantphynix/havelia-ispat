@@ -29,6 +29,7 @@ import {
   type CalcTab,
 } from '@/lib/calculator';
 import { useQuoteCart } from '@/context/QuoteCartContext';
+import { InfoTooltip } from './InfoTooltip';
 import { buildRfqMessage, buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
@@ -299,7 +300,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
   return (
     <div ref={calcTopRef} className="mx-auto max-w-7xl scroll-mt-24 px-4 py-12 sm:px-6 lg:px-8">
       {/* Tabs */}
-      <div className="flex flex-wrap gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         {tabs.map((item) => (
           <button
             key={item.key}
@@ -314,6 +315,16 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
             {item.label}
           </button>
         ))}
+        <InfoTooltip
+          align="right"
+          className="ml-1"
+          title={lang === 'hi' ? 'कैलकुलेटर कैसे उपयोग करें' : 'How to Use Calculator'}
+          text={
+            lang === 'hi'
+              ? '1) ऊपर से सामग्री का प्रकार चुनें। 2) साइज़, लंबाई और पीस की संख्या डालें। 3) दाईं ओर अनुमानित वज़न देखें। 4) "अनुमान तालिका में जोड़ें" दबाएँ ताकि कई आइटम एक साथ कोट लिस्ट या व्हाट्सऐप पर भेज सकें।'
+              : '1) Pick a steel shape above. 2) Enter size, length & piece count. 3) View live kg/MT on the right. 4) Click "Add to Estimate Table" to combine multiple items and send them to your Quote List or WhatsApp.'
+          }
+        />
       </div>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-12">
@@ -680,9 +691,19 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
         }`}
       >
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="font-display text-2xl font-bold uppercase text-ink">
-            {dict.calculatorPage.scheduleTitle}
-          </h2>
+          <div className="flex items-center gap-2">
+            <h2 className="font-display text-2xl font-bold uppercase text-ink">
+              {dict.calculatorPage.scheduleTitle}
+            </h2>
+            <InfoTooltip
+              title={lang === 'hi' ? 'अनुमान तालिका का उपयोग' : 'About Estimate Schedule'}
+              text={
+                lang === 'hi'
+                  ? 'यहाँ आपके जोड़े गए सभी स्टील सेक्शन का कुल वज़न (kg और MT) जुड़ता है। फिर "पूरी सूची कोट लिस्ट में जोड़ें" दबाकर संपर्क फॉर्म या व्हाट्सऐप से लाइव रेट मंगवाएँ।'
+                  : 'Every item you add appears here with combined kg & MT totals. Click "Add Schedule to Quote List" to attach them to the Contact RFQ form, or send straight on WhatsApp.'
+              }
+            />
+          </div>
           {schedule.length > 0 && (
             <button
               type="button"
@@ -796,11 +817,22 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
               <span className="h-0.5 w-6 bg-accent" />
               {lang === 'hi' ? 'मानक संदर्भ तालिका (IS कोड)' : 'Standard Reference Charts (IS)'}
             </span>
-            <h2 className="mt-2 font-display text-3xl font-bold uppercase text-ink">
-              {lang === 'hi'
-                ? 'स्ट्रक्चरल स्टील एवं हॉलो सेक्शन वज़न चार्ट'
-                : 'Structural Steel & Hollow Section Weight Charts'}
-            </h2>
+            <div className="flex items-center gap-2">
+              <h2 className="mt-2 font-display text-3xl font-bold uppercase text-ink">
+                {lang === 'hi'
+                  ? 'स्ट्रक्चरल स्टील एवं हॉलो सेक्शन वज़न चार्ट'
+                  : 'Structural Steel & Hollow Section Weight Charts'}
+              </h2>
+              <InfoTooltip
+                className="mt-2"
+                title={lang === 'hi' ? 'वज़न चार्ट टिप' : 'Quick Load Tip'}
+                text={
+                  lang === 'hi'
+                    ? 'किसी भी मानक साइज़ के सामने "कैलकुलेटर में लें" दबाने पर उसका साइज़ अपने-आप ऊपर कैलकुलेटर में भर जाता है।'
+                    : 'Click "Use in Calc" on any standard row to load its exact dimensions into the calculator above so you only need to enter piece count.'
+                }
+              />
+            </div>
             <p className="mt-1 text-sm text-muted">
               {lang === 'hi'
                 ? 'किसी भी सेक्शन को सीधे कैलकुलेटर में लोड करने के लिए "कैलकुलेटर में लें" पर क्लिक करें।'

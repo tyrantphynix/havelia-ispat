@@ -16,6 +16,7 @@ import {
   X,
 } from 'lucide-react';
 import { useQuoteCart } from '@/context/QuoteCartContext';
+import { InfoTooltip } from './InfoTooltip';
 import { QUOTE_UNITS, type QuoteUnit } from '@/lib/data';
 import { buildRfqMessage, buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
@@ -136,6 +137,14 @@ export function QuoteDrawer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                   <h2 className="flex items-center gap-2 font-display text-2xl font-bold uppercase tracking-wide text-ink">
                     <ShoppingBag className="h-5 w-5 text-accent" />
                     {dict.quoteDrawer.title}
+                    <InfoTooltip
+                      title={lang === 'hi' ? 'संयुक्त कोटेशन' : 'Combined RFQ Tip'}
+                      text={
+                        lang === 'hi'
+                          ? 'सभी जोड़े गए उत्पादों की मात्रा और इकाई यहीं बदल सकते हैं। फिर एक क्लिक में व्हाट्सऐप या संपर्क फॉर्म (ईमेल) पर भेजें।'
+                          : 'Adjust quantities or units (MT, Kg, Bags, Sheets, Pieces) here, then send everything together in one WhatsApp message or Email RFQ.'
+                      }
+                    />
                   </h2>
                   <p className="mt-0.5 text-xs text-muted">{dict.quoteDrawer.subtitle}</p>
                 </div>
