@@ -318,11 +318,26 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
         <InfoTooltip
           align="right"
           className="ml-1"
-          title={lang === 'hi' ? 'कैलकुलेटर कैसे उपयोग करें' : 'How to Use Calculator'}
-          text={
+          title={lang === 'hi' ? 'कैलकुलेटर कैसे उपयोग करें' : 'Quick Guide'}
+          steps={
             lang === 'hi'
-              ? '1) ऊपर से सामग्री का प्रकार चुनें। 2) साइज़, लंबाई और पीस की संख्या डालें। 3) दाईं ओर अनुमानित वज़न देखें। 4) "अनुमान तालिका में जोड़ें" दबाएँ ताकि कई आइटम एक साथ कोट लिस्ट या व्हाट्सऐप पर भेज सकें।'
-              : '1) Pick a steel shape above. 2) Enter size, length & piece count. 3) View live kg/MT on the right. 4) Click "Add to Estimate Table" to combine multiple items and send them to your Quote List or WhatsApp.'
+              ? [
+                  'ऊपर से स्टील का प्रकार चुनें।',
+                  'साइज़, लंबाई और पीस की संख्या भरें।',
+                  'दाईं ओर तुरंत kg और MT वज़न देखें।',
+                  '"अनुमान तालिका में जोड़ें" दबाएँ।',
+                ]
+              : [
+                  'Pick a steel shape tab above.',
+                  'Enter size, length & piece count.',
+                  'See instant kg & MT on the right.',
+                  'Tap "Add to Estimate Table" to save it.',
+                ]
+          }
+          tip={
+            lang === 'hi'
+              ? 'कई आइटम जोड़कर कुल टन भार एक साथ भेजें!'
+              : 'Combine multiple shapes into one tonnage quote!'
           }
         />
       </div>
@@ -696,11 +711,19 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
               {dict.calculatorPage.scheduleTitle}
             </h2>
             <InfoTooltip
-              title={lang === 'hi' ? 'अनुमान तालिका का उपयोग' : 'About Estimate Schedule'}
-              text={
+              title={lang === 'hi' ? 'अनुमान तालिका टिप' : 'Estimate Schedule'}
+              steps={
                 lang === 'hi'
-                  ? 'यहाँ आपके जोड़े गए सभी स्टील सेक्शन का कुल वज़न (kg और MT) जुड़ता है। फिर "पूरी सूची कोट लिस्ट में जोड़ें" दबाकर संपर्क फॉर्म या व्हाट्सऐप से लाइव रेट मंगवाएँ।'
-                  : 'Every item you add appears here with combined kg & MT totals. Click "Add Schedule to Quote List" to attach them to the Contact RFQ form, or send straight on WhatsApp.'
+                  ? [
+                      'आपके सभी जोड़े गए आइटम यहाँ जुड़ते हैं।',
+                      'नीचे कुल kg और MT अपने-आप निकलता है।',
+                      '"कोट लिस्ट में जोड़ें" या व्हाट्सऐप दबाएँ।',
+                    ]
+                  : [
+                      'All saved shapes stack up here.',
+                      'Combined kg & MT updates live.',
+                      'Send everything to Quote List or WhatsApp.',
+                    ]
               }
             />
           </div>
@@ -825,11 +848,16 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
               </h2>
               <InfoTooltip
                 className="mt-2"
-                title={lang === 'hi' ? 'वज़न चार्ट टिप' : 'Quick Load Tip'}
+                title={lang === 'hi' ? 'शॉर्टकट टिप' : 'One-Click Load'}
                 text={
                   lang === 'hi'
-                    ? 'किसी भी मानक साइज़ के सामने "कैलकुलेटर में लें" दबाने पर उसका साइज़ अपने-आप ऊपर कैलकुलेटर में भर जाता है।'
-                    : 'Click "Use in Calc" on any standard row to load its exact dimensions into the calculator above so you only need to enter piece count.'
+                    ? 'किसी भी मानक साइज़ के सामने "कैलकुलेटर में लें" दबाएँ — साइज़ अपने-आप ऊपर भर जाएगा।'
+                    : 'Tap "Use in Calc" on any row to auto-fill its exact size above. Just enter piece count!'
+                }
+                tip={
+                  lang === 'hi'
+                    ? 'सभी मानक वज़न IS कोड संदर्भ अनुसार हैं।'
+                    : 'Based on standard nominal IS reference tables.'
                 }
               />
             </div>

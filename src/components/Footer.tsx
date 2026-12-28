@@ -157,7 +157,44 @@ export function Footer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
           <div>
             © {year} {company.legalName}. {dict.footer.rights}
           </div>
-          <div>{dict.footer.domainPending}</div>
+          <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-center">
+            <span>{dict.footer.domainPending}</span>
+            <span className="text-white/25" aria-hidden="true">
+              |
+            </span>
+            <span className="inline-flex flex-wrap items-center justify-center gap-1.5 text-[0.78rem] text-white/60">
+              <span>Designed &amp; built by</span>
+              <a
+                href="https://www.yawdtechnologies.com/"
+                target="_blank"
+                rel="noopener"
+                title="YAWD Technologies — Web, App & AI Solutions"
+                className="inline-flex items-center gap-[5px] leading-none transition-opacity duration-200 hover:opacity-85 hover:brightness-110"
+              >
+                <img
+                  src="/images/yawd-logo.png"
+                  alt="YAWD Technologies"
+                  width={17}
+                  height={17}
+                  className="block h-[17px] w-auto translate-y-[1px] object-contain"
+                />
+                <span className="font-sans text-[0.82rem] font-extrabold tracking-[-0.03em]">
+                  <span
+                    style={{
+                      backgroundImage: 'linear-gradient(135deg, #00B4FF 0%, #10E59A 100%)',
+                      WebkitBackgroundClip: 'text',
+                      backgroundClip: 'text',
+                      color: 'transparent',
+                    }}
+                  >
+                    yawd
+                  </span>
+                  <span style={{ color: '#F0F4F8' }}>technologies</span>
+                  <span style={{ color: '#10E59A' }}>.</span>
+                </span>
+              </a>
+            </span>
+          </div>
         </div>
       </div>
     </footer>

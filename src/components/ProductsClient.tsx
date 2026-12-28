@@ -100,11 +100,19 @@ export function ProductsClient({ lang, dict }: { lang: Lang; dict: Dictionary })
           </select>
           <InfoTooltip
             align="right"
-            title={lang === 'hi' ? 'कोट लिस्ट कैसे बनाएँ' : 'How to Build a Quote'}
-            text={
+            title={lang === 'hi' ? 'कोट लिस्ट ऐसे बनाएँ' : 'Build a Mixed-Load Quote'}
+            steps={
               lang === 'hi'
-                ? 'श्रेणी या ब्रांड से उत्पाद खोजें। किसी भी उत्पाद पर "+ कोट में जोड़ें" दबाएँ, फिर ऊपर "कोट लिस्ट" खोलकर सभी आइटम एक साथ ईमेल या व्हाट्सऐप पर भेजें।'
-                : 'Filter by category or brand, tap "+ Add to Quote" on every item you need, then open "Quote List" in the top bar to send a combined RFQ via Email or WhatsApp.'
+                ? [
+                    'श्रेणी या ब्रांड से उत्पाद चुनें।',
+                    'हर आइटम पर "+ कोट में जोड़ें" दबाएँ।',
+                    'ऊपर "कोट लिस्ट" खोलकर एक साथ भेजें।',
+                  ]
+                : [
+                    'Filter by category or brand.',
+                    'Tap "+ Add to Quote" on items you need.',
+                    'Open "Quote List" above to send all at once.',
+                  ]
             }
           />
         </div>

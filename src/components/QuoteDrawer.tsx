@@ -138,11 +138,17 @@ export function QuoteDrawer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                     <ShoppingBag className="h-5 w-5 text-accent" />
                     {dict.quoteDrawer.title}
                     <InfoTooltip
-                      title={lang === 'hi' ? 'संयुक्त कोटेशन' : 'Combined RFQ Tip'}
-                      text={
+                      title={lang === 'hi' ? 'संयुक्त कोटेशन टिप' : 'Combined RFQ'}
+                      steps={
                         lang === 'hi'
-                          ? 'सभी जोड़े गए उत्पादों की मात्रा और इकाई यहीं बदल सकते हैं। फिर एक क्लिक में व्हाट्सऐप या संपर्क फॉर्म (ईमेल) पर भेजें।'
-                          : 'Adjust quantities or units (MT, Kg, Bags, Sheets, Pieces) here, then send everything together in one WhatsApp message or Email RFQ.'
+                          ? [
+                              'हर आइटम की मात्रा व इकाई यहीं बदलें।',
+                              'एक क्लिक में व्हाट्सऐप या ईमेल भेजें।',
+                            ]
+                          : [
+                              'Edit quantities & units (MT, Kg, Bags, Sheets).',
+                              'Send everything in 1 WhatsApp or Email RFQ.',
+                            ]
                       }
                     />
                   </h2>

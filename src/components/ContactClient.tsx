@@ -216,11 +216,24 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
               {dict.contactPage.formTitle}
             </h2>
             <InfoTooltip
-              title={lang === 'hi' ? 'कोटेशन फॉर्म कैसे उपयोग करें' : 'How to Use This Form'}
-              text={
+              title={lang === 'hi' ? 'कोटेशन फॉर्म — 3 आसान चरण' : 'Request a Quote — 3 Easy Steps'}
+              steps={
                 lang === 'hi'
-                  ? '1) पसंदीदा शाखा चुनें। 2) नाम, फ़ोन और ईमेल भरें (कोट लिस्ट के आइटम अपने-आप जुड़ जाते हैं)। 3) ईमेल द्वारा अनुरोध भेजें या तुरंत व्हाट्सऐप पर भेजें।'
-                  : '1) Pick a dispatch branch. 2) Enter your name, phone & email (any items in your Quote List attach automatically). 3) Click Send Inquiry via Email or Send on WhatsApp for fastest pricing.'
+                  ? [
+                      'पसंदीदा शाखा (गुरुग्राम / झज्जर) चुनें।',
+                      'नाम, फ़ोन नंबर और ईमेल भरें।',
+                      'ईमेल या तुरंत व्हाट्सऐप पर भेजें।',
+                    ]
+                  : [
+                      'Pick your dispatch branch above.',
+                      'Enter your name, phone & email.',
+                      'Hit Email or WhatsApp for live rates.',
+                    ]
+              }
+              tip={
+                lang === 'hi'
+                  ? 'कोट लिस्ट के आइटम अपने-आप साथ जुड़ जाते हैं!'
+                  : 'Items in your Quote List attach automatically!'
               }
             />
           </div>
@@ -233,11 +246,22 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
                 <ShoppingBag className="h-4 w-4 text-accent" />
                 {dict.contactPage.attachedItems} ({items.length})
                 <InfoTooltip
-                  title={lang === 'hi' ? 'कोट लिस्ट जोड़ें' : 'Add Items to Quote List'}
-                  text={
+                  title={lang === 'hi' ? 'कोट लिस्ट में कैसे जोड़ें' : 'Add Multiple Items'}
+                  steps={
                     lang === 'hi'
-                      ? 'उत्पाद पेज से "+ कोट में जोड़ें" या कैलकुलेटर से अनुमान जोड़कर सभी सामग्री एक ही अनुरोध में भेजें।'
-                      : 'Tap "+ Add to Quote" on any product or "Add Schedule to Quote List" in the Steel Calculator to send multiple items in one RFQ.'
+                      ? [
+                          'प्रोडक्ट पेज पर "+ कोट में जोड़ें" दबाएँ।',
+                          'या स्टील कैलकुलेटर से अनुमान जोड़ें।',
+                        ]
+                      : [
+                          'Tap "+ Add to Quote" on any product.',
+                          'Or add estimates from the Steel Calculator.',
+                        ]
+                  }
+                  tip={
+                    lang === 'hi'
+                      ? 'एक ही अनुरोध में सभी सामग्री के रेट पाएँ।'
+                      : 'Get combined pricing for your full load in one go.'
                   }
                 />
               </span>

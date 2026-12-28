@@ -184,11 +184,19 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
               {dict.reviewsPage.formTitle}
             </h2>
             <InfoTooltip
-              title={lang === 'hi' ? 'फ़ीडबैक कैसे भेजें' : 'How Reviews Work'}
-              text={
+              title={lang === 'hi' ? 'अपनी समीक्षा साझा करें' : 'How Reviews Work'}
+              steps={
                 lang === 'hi'
-                  ? 'स्टार चुनें, अपना नाम और अनुभव लिखें, और "फ़ीडबैक भेजें" दबाएँ। यह सीधे हमारी टीम को ईमेल हो जाता है (या व्हाट्सऐप पर तुरंत भेजें)।'
-                  : 'Pick 1–5 stars, enter your name and experience, and click Submit Feedback. Your review goes straight to our leadership email (or share via WhatsApp).'
+                  ? [
+                      '1 से 5 स्टार चुनें।',
+                      'अपना नाम और छोटा अनुभव लिखें।',
+                      'ईमेल या व्हाट्सऐप द्वारा भेजें।',
+                    ]
+                  : [
+                      'Pick 1 to 5 stars.',
+                      'Add your name & short feedback.',
+                      'Submit straight to our team or WhatsApp.',
+                    ]
               }
             />
           </div>
