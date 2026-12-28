@@ -395,12 +395,6 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
                     : dict.contactPage.submitEmail}
                 </button>
               </div>
-
-              {!WEB3FORMS_KEY && (
-                <p className="text-[11px] leading-relaxed text-muted">
-                  {dict.contactPage.unconfiguredNote}
-                </p>
-              )}
             </form>
           )}
         </div>

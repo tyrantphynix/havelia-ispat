@@ -100,8 +100,6 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
     }
   };
 
-  const hasSamples = reviews.items.some((r) => r.sample);
-
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       {/* Top Trust Strip */}
@@ -128,23 +126,14 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
 
       {/* 1. VERIFIED CUSTOMER REVIEWS (MOVED UP) */}
       <section className="mb-14">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-accent">
-              <MessageSquareQuote className="h-4 w-4" />
-              {dict.reviewsPage.verifiedTitle}
-            </div>
-            <h2 className="mt-1.5 font-display text-3xl font-bold uppercase text-ink sm:text-4xl">
-              {lang === 'hi' ? 'हमारे ग्राहकों का अनुभव' : 'What Our Customers Say'}
-            </h2>
+        <div>
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-accent">
+            <MessageSquareQuote className="h-4 w-4" />
+            {dict.reviewsPage.verifiedTitle}
           </div>
-          {hasSamples && (
-            <span className="rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 text-[11px] font-semibold text-amber-600 dark:text-amber-400">
-              {lang === 'hi'
-                ? 'नमूना समीक्षाएँ — वास्तविक समीक्षाओं से बदलें'
-                : 'Sample preview — replace with real reviews'}
-            </span>
-          )}
+          <h2 className="mt-1.5 font-display text-3xl font-bold uppercase text-ink sm:text-4xl">
+            {lang === 'hi' ? 'हमारे ग्राहकों का अनुभव' : 'What Our Customers Say'}
+          </h2>
         </div>
 
         <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">

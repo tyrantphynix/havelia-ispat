@@ -91,72 +91,12 @@ select {
   }
 }
 
-@keyframes hi-shirorekha-draw {
-  from {
-    transform: scaleX(0);
-    opacity: 0.4;
-  }
-  to {
-    transform: scaleX(1);
-    opacity: 1;
-  }
-}
-
-@keyframes hi-ha-reveal {
-  from {
-    clip-path: inset(0 0 100% 0);
-    opacity: 0.25;
-  }
-  to {
-    clip-path: inset(0 0 0% 0);
-    opacity: 1;
-  }
-}
-
-@keyframes hi-ha-fadeout {
-  0%, 78% {
-    opacity: 1;
+@keyframes hi-loader-breathe {
+  0%, 100% {
     transform: scale(1);
   }
-  100% {
-    opacity: 0;
-    transform: scale(0.96);
-  }
-}
-
-@keyframes hi-circle-draw {
-  from {
-    stroke-dashoffset: 553;
-    opacity: 0.2;
-  }
-  15% {
-    opacity: 1;
-  }
-  to {
-    stroke-dashoffset: 0;
-    opacity: 1;
-  }
-}
-
-@keyframes hi-logo-crossfade {
-  from {
-    opacity: 0;
-    transform: scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-@keyframes hi-loader-text-up {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  50% {
+    transform: scale(1.03);
   }
 }
 
@@ -169,39 +109,14 @@ select {
   }
 }
 
-.hi-anim-bar {
-  transform-origin: left center;
-  animation: hi-shirorekha-draw 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.hi-anim-ha {
-  clip-path: inset(0 0 100% 0);
-  animation: hi-ha-reveal 0.62s cubic-bezier(0.22, 1, 0.36, 1) 0.32s forwards;
-}
-
-.hi-anim-ha-stage {
-  animation: hi-ha-fadeout 1.78s ease-out forwards;
-}
-
-.hi-anim-circle {
-  stroke-dasharray: 553;
-  stroke-dashoffset: 553;
-  animation: hi-circle-draw 0.72s cubic-bezier(0.37, 0, 0.2, 1) 0.85s forwards;
-}
-
-.hi-anim-logo-final {
-  opacity: 0;
-  animation: hi-logo-crossfade 0.5s cubic-bezier(0.22, 1, 0.36, 1) 1.38s forwards;
-}
-
-.hi-anim-text {
-  opacity: 0;
-  animation: hi-loader-text-up 0.52s cubic-bezier(0.22, 1, 0.36, 1) 1.48s forwards;
+.hi-loader-logo {
+  animation: hi-loader-breathe 1.6s ease-in-out infinite;
+  will-change: transform;
 }
 
 .hi-loader-bar {
   transform-origin: left center;
-  animation: hi-loader-sweep 2.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: hi-loader-sweep 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 html[lang='hi'] .loader-en {
@@ -224,21 +139,9 @@ html:not([lang='hi']) .loader-hi {
 
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
-  .hi-anim-bar,
-  .hi-anim-ha,
-  .hi-anim-ha-stage,
-  .hi-anim-circle,
-  .hi-anim-logo-final,
-  .hi-anim-text,
+  .hi-loader-logo,
   .hi-loader-bar {
     animation: none;
-    opacity: 1 !important;
-    clip-path: none !important;
-    stroke-dashoffset: 0 !important;
-    transform: none !important;
-  }
-  .hi-anim-ha-stage {
-    opacity: 0 !important;
   }
 }
 

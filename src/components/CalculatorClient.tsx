@@ -13,7 +13,10 @@ import {
 } from 'lucide-react';
 import {
   ANGLE_SECTIONS,
+  BEAM_SECTIONS,
   CHANNEL_SECTIONS,
+  HOLLOW_SHS_RHS_CHART,
+  ROUND_PIPE_CHART,
   TMT_DIAMETERS,
   calcFlatKgPerMeter,
   calcPipeKgPerMeter,
@@ -64,7 +67,16 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
 
   const [schedule, setSchedule] = useState<ScheduleRow[]>([]);
   const [highlightSchedule, setHighlightSchedule] = useState(false);
+  const [chartTab, setChartTab] = useState<'angles' | 'channels' | 'beams' | 'shs' | 'chs' | 'tmt'>('angles');
   const scheduleRef = useRef<HTMLDivElement>(null);
+  const calcTopRef = useRef<HTMLDivElement>(null);
+
+  const loadIntoCalc = (fn: () => void) => {
+    fn();
+    setTimeout(() => {
+      calcTopRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 40);
+  };
 
   useEffect(() => {
     const tParam = searchParams.get('tab') as CalcTab | null;
@@ -285,7 +297,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
   const labelClass = 'mb-1.5 block text-xs font-semibold uppercase tracking-wider text-muted';
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div ref={calcTopRef} className="mx-auto max-w-7xl scroll-mt-24 px-4 py-12 sm:px-6 lg:px-8">
       {/* Tabs */}
       <div className="flex flex-wrap gap-2">
         {tabs.map((item) => (
@@ -545,7 +557,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
                       inputMode="numeric"
                       value={plateLenMajor}
                       onChange={(e) => setPlateLenMajor(e.target.value)}
-                      placeholder={lengthUnit === 'm' ? '2' : '8'}
+                      placeholder="0"
                       className={`${inputClass} pr-11`}
                     />
                     <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold uppercase text-muted">
@@ -561,7 +573,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
                       inputMode="numeric"
                       value={plateLenMinor}
                       onChange={(e) => setPlateLenMinor(e.target.value)}
-                      placeholder={lengthUnit === 'm' ? '500' : '4'}
+                      placeholder="0"
                       className={`${inputClass} pr-11`}
                     />
                     <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold uppercase text-muted">
@@ -775,6 +787,239 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
       <p className="mt-6 rounded-xl border border-line bg-subtle/70 px-4 py-3 text-xs leading-relaxed text-muted">
         {dict.calculatorPage.disclaimer}
       </p>
+
+      {/* Tabbed Structural Steel & Hollow Section Weight Charts */}
+      <section id="weight-charts" className="mt-12 scroll-mt-24 rounded-2xl border border-line bg-surface p-6 sm:p-8">
+        <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
+          <div>
+            <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-accent">
+              <span className="h-0.5 w-6 bg-accent" />
+              {lang === 'hi' ? 'मानक संदर्भ तालिका (IS कोड)' : 'Standard Reference Charts (IS)'}
+            </span>
+            <h2 className="mt-2 font-display text-3xl font-bold uppercase text-ink">
+              {lang === 'hi'
+                ? 'स्ट्रक्चरल स्टील एवं हॉलो सेक्शन वज़न चार्ट'
+                : 'Structural Steel & Hollow Section Weight Charts'}
+            </h2>
+            <p className="mt-1 text-sm text-muted">
+              {lang === 'hi'
+                ? 'किसी भी सेक्शन को सीधे कैलकुलेटर में लोड करने के लिए "कैलकुलेटर में लें" पर क्लिक करें।'
+                : 'Indicative nominal weights (kg/m) per piece. Click any row action to load it straight into the calculator above.'}
+            </p>
+          </div>
+        </div>
+
+        {/* Chart Tabs */}
+        <div className="mt-6 flex flex-wrap gap-2">
+          {[
+            { key: 'angles', label: lang === 'hi' ? 'एंगल (ISA)' : 'Angles (ISA)' },
+            { key: 'channels', label: lang === 'hi' ? 'चैनल (ISMC)' : 'Channels (ISMC)' },
+            { key: 'beams', label: lang === 'hi' ? 'बीम (ISMB)' : 'Beams (ISMB)' },
+            { key: 'shs', label: lang === 'hi' ? 'हॉलो ट्यूब (SHS/RHS)' : 'Hollow Tubes (SHS/RHS)' },
+            { key: 'chs', label: lang === 'hi' ? 'राउंड पाइप (CHS)' : 'Round Pipes (CHS)' },
+            { key: 'tmt', label: lang === 'hi' ? 'टीएमटी सरिया' : 'TMT Bars' },
+          ].map((ct) => (
+            <button
+              key={ct.key}
+              type="button"
+              onClick={() => setChartTab(ct.key as typeof chartTab)}
+              className={`rounded-xl px-4 py-2 text-xs font-bold uppercase tracking-wider transition ${
+                chartTab === ct.key
+                  ? 'bg-accent text-white shadow-sm'
+                  : 'border border-line bg-canvas text-ink/80 hover:border-accent/60 hover:text-ink'
+              }`}
+            >
+              {ct.label}
+            </button>
+          ))}
+        </div>
+
+        {/* Chart Table */}
+        <div className="mt-5 overflow-x-auto rounded-xl border border-line">
+          <table className="w-full min-w-[560px] text-left text-sm">
+            <thead className="border-b border-line bg-subtle/70 text-xs uppercase tracking-wider text-muted">
+              <tr>
+                <th className="px-4 py-3">{lang === 'hi' ? 'सेक्शन / साइज़' : 'Section / Size'}</th>
+                <th className="px-4 py-3">{lang === 'hi' ? 'मानक' : 'Standard'}</th>
+                <th className="px-4 py-3 text-right">{lang === 'hi' ? 'वज़न (kg/m)' : 'Weight (kg/m)'}</th>
+                <th className="px-4 py-3 text-right">
+                  {chartTab === 'tmt'
+                    ? lang === 'hi'
+                      ? '12m पीस (kg)'
+                      : '12m Piece (kg)'
+                    : lang === 'hi'
+                      ? '6m पीस (kg)'
+                      : '6m Piece (kg)'}
+                </th>
+                <th className="px-4 py-3 text-right">
+                  {lang === 'hi' ? 'एक्शन' : 'Quick Load'}
+                </th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line bg-canvas">
+              {chartTab === 'angles' &&
+                ANGLE_SECTIONS.map((sec) => (
+                  <tr key={sec.id} className="transition hover:bg-subtle/50">
+                    <td className="px-4 py-3 font-semibold text-ink">{sec.label}</td>
+                    <td className="px-4 py-3 text-xs text-muted">IS 808</td>
+                    <td className="px-4 py-3 text-right font-semibold text-accent">{sec.kgPerMeter.toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right text-ink">{(sec.kgPerMeter * 6).toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          loadIntoCalc(() => {
+                            setTab('angle');
+                            setAngleId(sec.id);
+                            setLength(6);
+                            setLengthUnit('m');
+                          })
+                        }
+                        className="rounded-lg border border-accent/40 bg-accent-soft px-2.5 py-1 text-xs font-bold text-accent transition hover:bg-accent hover:text-white"
+                      >
+                        {lang === 'hi' ? 'कैलकुलेटर में लें' : 'Use in Calc'}
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+
+              {chartTab === 'channels' &&
+                CHANNEL_SECTIONS.map((sec) => (
+                  <tr key={sec.id} className="transition hover:bg-subtle/50">
+                    <td className="px-4 py-3 font-semibold text-ink">{sec.label}</td>
+                    <td className="px-4 py-3 text-xs text-muted">IS 808</td>
+                    <td className="px-4 py-3 text-right font-semibold text-accent">{sec.kgPerMeter.toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right text-ink">{(sec.kgPerMeter * 6).toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          loadIntoCalc(() => {
+                            setTab('channel');
+                            setChannelId(sec.id);
+                            setLength(6);
+                            setLengthUnit('m');
+                          })
+                        }
+                        className="rounded-lg border border-accent/40 bg-accent-soft px-2.5 py-1 text-xs font-bold text-accent transition hover:bg-accent hover:text-white"
+                      >
+                        {lang === 'hi' ? 'कैलकुलेटर में लें' : 'Use in Calc'}
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+
+              {chartTab === 'beams' &&
+                BEAM_SECTIONS.map((sec) => (
+                  <tr key={sec.id} className="transition hover:bg-subtle/50">
+                    <td className="px-4 py-3 font-semibold text-ink">{sec.label}</td>
+                    <td className="px-4 py-3 text-xs text-muted">IS 808</td>
+                    <td className="px-4 py-3 text-right font-semibold text-accent">{sec.kgPerMeter.toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right text-ink">{(sec.kgPerMeter * 6).toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right text-xs text-muted">
+                      {lang === 'hi' ? '12m: ' : '12m: '}
+                      {(sec.kgPerMeter * 12).toFixed(1)} kg
+                    </td>
+                  </tr>
+                ))}
+
+              {chartTab === 'shs' &&
+                HOLLOW_SHS_RHS_CHART.map((row) => (
+                  <tr key={row.size} className="transition hover:bg-subtle/50">
+                    <td className="px-4 py-3 font-semibold text-ink">{row.size}</td>
+                    <td className="px-4 py-3 text-xs text-muted">IS 4923</td>
+                    <td className="px-4 py-3 text-right font-semibold text-accent">{row.kgPerMeter.toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right text-ink">{(row.kgPerMeter * 6).toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          loadIntoCalc(() => {
+                            setTab('tube');
+                            setTubeW(row.widthMm);
+                            setTubeH(row.heightMm);
+                            setTubeThick(row.thicknessMm);
+                            setLength(6);
+                            setLengthUnit('m');
+                          })
+                        }
+                        className="rounded-lg border border-accent/40 bg-accent-soft px-2.5 py-1 text-xs font-bold text-accent transition hover:bg-accent hover:text-white"
+                      >
+                        {lang === 'hi' ? 'कैलकुलेटर में लें' : 'Use in Calc'}
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+
+              {chartTab === 'chs' &&
+                ROUND_PIPE_CHART.map((row) => (
+                  <tr key={row.nb} className="transition hover:bg-subtle/50">
+                    <td className="px-4 py-3 font-semibold text-ink">
+                      {row.nb}{' '}
+                      <span className="text-xs font-normal text-muted">
+                        (OD {row.odMm} × {row.thicknessMm} mm)
+                      </span>
+                    </td>
+                    <td className="px-4 py-3 text-xs text-muted">IS 1239 ({row.pipeClass})</td>
+                    <td className="px-4 py-3 text-right font-semibold text-accent">{row.kgPerMeter.toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right text-ink">{(row.kgPerMeter * 6).toFixed(2)}</td>
+                    <td className="px-4 py-3 text-right">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          loadIntoCalc(() => {
+                            setTab('pipe');
+                            setPipeOd(row.odMm);
+                            setPipeThick(row.thicknessMm);
+                            setLength(6);
+                            setLengthUnit('m');
+                          })
+                        }
+                        className="rounded-lg border border-accent/40 bg-accent-soft px-2.5 py-1 text-xs font-bold text-accent transition hover:bg-accent hover:text-white"
+                      >
+                        {lang === 'hi' ? 'कैलकुलेटर में लें' : 'Use in Calc'}
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+
+              {chartTab === 'tmt' &&
+                TMT_DIAMETERS.map((d) => {
+                  const kgm = calcTmtKgPerMeter(d);
+                  return (
+                    <tr key={d} className="transition hover:bg-subtle/50">
+                      <td className="px-4 py-3 font-semibold text-ink">{d} mm TMT Bar</td>
+                      <td className="px-4 py-3 text-xs text-muted">IS 1786 (D²/162)</td>
+                      <td className="px-4 py-3 text-right font-semibold text-accent">{kgm.toFixed(3)}</td>
+                      <td className="px-4 py-3 text-right text-ink">{(kgm * 12).toFixed(2)}</td>
+                      <td className="px-4 py-3 text-right">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            loadIntoCalc(() => {
+                              setTab('tmt');
+                              setTmtDia(d);
+                              setLength(12);
+                              setLengthUnit('m');
+                            })
+                          }
+                          className="rounded-lg border border-accent/40 bg-accent-soft px-2.5 py-1 text-xs font-bold text-accent transition hover:bg-accent hover:text-white"
+                        >
+                          {lang === 'hi' ? 'कैलकुलेटर में लें' : 'Use in Calc'}
+                        </button>
+                      </td>
+                    </tr>
+                  );
+                })}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 text-xs text-muted">
+          {lang === 'hi'
+            ? 'नोट: सभी वज़न मानक IS तालिकाओं के अनुसार अनुमानित (nominal) हैं। वास्तविक मिल वज़न में मानक टॉलरेंस संभव है।'
+            : 'Note: All values are indicative nominal IS reference weights. Actual rolling weights carry standard mill tolerances.'}
+        </p>
+      </section>
     </div>
   );
 }

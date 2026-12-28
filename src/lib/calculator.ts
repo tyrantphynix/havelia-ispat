@@ -38,6 +38,68 @@ export const CHANNEL_SECTIONS: SectionWeight[] = [
 
 export const TMT_DIAMETERS = [6, 8, 10, 12, 16, 20, 25, 28, 32, 40];
 
+/** Indicative IS 808 nominal weights (kg/m) for MS Beams / Joists (ISMB) */
+export const BEAM_SECTIONS: SectionWeight[] = [
+  { id: 'ISMB 100', label: 'ISMB 100 × 75 mm', kgPerMeter: 11.5 },
+  { id: 'ISMB 125', label: 'ISMB 125 × 75 mm', kgPerMeter: 13.3 },
+  { id: 'ISMB 150', label: 'ISMB 150 × 80 mm', kgPerMeter: 14.9 },
+  { id: 'ISMB 175', label: 'ISMB 175 × 90 mm', kgPerMeter: 19.3 },
+  { id: 'ISMB 200', label: 'ISMB 200 × 100 mm', kgPerMeter: 25.4 },
+  { id: 'ISMB 225', label: 'ISMB 225 × 110 mm', kgPerMeter: 31.2 },
+  { id: 'ISMB 250', label: 'ISMB 250 × 125 mm', kgPerMeter: 37.3 },
+  { id: 'ISMB 300', label: 'ISMB 300 × 140 mm', kgPerMeter: 44.2 },
+  { id: 'ISMB 350', label: 'ISMB 350 × 140 mm', kgPerMeter: 52.4 },
+  { id: 'ISMB 400', label: 'ISMB 400 × 140 mm', kgPerMeter: 61.6 },
+];
+
+export interface HollowChartRow {
+  size: string;
+  widthMm: number;
+  heightMm: number;
+  thicknessMm: number;
+  kgPerMeter: number;
+}
+
+/** Indicative IS 4923 Square & Rectangular Hollow Section (SHS / RHS) weights */
+export const HOLLOW_SHS_RHS_CHART: HollowChartRow[] = [
+  { size: '25 × 25 × 2.0 mm', widthMm: 25, heightMm: 25, thicknessMm: 2.0, kgPerMeter: 1.36 },
+  { size: '40 × 40 × 2.0 mm', widthMm: 40, heightMm: 40, thicknessMm: 2.0, kgPerMeter: 2.31 },
+  { size: '40 × 40 × 2.6 mm', widthMm: 40, heightMm: 40, thicknessMm: 2.6, kgPerMeter: 2.90 },
+  { size: '50 × 50 × 2.5 mm', widthMm: 50, heightMm: 50, thicknessMm: 2.5, kgPerMeter: 3.60 },
+  { size: '50 × 50 × 3.2 mm', widthMm: 50, heightMm: 50, thicknessMm: 3.2, kgPerMeter: 4.50 },
+  { size: '60 × 40 × 2.6 mm', widthMm: 60, heightMm: 40, thicknessMm: 2.6, kgPerMeter: 3.72 },
+  { size: '60 × 40 × 3.2 mm', widthMm: 60, heightMm: 40, thicknessMm: 3.2, kgPerMeter: 4.46 },
+  { size: '72 × 72 × 3.2 mm', widthMm: 72, heightMm: 72, thicknessMm: 3.2, kgPerMeter: 6.71 },
+  { size: '80 × 40 × 3.2 mm', widthMm: 80, heightMm: 40, thicknessMm: 3.2, kgPerMeter: 5.47 },
+  { size: '96 × 48 × 3.2 mm', widthMm: 96, heightMm: 48, thicknessMm: 3.2, kgPerMeter: 6.71 },
+  { size: '100 × 50 × 3.2 mm', widthMm: 100, heightMm: 50, thicknessMm: 3.2, kgPerMeter: 7.01 },
+  { size: '100 × 100 × 4.0 mm', widthMm: 100, heightMm: 100, thicknessMm: 4.0, kgPerMeter: 11.73 },
+  { size: '122 × 61 × 4.0 mm', widthMm: 122, heightMm: 61, thicknessMm: 4.0, kgPerMeter: 10.75 },
+  { size: '150 × 150 × 5.0 mm', widthMm: 150, heightMm: 150, thicknessMm: 5.0, kgPerMeter: 22.10 },
+];
+
+export interface PipeChartRow {
+  nb: string;
+  odMm: number;
+  thicknessMm: number;
+  pipeClass: string;
+  kgPerMeter: number;
+}
+
+/** Indicative IS 1239 Round Hollow Pipes (CHS / MS ERW) nominal weights */
+export const ROUND_PIPE_CHART: PipeChartRow[] = [
+  { nb: '20 NB (3/4")', odMm: 26.9, thicknessMm: 2.6, pipeClass: 'Medium', kgPerMeter: 1.58 },
+  { nb: '25 NB (1")', odMm: 33.7, thicknessMm: 3.2, pipeClass: 'Medium', kgPerMeter: 2.44 },
+  { nb: '32 NB (1 1/4")', odMm: 42.4, thicknessMm: 3.2, pipeClass: 'Medium', kgPerMeter: 3.14 },
+  { nb: '40 NB (1 1/2")', odMm: 48.3, thicknessMm: 3.2, pipeClass: 'Medium', kgPerMeter: 3.61 },
+  { nb: '50 NB (2")', odMm: 60.3, thicknessMm: 3.6, pipeClass: 'Medium', kgPerMeter: 5.10 },
+  { nb: '65 NB (2 1/2")', odMm: 76.1, thicknessMm: 3.6, pipeClass: 'Medium', kgPerMeter: 6.51 },
+  { nb: '80 NB (3")', odMm: 88.9, thicknessMm: 4.0, pipeClass: 'Medium', kgPerMeter: 8.47 },
+  { nb: '100 NB (4")', odMm: 114.3, thicknessMm: 4.5, pipeClass: 'Medium', kgPerMeter: 12.10 },
+  { nb: '125 NB (5")', odMm: 139.7, thicknessMm: 4.8, pipeClass: 'Medium', kgPerMeter: 16.20 },
+  { nb: '150 NB (6")', odMm: 165.1, thicknessMm: 4.8, pipeClass: 'Medium', kgPerMeter: 19.20 },
+];
+
 export function toMeters(length: number, unit: 'm' | 'ft'): number {
   return unit === 'ft' ? length * 0.3048 : length;
 }
