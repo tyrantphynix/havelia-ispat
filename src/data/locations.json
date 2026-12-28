@@ -7,8 +7,8 @@
       "hi": "मुख्य कार्यालय"
     },
     "name": {
-      "en": "Gurugram Head Office",
-      "hi": "गुरुग्राम मुख्य कार्यालय"
+      "en": "Gurugram",
+      "hi": "गुरुग्राम"
     },
     "shortName": {
       "en": "Gurugram",
@@ -49,12 +49,12 @@
     "isPrimary": false,
     "image": "/images/jhajjar-hub-golden.jpg",
     "badge": {
-      "en": "Industrial Hub",
-      "hi": "इंडस्ट्रियल हब"
+      "en": "Warehouse",
+      "hi": "वेयरहाउस"
     },
     "name": {
-      "en": "Reliance MET City Branch, Jhajjar",
-      "hi": "रिलायंस एमईटी सिटी शाखा, झज्जर"
+      "en": "Reliance MET City, Jhajjar",
+      "hi": "रिलायंस एमईटी सिटी, झज्जर"
     },
     "shortName": {
       "en": "Reliance MET City (Jhajjar)",

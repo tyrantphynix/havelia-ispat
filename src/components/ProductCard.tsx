@@ -20,7 +20,9 @@ export function ProductCard({
   const [justAdded, setJustAdded] = useState(false);
 
   const categoryLabel =
-    dict.categories[product.category as keyof typeof dict.categories] || product.category;
+    product.badge?.[lang] ||
+    dict.categories[product.category as keyof typeof dict.categories] ||
+    product.category;
   const brandCount = product.brands.length + (product.extraBrands?.length || 0);
 
   const handleAdd = () => {

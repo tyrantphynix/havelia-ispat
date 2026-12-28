@@ -46,7 +46,9 @@ export function ProductDetailClient({
   })();
 
   const categoryLabel =
-    dict.categories[product.category as keyof typeof dict.categories] || product.category;
+    product.badge?.[lang] ||
+    dict.categories[product.category as keyof typeof dict.categories] ||
+    product.category;
 
   const handleAdd = () => {
     addItem({

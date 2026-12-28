@@ -33,6 +33,7 @@
   {
     "slug": "steel-sections-angles",
     "category": "structural",
+    "badge": { "en": "Angles & Beams", "hi": "एंगल व बीम" },
     "image": "/images/structural-steel.jpg",
     "featured": true,
     "defaultUnit": "MT",
@@ -95,6 +96,7 @@
   {
     "slug": "structural-channels",
     "category": "structural",
+    "badge": { "en": "Structural Channels", "hi": "स्ट्रक्चरल चैनल" },
     "image": "/images/structural-channels.jpg",
     "featured": true,
     "defaultUnit": "MT",
@@ -436,6 +438,7 @@
   {
     "slug": "cement-building-materials",
     "category": "cement",
+    "badge": { "en": "Cement", "hi": "सीमेंट" },
     "image": "/images/cement-supplies.jpg",
     "featured": true,
     "defaultUnit": "Bags",
@@ -498,6 +501,7 @@
   {
     "slug": "rmc-ready-mix-concrete",
     "category": "cement",
+    "badge": { "en": "RMC", "hi": "आरएमसी (RMC)" },
     "image": "/images/rmc-concrete.jpg",
     "featured": true,
     "defaultUnit": "MT",

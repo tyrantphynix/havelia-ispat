@@ -24,6 +24,7 @@ export interface ExtraBrand {
 export interface Product {
   slug: string;
   category: string;
+  badge?: { en: string; hi: string };
   image: string;
   featured: boolean;
   defaultUnit: QuoteUnit;
@@ -76,6 +77,7 @@ export interface BranchLocation {
 export interface ProjectItem {
   id: string;
   category: string;
+  badge?: { en: string; hi: string };
   image: string;
   location: { en: string; hi: string };
   title: { en: string; hi: string };
