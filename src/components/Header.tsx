@@ -46,6 +46,7 @@ export function Header({ lang, dict }: HeaderProps) {
     { href: `/${lang}/brands`, label: dict.nav.brands },
     { href: `/${lang}/calculator`, label: dict.nav.calculator },
     { href: `/${lang}/projects`, label: dict.nav.projects },
+    { href: `/${lang}/reviews`, label: dict.nav.reviews },
     { href: `/${lang}/downloads`, label: dict.nav.downloads },
     { href: `/${lang}/about`, label: dict.nav.about },
     { href: `/${lang}/contact`, label: dict.nav.contact },
@@ -127,14 +128,14 @@ export function Header({ lang, dict }: HeaderProps) {
         </Link>
 
         {/* Desktop Links */}
-        <nav aria-label="Primary" className="hidden items-center gap-1 xl:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-0.5 xl:flex">
           {navLinks.map((item) => {
             const active = isActive(item.href, item.exact);
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative rounded-lg px-3 py-2 text-sm font-medium transition ${
+                className={`relative whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-medium transition ${
                   active
                     ? 'text-accent'
                     : 'text-ink/80 hover:bg-subtle hover:text-ink'
@@ -147,7 +148,7 @@ export function Header({ lang, dict }: HeaderProps) {
                     initial={{ scaleX: 0, opacity: 0 }}
                     animate={{ scaleX: 1, opacity: 1 }}
                     transition={{ duration: 0.2, ease: 'easeOut' }}
-                    className="absolute inset-x-3 bottom-0.5 h-0.5 origin-center rounded-full bg-accent"
+                    className="absolute inset-x-2.5 bottom-0.5 h-0.5 origin-center rounded-full bg-accent"
                   />
                 )}
               </Link>

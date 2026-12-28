@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/brands',
     '/calculator',
     '/projects',
+    '/reviews',
     '/downloads',
     '/contact',
   ];

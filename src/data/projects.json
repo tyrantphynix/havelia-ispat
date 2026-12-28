@@ -44,22 +44,43 @@
   {
     "id": "structural-steel-yard",
     "category": "bulk-supply",
-    "image": "/images/warehouse-hub.jpg",
+    "image": "/images/jhajjar-hub-golden.jpg",
     "location": {
-      "en": "Sector 7B, Reliance MET City",
-      "hi": "सेक्टर 7B, रिलायंस एमईटी सिटी"
+      "en": "Sector 7B, Reliance MET City, Jhajjar",
+      "hi": "सेक्टर 7B, रिलायंस एमईटी सिटी, झज्जर"
     },
     "title": {
-      "en": "Multi-Brand Steel Stock & Dispatch",
-      "hi": "मल्टी-ब्रांड स्टील स्टॉक व डिस्पैच हब"
+      "en": "Reliance MET City Warehouse & Hub",
+      "hi": "रिलायंस एमईटी सिटी वेयरहाउस व हब"
     },
     "scope": {
-      "en": "Beams, Plates, Coils & Ready Mixed-Load Dispatches",
-      "hi": "बीम, प्लेट, कॉइल और मिक्स्ड-लोड डिस्पैच"
+      "en": "TMT Steel Bars, Structural Sections, Cement & Direct Dispatch Facility",
+      "hi": "टीएमटी सरिया, स्ट्रक्चरल स्टील, सीमेंट और डायरेक्ट डिस्पैच सुविधा"
     },
     "note": {
-      "en": "Representative hub visual — swap with real yard photo",
-      "hi": "प्रतिनिधि यार्ड दृश्य — वास्तविक यार्ड फोटो से बदलें"
+      "en": "Actual Havelia Ispat facility — Sector 7B, Reliance MET City, Jhajjar",
+      "hi": "हवेलिया इस्पात का वास्तविक वेयरहाउस — सेक्टर 7B, रिलायंस एमईटी सिटी, झज्जर"
+    }
+  },
+  {
+    "id": "jhajjar-facility-day",
+    "category": "industrial",
+    "image": "/images/jhajjar-hub-day.jpg",
+    "location": {
+      "en": "Reliance MET City, Jhajjar",
+      "hi": "रिलायंस एमईटी सिटी, झज्जर"
+    },
+    "title": {
+      "en": "Havelia Ispat Jhajjar Supply Center",
+      "hi": "हवेलिया इस्पात झज्जर सप्लाई केंद्र"
+    },
+    "scope": {
+      "en": "Multi-Brand Yard Inventory Serving Factories, PEB Sheds & Builders",
+      "hi": "फैक्ट्रियों, पीईबी शेड व बिल्डरों के लिए मल्टी-ब्रांड यार्ड स्टॉक"
+    },
+    "note": {
+      "en": "Actual Havelia Ispat facility — Sector 7B, Reliance MET City, Jhajjar",
+      "hi": "हवेलिया इस्पात का वास्तविक वेयरहाउस — सेक्टर 7B, रिलायंस एमईटी सिटी, झज्जर"
     }
   },
   {

@@ -47,6 +47,7 @@
   {
     "id": "met-city",
     "isPrimary": false,
+    "image": "/images/jhajjar-hub-golden.jpg",
     "badge": {
       "en": "Industrial Hub",
       "hi": "इंडस्ट्रियल हब"

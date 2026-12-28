@@ -16,6 +16,7 @@ export function Footer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
     { href: `/${lang}/brands`, label: dict.nav.brands },
     { href: `/${lang}/calculator`, label: dict.nav.calculator },
     { href: `/${lang}/projects`, label: dict.nav.projects },
+    { href: `/${lang}/reviews`, label: dict.nav.reviews },
     { href: `/${lang}/downloads`, label: dict.nav.downloads },
     { href: `/${lang}/contact`, label: dict.nav.contact },
   ];

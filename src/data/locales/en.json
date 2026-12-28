@@ -6,6 +6,7 @@
     "brands": "Brands",
     "calculator": "Calculator",
     "projects": "Client",
+    "reviews": "Reviews",
     "downloads": "Downloads",
     "contact": "Contact",
     "quoteCart": "Quote List",
@@ -131,6 +132,11 @@
         "desc": "Opened our dedicated office in Gurugram and formally incorporated the company to scale structured multi-brand supply operations."
       },
       {
+        "year": "2011",
+        "title": "Leadership Transition",
+        "desc": "Mr. Munish Raj Garg took over the company's leadership with a vision to build a professionally managed, value-driven steel organisation."
+      },
+      {
         "year": "Growth",
         "title": "Pan India Supply Expansion",
         "desc": "Expanded into structural steel, hollow pipes, HR/CR plates, coils, roofing sheets, waterproofing, precast, AAC blocks, panels, insulation, and RMC across India."
@@ -247,6 +253,29 @@
     "successBody": "Thank you. Our sales desk will contact you shortly. For urgent rates, tap WhatsApp or call us directly.",
     "unconfiguredNote": "Email form is ready to connect (add NEXT_PUBLIC_WEB3FORMS_KEY for Web3Forms). Meanwhile, WhatsApp sends your full formatted RFQ immediately.",
     "validationError": "Please enter your name and a valid phone number."
+  },
+  "reviewsPage": {
+    "eyebrow": "Reviews & Feedback",
+    "title": "Share Your Experience With Us",
+    "subtitle": "Your honest feedback helps us improve our pricing, material availability, and dispatch service across India.",
+    "formTitle": "Submit a Review or Feedback",
+    "formSubtitle": "Rate our service and send your message straight to our leadership desk — or share it on WhatsApp.",
+    "ratingLabel": "Your Rating",
+    "nameLabel": "Full Name",
+    "companyLabel": "Company / Project (Optional)",
+    "cityLabel": "City / Location (Optional)",
+    "phoneLabel": "Phone Number (Optional)",
+    "messageLabel": "Your Review or Feedback",
+    "messagePlaceholder": "Tell us about your order, material quality, pricing, or delivery experience...",
+    "consentLabel": "I agree that my verified review may be featured on the Havelia Ispat website.",
+    "submitBtn": "Submit Feedback",
+    "successTitle": "Thank You For Your Feedback!",
+    "successBody": "We appreciate you taking the time to share your experience. Our team reads every review personally.",
+    "googleTitle": "Google Business Reviews",
+    "googleSubtitle": "Read verified public reviews or post your rating directly on Google Maps for either branch.",
+    "verifiedTitle": "Verified Customer Reviews",
+    "emptyTitle": "Verified Testimonials Coming Soon",
+    "emptyDesc": "We only publish genuine customer feedback. Share your experience using the form above or leave a review on Google Maps."
   },
   "quoteDrawer": {
     "title": "Your Quote List (RFQ)",

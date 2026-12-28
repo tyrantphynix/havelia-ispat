@@ -20,7 +20,7 @@ import { Reveal } from './MotionPrimitives';
 import { SectionHeading } from './SectionHeading';
 import { BrandTile } from './BrandTile';
 import { ProductCard } from './ProductCard';
-import { brands, company, locations, products, projects } from '@/lib/data';
+import { brands, company, leadership, locations, products, projects } from '@/lib/data';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
 import type { Dictionary, Lang } from '@/lib/i18n';
 
@@ -324,6 +324,16 @@ export function HomeClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                   </div>
                 </div>
                 <div className="flex flex-1 flex-col p-6">
+                  {loc.image && (
+                    <div className="mb-4 overflow-hidden rounded-xl border border-line bg-surface">
+                      <img
+                        src={loc.image}
+                        alt={loc.name[lang]}
+                        loading="lazy"
+                        className="aspect-[16/8.5] w-full object-cover"
+                      />
+                    </div>
+                  )}
                   <p className="flex items-start gap-2.5 text-sm font-medium text-ink">
                     <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
                     <span>{loc.address[lang]}</span>
@@ -407,6 +417,47 @@ export function HomeClient({ lang, dict }: { lang: Lang; dict: Dictionary }) {
                 </Link>
               </Reveal>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 8.5 LEADERSHIP & BEYOND BUSINESS TEASER */}
+      <section className="border-t border-line bg-surface py-16 md:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="relative overflow-hidden rounded-2xl border border-accent/30 bg-canvas p-7 sm:p-10">
+            <div
+              className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-accent/10 blur-3xl"
+              aria-hidden="true"
+            />
+            <div className="relative grid items-center gap-8 lg:grid-cols-12">
+              <div className="lg:col-span-8">
+                <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-accent">
+                  <span className="h-0.5 w-6 bg-accent" />
+                  {leadership.beyondBusiness.eyebrow[lang]} • {leadership.chairman.eyebrow[lang]}
+                </span>
+                <h2 className="mt-3 font-display text-3xl font-bold uppercase leading-tight text-ink sm:text-4xl">
+                  “{leadership.beyondBusiness.quote[lang]}”
+                </h2>
+                <p className="mt-4 text-sm font-semibold text-muted">
+                  — {leadership.chairman.name[lang]}, {leadership.chairman.role[lang]}
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-3 lg:col-span-4 lg:justify-end">
+                <Link
+                  href={`/${lang}/about#chairman-message`}
+                  className="inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-bold text-white transition hover:bg-accent-hover"
+                >
+                  {lang === 'hi' ? 'चेयरमैन का संदेश' : "Chairman's Message"}
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  href={`/${lang}/about#beyond-business`}
+                  className="inline-flex items-center gap-2 rounded-xl border border-line bg-surface px-5 py-3 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent"
+                >
+                  {lang === 'hi' ? 'व्यवसाय से परे' : 'Beyond Business'}
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>

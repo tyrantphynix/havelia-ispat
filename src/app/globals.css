@@ -91,6 +91,54 @@ select {
   }
 }
 
+@keyframes hi-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hi-loader-sweep {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes hi-loader-breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+.hi-loader-ring {
+  animation: hi-loader-spin 1.8s linear infinite;
+  will-change: transform;
+}
+
+.hi-loader-logo {
+  animation: hi-loader-breathe 1.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.hi-loader-bar {
+  transform-origin: left center;
+  animation: hi-loader-sweep 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform;
+}
+
+html[lang='hi'] .loader-en {
+  display: none;
+}
+
+html:not([lang='hi']) .loader-hi {
+  display: none;
+}
+
 .marquee-track {
   display: flex;
   width: max-content;
@@ -102,7 +150,10 @@ select {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .marquee-track {
+  .marquee-track,
+  .hi-loader-ring,
+  .hi-loader-logo,
+  .hi-loader-bar {
     animation: none;
   }
 }

@@ -30,19 +30,19 @@
   "contacts": [
     {
       "id": "munish-garg",
-      "name": "Munish Garg",
-      "nameHi": "मुनीश गर्ग",
-      "initials": "MG",
+      "name": "Munish Raj Garg",
+      "nameHi": "मुनीश राज गर्ग",
+      "initials": "MRG",
       "role": {
-        "en": "Director",
-        "hi": "निदेशक (Director)"
+        "en": "Chairman",
+        "hi": "चेयरमैन (Chairman)"
       },
       "phone": "+919310155100",
       "phoneDisplay": "+91 93101 55100",
       "whatsapp": "919310155100",
       "bio": {
-        "en": "Leading Havelia Ispat for 27+ years across Pan-India project supplies and direct company-warehouse dispatches with a focus on genuine branded steel, transparent pricing, and dependable service.",
-        "hi": "27+ वर्षों से पैन-इंडिया प्रोजेक्ट सप्लाई और सीधे कंपनी वेयरहाउस डिस्पैच में असली ब्रांडेड स्टील, पारदर्शी मूल्य और भरोसेमंद सेवा के साथ हवेलिया इस्पात का नेतृत्व।"
+        "en": "With over two decades of entrepreneurial experience, leading Havelia Ispat since 2011 with integrity, Swadeshi spirit, compassion, and a vision for trusted Pan India steel and building material supply.",
+        "hi": "दो दशकों से अधिक के व्यावसायिक अनुभव के साथ, 2011 से ईमानदारी, स्वदेशी भावना, करुणा और पैन इंडिया विश्वसनीय सप्लाई के विज़न के साथ हवेलिया इस्पात का नेतृत्व।"
       }
     },
     {

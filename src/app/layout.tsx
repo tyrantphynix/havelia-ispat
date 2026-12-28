@@ -71,6 +71,12 @@ export default function RootLayout({
       className={`${displayFont.variable} ${sansFont.variable} ${hindiFont.variable} dark`}
     >
       <head>
+        <link
+          rel="preload"
+          as="image"
+          href="/images/havelia-logo-client.jpg"
+          fetchPriority="high"
+        />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body className="min-h-screen bg-canvas font-sans text-ink antialiased selection:bg-accent selection:text-white">

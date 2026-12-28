@@ -1,0 +1,221 @@
+{
+  "chairman": {
+    "eyebrow": {
+      "en": "Leadership & Vision",
+      "hi": "नेतृत्व एवं विज़न"
+    },
+    "name": {
+      "en": "Mr. Munish Raj Garg",
+      "hi": "श्री मुनीश राज गर्ग"
+    },
+    "role": {
+      "en": "Chairman | Havelia Ispat Trading Private Limited",
+      "hi": "चेयरमैन | हवेलिया इस्पात ट्रेडिंग प्राइवेट लिमिटेड"
+    },
+    "initials": "MRG",
+    "messageTitle": {
+      "en": "Chairman's Message",
+      "hi": "चेयरमैन का संदेश"
+    },
+    "paragraphs": {
+      "en": [
+        "Since its establishment in 2004, Havelia Ispat has built its journey on the pillars of trust, integrity, quality and commitment.",
+        "With over two decades of entrepreneurial experience, I strongly believe that true business success is not measured merely by financial growth, but also by the values, principles and relationships that an organisation stands for.",
+        "Since taking over the company's leadership in 2011, my endeavour has been to strengthen Havelia Ispat's position in the steel and building materials industry while building a trusted and sustainable business organisation.",
+        "Beyond business, I am deeply rooted in Indian values, culture and traditions. I believe in patriotism, Swadeshi principles, respect for our national heritage and contributing positively to society. My personal values include compassion towards animals, a special commitment to Gau Seva, environmental awareness and a strong sense of social responsibility.",
+        "I believe that honesty, discipline, humility and commitment should guide not only our personal lives but also our professional decisions.",
+        "My vision is to build Havelia Ispat into a professionally managed, growth-oriented and trusted name in the Indian steel and infrastructure industry, while remaining firmly committed to the values that define us.",
+        "I sincerely thank our customers, suppliers, business associates and employees for their continued trust and support.",
+        "Our journey began with a vision in 2004. Today, we move forward with stronger values, greater ambitions and an unwavering commitment to building a better future."
+      ],
+      "hi": [
+        "2004 में अपनी स्थापना के बाद से, हवेलिया इस्पात ने विश्वास, ईमानदारी, गुणवत्ता और प्रतिबद्धता के स्तंभों पर अपनी यात्रा बनाई है।",
+        "दो दशकों से अधिक के व्यावसायिक अनुभव के साथ, मेरा दृढ़ विश्वास है कि सच्ची सफलता केवल आर्थिक वृद्धि से नहीं, बल्कि उन मूल्यों, सिद्धांतों और रिश्तों से मापी जाती है जिनके लिए एक संस्था खड़ी होती है।",
+        "2011 में कंपनी का नेतृत्व संभालने के बाद से, मेरा प्रयास स्टील और निर्माण सामग्री उद्योग में हवेलिया इस्पात की स्थिति को मज़बूत करते हुए एक विश्वसनीय और टिकाऊ व्यावसायिक संगठन का निर्माण करना रहा है।",
+        "व्यवसाय से परे, मैं भारतीय मूल्यों, संस्कृति और परंपराओं से गहराई से जुड़ा हुआ हूँ। मैं राष्ट्रप्रेम, स्वदेशी सिद्धांतों, अपनी राष्ट्रीय धरोहर के सम्मान और समाज में सकारात्मक योगदान में विश्वास रखता हूँ। मेरे व्यक्तिगत मूल्यों में जीव करुणा, गौसेवा के प्रति विशेष समर्पण, पर्यावरण जागरूकता और समाजसेवा की प्रबल भावना शामिल है।",
+        "मेरा मानना है कि ईमानदारी, अनुशासन, विनम्रता और प्रतिबद्धता को न केवल हमारे व्यक्तिगत जीवन बल्कि हमारे व्यावसायिक निर्णयों का भी मार्गदर्शन करना चाहिए।",
+        "मेरा विज़न हवेलिया इस्पात को भारतीय स्टील और इंफ्रास्ट्रक्चर उद्योग में एक पेशेवर, प्रगतिशील और विश्वसनीय नाम बनाना है — साथ ही उन मूल्यों के प्रति अडिग रहना है जो हमें परिभाषित करते हैं।",
+        "मैं हमारे सभी ग्राहकों, आपूर्तिकर्ताओं, व्यावसायिक सहयोगियों और कर्मचारियों के निरंतर विश्वास एवं सहयोग के लिए हृदय से आभार व्यक्त करता हूँ।",
+        "हमारी यात्रा 2004 में एक दृष्टिकोण के साथ शुरू हुई थी। आज हम अधिक मज़बूत मूल्यों, बड़े लक्ष्यों और एक बेहतर भविष्य के निर्माण की अटल प्रतिबद्धता के साथ आगे बढ़ रहे हैं।"
+      ]
+    },
+    "signoff": {
+      "en": "Warm Regards,",
+      "hi": "सादर,"
+    },
+    "signoffName": {
+      "en": "Munish Raj Garg",
+      "hi": "मुनीश राज गर्ग"
+    },
+    "signoffRole": {
+      "en": "Chairman — Havelia Ispat Trading Private Limited",
+      "hi": "चेयरमैन — हवेलिया इस्पात ट्रेडिंग प्राइवेट लिमिटेड"
+    }
+  },
+  "vision": {
+    "eyebrow": {
+      "en": "Looking Ahead",
+      "hi": "आने वाला कल"
+    },
+    "title": {
+      "en": "Our Vision & Future Projects",
+      "hi": "हमारा विज़न एवं भविष्य की योजनाएँ"
+    },
+    "items": [
+      {
+        "title": { "en": "Business Expansion", "hi": "व्यापार विस्तार" },
+        "desc": { "en": "Expanding our business presence across India.", "hi": "पूरे भारत में अपनी व्यावसायिक उपस्थिति का विस्तार।" }
+      },
+      {
+        "title": { "en": "Steel & Infrastructure", "hi": "स्टील व इंफ्रास्ट्रक्चर" },
+        "desc": { "en": "Strengthening our position in TMT bars, structural steel and construction materials.", "hi": "टीएमटी बार, स्ट्रक्चरल स्टील और निर्माण सामग्री में अपनी स्थिति को और मज़बूत करना।" }
+      },
+      {
+        "title": { "en": "Product Diversification", "hi": "उत्पाद विविधीकरण" },
+        "desc": { "en": "Exploring opportunities in steel processing, manufacturing and value-added products.", "hi": "स्टील प्रोसेसिंग, मैन्युफैक्चरिंग और वैल्यू-एडेड उत्पादों में नए अवसरों की खोज।" }
+      },
+      {
+        "title": { "en": "Digital Transformation", "hi": "डिजिटल रूपांतरण" },
+        "desc": { "en": "Developing technology-driven platforms for pricing, ordering and customer services.", "hi": "प्राइसिंग, ऑर्डरिंग और ग्राहक सेवाओं के लिए आधुनिक तकनीक-आधारित प्लेटफॉर्म तैयार करना।" }
+      },
+      {
+        "title": { "en": "Infrastructure Development", "hi": "बुनियादी ढाँचा विकास" },
+        "desc": { "en": "Expanding warehousing, logistics and supply chain capabilities.", "hi": "वेयरहाउसिंग, लॉजिस्टिक्स और सप्लाई चेन क्षमताओं का विस्तार।" }
+      },
+      {
+        "title": { "en": "Strategic Partnerships", "hi": "रणनीतिक साझेदारी" },
+        "desc": { "en": "Building stronger relationships with manufacturers, dealers and business partners.", "hi": "निर्माताओं, डीलरों और व्यावसायिक साझेदारों के साथ और मज़बूत संबंध स्थापित करना।" }
+      }
+    ]
+  },
+  "coreValues": {
+    "eyebrow": {
+      "en": "Foundation",
+      "hi": "आधारशिला"
+    },
+    "title": {
+      "en": "Our Core Values",
+      "hi": "हमारे मुख्य मूल्य"
+    },
+    "items": [
+      {
+        "title": { "en": "Integrity & Honesty", "hi": "ईमानदारी व सत्यनिष्ठा" },
+        "desc": { "en": "Conducting business with transparency and ethical principles.", "hi": "पारदर्शिता और नैतिक सिद्धांतों के साथ व्यवसाय संचालन।" }
+      },
+      {
+        "title": { "en": "Patriotism & Swadeshi Spirit", "hi": "राष्ट्रप्रेम व स्वदेशी भावना" },
+        "desc": { "en": "Respecting Indian heritage and supporting the growth of our nation.", "hi": "भारतीय धरोहर का सम्मान और देश की प्रगति में योगदान।" }
+      },
+      {
+        "title": { "en": "Gau Seva & Compassion", "hi": "गौसेवा व करुणा" },
+        "desc": { "en": "Promoting kindness, animal welfare and the spirit of service.", "hi": "दया, जीव कल्याण और सेवा की भावना को बढ़ावा देना।" }
+      },
+      {
+        "title": { "en": "Social Responsibility", "hi": "सामाजिक उत्तरदायित्व" },
+        "desc": { "en": "Contributing towards society and community welfare.", "hi": "समाज और समुदाय के कल्याण में योगदान।" }
+      },
+      {
+        "title": { "en": "Environmental Consciousness", "hi": "पर्यावरण जागरूकता" },
+        "desc": { "en": "Respecting nature and encouraging sustainable practices.", "hi": "प्रकृति का सम्मान और टिकाऊ पद्धतियों को प्रोत्साहन।" }
+      },
+      {
+        "title": { "en": "Commitment & Excellence", "hi": "प्रतिबद्धता व उत्कृष्टता" },
+        "desc": { "en": "Striving for continuous improvement in everything we do.", "hi": "हर कार्य में निरंतर सुधार और उत्कृष्टता का प्रयास।" }
+      }
+    ]
+  },
+  "beyondBusiness": {
+    "eyebrow": {
+      "en": "Beyond Business",
+      "hi": "व्यवसाय से परे"
+    },
+    "title": {
+      "en": "Values That Define Us",
+      "hi": "वे मूल्य जो हमें परिभाषित करते हैं"
+    },
+    "quote": {
+      "en": "Success is meaningful when it is guided by values, rooted in culture and dedicated to the greater good of society and the nation.",
+      "hi": "सफलता तभी सार्थक है जब वह मूल्यों से मार्गदर्शित हो, संस्कृति में निहित हो तथा समाज और राष्ट्र के हित को समर्पित हो।"
+    },
+    "intro": {
+      "en": "For Munish Raj Garg, business is not merely about growth and achievements; it is also about responsibility, compassion and contribution to society. His personal philosophy is deeply inspired by Indian culture, national pride, traditional values and a strong belief in serving humanity and nature.",
+      "hi": "मुनीश राज गर्ग के लिए व्यवसाय केवल प्रगति और उपलब्धियों तक सीमित नहीं है; यह ज़िम्मेदारी, करुणा और समाज में योगदान का भी माध्यम है। उनका व्यक्तिगत दर्शन भारतीय संस्कृति, राष्ट्रीय गौरव, पारंपरिक मूल्यों तथा मानवता और प्रकृति की सेवा में गहरे विश्वास से प्रेरित है।"
+    },
+    "principlesTitle": {
+      "en": "Our Guiding Principles",
+      "hi": "हमारे मार्गदर्शक सिद्धांत"
+    },
+    "principles": [
+      {
+        "num": "01",
+        "hiLabel": "राष्ट्रप्रेम एवं राष्ट्रभक्ति",
+        "enLabel": "Patriotism",
+        "desc": {
+          "en": "Deep respect for our nation, its heritage, culture and traditions, with a commitment to contributing towards India's progress and prosperity.",
+          "hi": "अपने राष्ट्र, उसकी धरोहर, संस्कृति और परंपराओं के प्रति गहरा सम्मान तथा भारत की प्रगति व समृद्धि में योगदान की प्रतिबद्धता।"
+        }
+      },
+      {
+        "num": "02",
+        "hiLabel": "स्वदेशी भावना",
+        "enLabel": "Swadeshi Spirit",
+        "desc": {
+          "en": "Belief in encouraging Indian businesses, supporting indigenous industries and contributing to a self-reliant India.",
+          "hi": "भारतीय व्यवसायों को प्रोत्साहन देने, स्वदेशी उद्योगों का समर्थन करने और आत्मनिर्भर भारत के निर्माण में विश्वास।"
+        }
+      },
+      {
+        "num": "03",
+        "hiLabel": "गौसेवा एवं जीव करुणा",
+        "enLabel": "Gau Seva & Compassion for Animals",
+        "desc": {
+          "en": "A heartfelt commitment towards Gau Seva, animal welfare and treating all living beings with kindness and compassion.",
+          "hi": "गौसेवा, जीव कल्याण और सभी प्राणियों के प्रति दया एवं करुणा का हृदय से समर्पण।"
+        }
+      },
+      {
+        "num": "04",
+        "hiLabel": "प्रकृति प्रेम एवं पर्यावरण संरक्षण",
+        "enLabel": "Love for Nature",
+        "desc": {
+          "en": "Respect for nature, trees, greenery and the environment, with a belief in preserving natural resources for future generations.",
+          "hi": "प्रकृति, वृक्षों, हरियाली और पर्यावरण के प्रति सम्मान तथा आने वाली पीढ़ियों के लिए प्राकृतिक संसाधनों के संरक्षण में विश्वास।"
+        }
+      },
+      {
+        "num": "05",
+        "hiLabel": "ईमानदारी एवं नैतिकता",
+        "enLabel": "Integrity & Ethics",
+        "desc": {
+          "en": "Belief that honesty, transparency, fairness and keeping one's word are the foundations of both personal character and professional success.",
+          "hi": "विश्वास कि ईमानदारी, पारदर्शिता, निष्पक्षता और वचन का पालन व्यक्तिगत चरित्र व व्यावसायिक सफलता दोनों की नींव हैं।"
+        }
+      },
+      {
+        "num": "06",
+        "hiLabel": "समाजसेवा एवं मानवता",
+        "enLabel": "Social Responsibility",
+        "desc": {
+          "en": "A commitment to helping others, promoting social harmony and contributing positively to the community.",
+          "hi": "दूसरों की सहायता करने, सामाजिक सद्भाव बढ़ाने और समुदाय में सकारात्मक योगदान देने की प्रतिबद्धता।"
+        }
+      },
+      {
+        "num": "07",
+        "hiLabel": "भारतीय संस्कृति एवं संस्कार",
+        "enLabel": "Indian Heritage & Values",
+        "desc": {
+          "en": "Preserving and respecting India's rich cultural heritage, family values, traditions and the spirit of unity.",
+          "hi": "भारत की समृद्ध सांस्कृतिक धरोहर, पारिवारिक मूल्यों, परंपराओं और एकता की भावना का संरक्षण एवं सम्मान।"
+        }
+      }
+    ],
+    "philosophyTitle": {
+      "en": "A Philosophy for Life",
+      "hi": "जीवन दर्शन"
+    },
+    "philosophyHindi": "व्यवसाय से समृद्धि, संस्कारों से पहचान, गौसेवा से करुणा और राष्ट्रसेवा से जीवन को सार्थक बनाने का प्रयास।",
+    "philosophyEnglish": "Business builds prosperity, values build character, compassion builds humanity and service to the nation gives life a greater purpose."
+  }
+}
+

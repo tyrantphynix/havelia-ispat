@@ -5,6 +5,8 @@ import brandsJson from '@/data/brands.json';
 import projectsJson from '@/data/projects.json';
 import downloadsJson from '@/data/downloads.json';
 import clientsJson from '@/data/clients.json';
+import leadershipJson from '@/data/leadership.json';
+import reviewsJson from '@/data/reviews.json';
 
 export type QuoteUnit = 'MT' | 'Kg' | 'Pieces' | 'Bundles' | 'Bags' | 'Sheets';
 
@@ -51,6 +53,7 @@ export interface Brand {
 export interface BranchLocation {
   id: string;
   isPrimary: boolean;
+  image?: string;
   badge: { en: string; hi: string };
   name: { en: string; hi: string };
   shortName: { en: string; hi: string };
@@ -90,6 +93,17 @@ export interface DownloadItem {
   fileSize: string;
 }
 
+export interface ReviewItem {
+  id: string;
+  name: string;
+  company?: string;
+  city?: string;
+  rating: number;
+  date: string;
+  text: string;
+  source?: string;
+}
+
 export const company = companyJson;
 export const locations = locationsJson as BranchLocation[];
 export const products = productsJson as Product[];
@@ -97,6 +111,8 @@ export const brands = brandsJson as Brand[];
 export const projects = projectsJson as ProjectItem[];
 export const downloads = downloadsJson as DownloadItem[];
 export const clients = clientsJson;
+export const leadership = leadershipJson;
+export const reviews = reviewsJson as { items: ReviewItem[] };
 
 export const QUOTE_UNITS: QuoteUnit[] = ['MT', 'Kg', 'Pieces', 'Bundles', 'Bags', 'Sheets'];
 
