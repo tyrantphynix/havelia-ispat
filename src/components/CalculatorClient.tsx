@@ -4,6 +4,8 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import {
   Calculator,
+  ChevronDown,
+  ChevronUp,
   MessageCircle,
   Plus,
   ShoppingBag,
@@ -41,6 +43,9 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
   const [tab, setTab] = useState<CalcTab>('tmt');
   const [length, setLength] = useState<number>(12);
   const [lengthUnit, setLengthUnit] = useState<'m' | 'ft'>('m');
+  // Split plate/sheet length boxes (m + mm, or ft + in)
+  const [plateLenMajor, setPlateLenMajor] = useState<string>('2');
+  const [plateLenMinor, setPlateLenMinor] = useState<string>('500');
   const [pieces, setPieces] = useState<number>(10);
 
   // Dimension states
@@ -77,7 +82,8 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
       setLength(12);
       setLengthUnit('m');
     } else if (next === 'plate') {
-      setLength(2.5);
+      setPlateLenMajor('2');
+      setPlateLenMinor('500');
       setLengthUnit('m');
     } else {
       setLength(6);
@@ -85,8 +91,49 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
     }
   };
 
+  const stepTmtDia = (dir: 1 | -1) => {
+    const idx = TMT_DIAMETERS.indexOf(tmtDia);
+    if (idx === -1) {
+      setTmtDia(12);
+      return;
+    }
+    const nextIdx = Math.max(0, Math.min(TMT_DIAMETERS.length - 1, idx + dir));
+    setTmtDia(TMT_DIAMETERS[nextIdx]);
+  };
+
+  const handlePlateUnitChange = (nextUnit: 'm' | 'ft') => {
+    if (nextUnit === lengthUnit) return;
+    const maj = Math.max(0, parseFloat(plateLenMajor) || 0);
+    const min = Math.max(0, parseFloat(plateLenMinor) || 0);
+    const currentM = lengthUnit === 'm' ? maj + min / 1000 : (maj + min / 12) * 0.3048;
+    setLengthUnit(nextUnit);
+    if (nextUnit === 'ft') {
+      const totalInches = Math.round(currentM / 0.0254);
+      setPlateLenMajor(String(Math.floor(totalInches / 12)));
+      setPlateLenMinor(String(totalInches % 12));
+    } else {
+      const totalMm = Math.round(currentM * 1000);
+      setPlateLenMajor(String(Math.floor(totalMm / 1000)));
+      setPlateLenMinor(String(totalMm % 1000));
+    }
+  };
+
   const result = useMemo(() => {
-    const lenM = toMeters(Math.max(0, length || 0), lengthUnit);
+    const pMaj = Math.max(0, parseFloat(plateLenMajor) || 0);
+    const pMin = Math.max(0, parseFloat(plateLenMinor) || 0);
+    const plateLenM =
+      lengthUnit === 'm' ? pMaj + pMin / 1000 : (pMaj + pMin / 12) * 0.3048;
+    const plateLenLabel =
+      lengthUnit === 'm'
+        ? pMin > 0
+          ? `${pMaj}m ${pMin}mm`
+          : `${pMaj}m`
+        : pMin > 0
+          ? `${pMaj}ft ${pMin}in`
+          : `${pMaj}ft`;
+
+    const lenM =
+      tab === 'plate' ? plateLenM : toMeters(Math.max(0, length || 0), lengthUnit);
     const qty = Math.max(0, pieces || 0);
     let kgPerM = 0;
     let pieceKg = 0;
@@ -104,7 +151,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
         pieceKg = calcPlatePieceKg(lenM, plateWidth, plateThick);
         kgPerM = lenM > 0 ? pieceKg / lenM : 0;
         label = `MS Plate / Sheet (${plateThick} mm)`;
-        detail = `${length}${lengthUnit} × ${plateWidth} mm × ${plateThick} mm × ${qty} pcs`;
+        detail = `${plateLenLabel} × ${plateWidth} mm × ${plateThick} mm × ${qty} pcs`;
         break;
       case 'pipe':
         kgPerM = calcPipeKgPerMeter(pipeOd, pipeThick);
@@ -153,6 +200,8 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
     tab,
     length,
     lengthUnit,
+    plateLenMajor,
+    plateLenMinor,
     pieces,
     tmtDia,
     plateWidth,
@@ -262,7 +311,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
             {tab === 'tmt' && (
               <div className="sm:col-span-2">
                 <label className={labelClass}>{dict.calculatorPage.diameter}</label>
-                <div className="mb-2 flex flex-wrap gap-2">
+                <div className="mb-2.5 flex flex-wrap gap-2">
                   {TMT_DIAMETERS.map((d) => (
                     <button
                       key={d}
@@ -278,14 +327,42 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
                     </button>
                   ))}
                 </div>
-                <input
-                  type="number"
-                  min={1}
-                  step="any"
-                  value={tmtDia}
-                  onChange={(e) => setTmtDia(parseFloat(e.target.value) || 0)}
-                  className={inputClass}
-                />
+                <div
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'ArrowUp') {
+                      e.preventDefault();
+                      stepTmtDia(1);
+                    } else if (e.key === 'ArrowDown') {
+                      e.preventDefault();
+                      stepTmtDia(-1);
+                    }
+                  }}
+                  aria-label={`${dict.calculatorPage.diameter}: ${tmtDia} mm`}
+                  className="flex items-center justify-between rounded-xl border border-line bg-canvas px-3.5 py-2 focus:border-accent focus:outline-none"
+                >
+                  <span className="text-sm font-bold text-ink">{tmtDia} mm</span>
+                  <div className="flex flex-col gap-0.5">
+                    <button
+                      type="button"
+                      onClick={() => stepTmtDia(1)}
+                      disabled={tmtDia === TMT_DIAMETERS[TMT_DIAMETERS.length - 1]}
+                      aria-label="Next standard diameter"
+                      className="flex h-4 w-6 items-center justify-center rounded bg-subtle text-ink transition hover:bg-accent hover:text-white disabled:cursor-not-allowed disabled:opacity-35"
+                    >
+                      <ChevronUp className="h-3.5 w-3.5" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => stepTmtDia(-1)}
+                      disabled={tmtDia === TMT_DIAMETERS[0]}
+                      aria-label="Previous standard diameter"
+                      className="flex h-4 w-6 items-center justify-center rounded bg-subtle text-ink transition hover:bg-accent hover:text-white disabled:cursor-not-allowed disabled:opacity-35"
+                    >
+                      <ChevronDown className="h-3.5 w-3.5" />
+                    </button>
+                  </div>
+                </div>
               </div>
             )}
 
@@ -443,28 +520,80 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
             )}
 
             {/* Common Length + Qty */}
-            <div>
-              <label className={labelClass}>{dict.calculatorPage.length}</label>
-              <div className="flex gap-2">
-                <input
-                  type="number"
-                  min={0.1}
-                  step="any"
-                  value={length}
-                  onChange={(e) => setLength(parseFloat(e.target.value) || 0)}
-                  className={inputClass}
-                />
-                <select
-                  value={lengthUnit}
-                  onChange={(e) => setLengthUnit(e.target.value as 'm' | 'ft')}
-                  className="w-36 shrink-0 rounded-xl border border-line bg-canvas px-3 py-2.5 text-xs font-bold text-ink focus:border-accent focus:outline-none"
-                >
-                  <option value="m">{dict.calculatorPage.unitM}</option>
-                  <option value="ft">{dict.calculatorPage.unitFt}</option>
-                </select>
+            {tab === 'plate' ? (
+              <div className="sm:col-span-2">
+                <div className="mb-1.5 flex items-center justify-between gap-2">
+                  <label className="text-xs font-semibold uppercase tracking-wider text-muted">
+                    {dict.calculatorPage.length}
+                  </label>
+                  <select
+                    aria-label="Length unit system"
+                    value={lengthUnit}
+                    onChange={(e) => handlePlateUnitChange(e.target.value as 'm' | 'ft')}
+                    className="rounded-lg border border-line bg-canvas px-2.5 py-1 text-xs font-bold text-ink focus:border-accent focus:outline-none"
+                  >
+                    <option value="m">{lang === 'hi' ? 'मीटर + मिमी (m + mm)' : 'Meters + mm (m / mm)'}</option>
+                    <option value="ft">{lang === 'hi' ? 'फीट + इंच (ft + in)' : 'Feet + Inches (ft / in)'}</option>
+                  </select>
+                </div>
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="relative">
+                    <input
+                      type="number"
+                      min={0}
+                      step="1"
+                      inputMode="numeric"
+                      value={plateLenMajor}
+                      onChange={(e) => setPlateLenMajor(e.target.value)}
+                      placeholder={lengthUnit === 'm' ? '2' : '8'}
+                      className={`${inputClass} pr-11`}
+                    />
+                    <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold uppercase text-muted">
+                      {lengthUnit === 'm' ? 'm' : 'ft'}
+                    </span>
+                  </div>
+                  <div className="relative">
+                    <input
+                      type="number"
+                      min={0}
+                      max={lengthUnit === 'm' ? 999 : 11}
+                      step="1"
+                      inputMode="numeric"
+                      value={plateLenMinor}
+                      onChange={(e) => setPlateLenMinor(e.target.value)}
+                      placeholder={lengthUnit === 'm' ? '500' : '4'}
+                      className={`${inputClass} pr-11`}
+                    />
+                    <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold uppercase text-muted">
+                      {lengthUnit === 'm' ? 'mm' : 'in'}
+                    </span>
+                  </div>
+                </div>
               </div>
-            </div>
-            <div>
+            ) : (
+              <div>
+                <label className={labelClass}>{dict.calculatorPage.length}</label>
+                <div className="flex gap-2">
+                  <input
+                    type="number"
+                    min={0.1}
+                    step="any"
+                    value={length}
+                    onChange={(e) => setLength(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                  <select
+                    value={lengthUnit}
+                    onChange={(e) => setLengthUnit(e.target.value as 'm' | 'ft')}
+                    className="w-36 shrink-0 rounded-xl border border-line bg-canvas px-3 py-2.5 text-xs font-bold text-ink focus:border-accent focus:outline-none"
+                  >
+                    <option value="m">{dict.calculatorPage.unitM}</option>
+                    <option value="ft">{dict.calculatorPage.unitFt}</option>
+                  </select>
+                </div>
+              </div>
+            )}
+            <div className={tab === 'plate' ? 'sm:col-span-2' : ''}>
               <label className={labelClass}>{dict.calculatorPage.pieces}</label>
               <input
                 type="number"

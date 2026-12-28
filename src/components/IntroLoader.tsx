@@ -1,59 +1,35 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
+/**
+ * Choreographed intro loader (no spinning ring, zero black fill inside logo):
+ * 1) Top bar ("—") of ह sweeps left → right (0.00s – 0.42s)
+ * 2) Full Devanagari ह forms smoothly downward (0.32s – 0.94s)
+ * 3) Circular line draws smoothly 360° around it (0.85s – 1.57s)
+ * 4) Full transparent client logo (with white हवेलिया micro-text) crossfades cleanly (1.38s – 1.88s)
+ * 5) Full company name, tagline & progress bar glide up below (1.48s – 2.00s)
+ */
 export function IntroLoader() {
   const [fading, setFading] = useState(false);
   const [mounted, setMounted] = useState(true);
-  const imgRef = useRef<HTMLImageElement | null>(null);
 
   useEffect(() => {
     const prefersReduced =
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    let done = false;
-    let fadeTimer: number | undefined;
+    const visibleMs = prefersReduced ? 450 : 2350;
     let unmountTimer: number | undefined;
 
-    const finish = () => {
-      if (done) return;
-      done = true;
+    const fadeTimer = window.setTimeout(() => {
       setFading(true);
-      unmountTimer = window.setTimeout(() => setMounted(false), 460);
-    };
-
-    const startTime = Date.now();
-    const minVisibleMs = prefersReduced ? 300 : 1050;
-    const maxWaitMs = 2200;
-
-    const scheduleFinish = () => {
-      const elapsed = Date.now() - startTime;
-      const wait = Math.max(0, minVisibleMs - elapsed);
-      fadeTimer = window.setTimeout(finish, wait);
-    };
-
-    const img = imgRef.current;
-    if (img && img.complete && img.naturalWidth > 0) {
-      scheduleFinish();
-    } else if (img) {
-      img.addEventListener('load', scheduleFinish, { once: true });
-      img.addEventListener('error', scheduleFinish, { once: true });
-    } else {
-      scheduleFinish();
-    }
-
-    // Hard safety cap so loader never hangs on slow networks
-    const safetyTimer = window.setTimeout(finish, maxWaitMs);
+      unmountTimer = window.setTimeout(() => setMounted(false), 480);
+    }, visibleMs);
 
     return () => {
-      if (img) {
-        img.removeEventListener('load', scheduleFinish);
-        img.removeEventListener('error', scheduleFinish);
-      }
-      if (fadeTimer) window.clearTimeout(fadeTimer);
+      window.clearTimeout(fadeTimer);
       if (unmountTimer) window.clearTimeout(unmountTimer);
-      window.clearTimeout(safetyTimer);
     };
   }, []);
 
@@ -64,39 +40,90 @@ export function IntroLoader() {
       role="status"
       aria-live="polite"
       aria-label="Havelia Ispat Trading Private Limited"
-      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#090D14] px-6 text-center text-white transition-[opacity,transform] duration-[450ms] ease-out ${
+      className={`fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#090D14] px-6 text-center text-white transition-[opacity,transform] duration-[460ms] ease-out ${
         fading ? 'pointer-events-none scale-[1.02] opacity-0' : 'scale-100 opacity-100'
       }`}
     >
-      {/* Subtle warm radial glow behind logo */}
+      {/* Subtle warm radial glow */}
       <div
-        className="pointer-events-none absolute h-80 w-80 rounded-full bg-[#FF7A2F]/20 blur-3xl sm:h-96 sm:w-96"
+        className="pointer-events-none absolute h-80 w-80 rounded-full bg-[#FF7A2F]/18 blur-3xl sm:h-[26rem] sm:w-[26rem]"
         aria-hidden="true"
       />
 
-      {/* Logo visible immediately from frame 0 — zero opacity:0 wait */}
-      <div className="relative flex h-40 w-40 items-center justify-center sm:h-48 sm:w-48">
-        <div
-          className="hi-loader-ring absolute inset-0 rounded-full border-2 border-white/10 border-t-[#FF7A2F] border-r-[#FF7A2F]/60"
+      {/* Animated Emblem Stage */}
+      <div className="relative flex h-44 w-44 items-center justify-center sm:h-52 sm:w-52">
+        {/* Step 1 & 2: Top bar ("—") first, then full Devanagari ह */}
+        <div className="hi-anim-ha-stage absolute inset-0 flex items-center justify-center">
+          <svg
+            viewBox="0 0 200 200"
+            className="h-full w-full"
+            aria-hidden="true"
+          >
+            {/* Step 1: Shirorekha top horizontal bar draws left → right */}
+            <rect
+              x="54"
+              y="62"
+              width="92"
+              height="9.5"
+              rx="4.75"
+              fill="#FF7A2F"
+              className="hi-anim-bar"
+            />
+            {/* Step 2: Full ह forms smoothly downward beneath the top bar */}
+            <g className="hi-anim-ha">
+              <text
+                x="100"
+                y="138"
+                textAnchor="middle"
+                fill="#FF8E47"
+                className="font-hindi"
+                style={{
+                  fontSize: '126px',
+                  fontWeight: 700,
+                  lineHeight: 1,
+                }}
+              >
+                ह
+              </text>
+            </g>
+          </svg>
+        </div>
+
+        {/* Step 3: Crisp circular line draws 360° clockwise (NOT spinning) */}
+        <svg
+          viewBox="0 0 200 200"
+          className="pointer-events-none absolute inset-0 h-full w-full -rotate-90"
           aria-hidden="true"
-        />
-        <div className="hi-loader-logo relative flex h-[136px] w-[136px] items-center justify-center overflow-hidden rounded-full bg-[#090D14] shadow-[0_0_50px_rgba(255,122,47,0.34)] ring-2 ring-[#FF7A2F]/45 sm:h-[168px] sm:w-[168px]">
+        >
+          <circle
+            cx="100"
+            cy="100"
+            r="88"
+            fill="none"
+            stroke="#FF7A2F"
+            strokeWidth="3.5"
+            strokeLinecap="round"
+            className="hi-anim-circle"
+          />
+        </svg>
+
+        {/* Step 4: Full transparent high-res client logo crossfades cleanly inside circle (NO black fill) */}
+        <div className="hi-anim-logo-final relative flex h-[86%] w-[86%] items-center justify-center">
           <img
-            ref={imgRef}
-            src="/images/havelia-logo-client.jpg"
+            src="/images/havelia-logo-transparent.png"
             alt="Havelia Ispat Trading Private Limited logo"
-            width={640}
-            height={640}
+            width={512}
+            height={512}
             loading="eager"
             decoding="sync"
             fetchPriority="high"
-            className="h-full w-full rounded-full object-cover"
+            className="h-full w-full object-contain drop-shadow-[0_0_24px_rgba(255,122,47,0.35)]"
           />
         </div>
       </div>
 
-      {/* Full Company Name (SSR-safe language switch via html[lang]) */}
-      <div className="relative mt-7 max-w-2xl">
+      {/* Step 5: Full Company Name + Tagline glide up below */}
+      <div className="hi-anim-text relative mt-7 max-w-2xl">
         <div className="loader-en font-display text-2xl font-bold uppercase leading-tight tracking-[0.06em] text-white sm:text-4xl">
           Havelia Ispat Trading Private Limited
         </div>
@@ -112,7 +139,7 @@ export function IntroLoader() {
         </p>
       </div>
 
-      {/* Smooth GPU progress bar sweep */}
+      {/* Clean horizontal progress sweep */}
       <div className="relative mt-7 h-[3px] w-48 overflow-hidden rounded-full bg-white/12 sm:w-56">
         <div className="hi-loader-bar h-full w-full rounded-full bg-gradient-to-r from-[#E8611A] via-[#FF8E47] to-[#FFB07C]" />
       </div>

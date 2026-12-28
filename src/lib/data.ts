@@ -102,6 +102,7 @@ export interface ReviewItem {
   date: string;
   text: string;
   source?: string;
+  sample?: boolean;
 }
 
 export const company = companyJson;

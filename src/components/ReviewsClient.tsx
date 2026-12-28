@@ -100,6 +100,8 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
     }
   };
 
+  const hasSamples = reviews.items.some((r) => r.sample);
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       {/* Top Trust Strip */}
@@ -124,9 +126,68 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
         ))}
       </div>
 
-      {/* Main Split: Feedback Form + Google Reviews / Client Reviews */}
+      {/* 1. VERIFIED CUSTOMER REVIEWS (MOVED UP) */}
+      <section className="mb-14">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-accent">
+              <MessageSquareQuote className="h-4 w-4" />
+              {dict.reviewsPage.verifiedTitle}
+            </div>
+            <h2 className="mt-1.5 font-display text-3xl font-bold uppercase text-ink sm:text-4xl">
+              {lang === 'hi' ? 'हमारे ग्राहकों का अनुभव' : 'What Our Customers Say'}
+            </h2>
+          </div>
+          {hasSamples && (
+            <span className="rounded-full border border-amber-500/40 bg-amber-500/10 px-3 py-1 text-[11px] font-semibold text-amber-600 dark:text-amber-400">
+              {lang === 'hi'
+                ? 'नमूना समीक्षाएँ — वास्तविक समीक्षाओं से बदलें'
+                : 'Sample preview — replace with real reviews'}
+            </span>
+          )}
+        </div>
+
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {reviews.items.map((item) => (
+            <article
+              key={item.id}
+              className="flex flex-col justify-between rounded-2xl border border-line bg-surface p-6 transition hover:border-accent/55 hover:shadow-industrial"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-0.5">
+                    {[1, 2, 3, 4, 5].map((n) => (
+                      <Star
+                        key={n}
+                        className={`h-4 w-4 ${
+                          n <= item.rating ? 'fill-[#F59E0B] text-[#F59E0B]' : 'text-line'
+                        }`}
+                      />
+                    ))}
+                  </div>
+                  {item.sample && (
+                    <span className="rounded bg-subtle px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-muted">
+                      {lang === 'hi' ? 'नमूना' : 'Sample'}
+                    </span>
+                  )}
+                </div>
+                <p className="mt-4 text-sm leading-relaxed text-ink">“{item.text}”</p>
+              </div>
+              <div className="mt-5 border-t border-line pt-3">
+                <div className="text-sm font-bold text-ink">{item.name}</div>
+                {(item.company || item.city) && (
+                  <div className="mt-0.5 text-xs text-muted">
+                    {[item.company, item.city].filter(Boolean).join(' • ')}
+                  </div>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* 2. SUBMIT A REVIEW OR FEEDBACK (MOVED DOWN) + GOOGLE REVIEWS SIDEBAR */}
       <div className="grid gap-8 lg:grid-cols-12">
-        {/* Feedback Submission Form */}
         <div className="rounded-2xl border border-line bg-surface p-6 sm:p-8 lg:col-span-7">
           <h2 className="font-display text-3xl font-bold uppercase text-ink">
             {dict.reviewsPage.formTitle}
@@ -344,59 +405,6 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
           </div>
         </div>
       </div>
-
-      {/* Published Verified Reviews Section */}
-      <section className="mt-14">
-        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-accent">
-          <MessageSquareQuote className="h-4 w-4" />
-          {dict.reviewsPage.verifiedTitle}
-        </div>
-        {reviews.items.length === 0 ? (
-          <div className="mt-4 rounded-2xl border border-dashed border-line bg-surface px-6 py-12 text-center">
-            <div className="mx-auto flex justify-center gap-1">
-              {[1, 2, 3, 4, 5].map((n) => (
-                <Star key={n} className="h-5 w-5 fill-[#F59E0B]/30 text-[#F59E0B]" />
-              ))}
-            </div>
-            <h3 className="mt-3 font-display text-2xl font-bold uppercase text-ink">
-              {dict.reviewsPage.emptyTitle}
-            </h3>
-            <p className="mx-auto mt-2 max-w-xl text-sm text-muted">
-              {dict.reviewsPage.emptyDesc}
-            </p>
-          </div>
-        ) : (
-          <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {reviews.items.map((item) => (
-              <article
-                key={item.id}
-                className="rounded-2xl border border-line bg-surface p-6"
-              >
-                <div className="flex items-center gap-0.5">
-                  {[1, 2, 3, 4, 5].map((n) => (
-                    <Star
-                      key={n}
-                      className={`h-4 w-4 ${
-                        n <= item.rating ? 'fill-[#F59E0B] text-[#F59E0B]' : 'text-line'
-                      }`}
-                    />
-                  ))}
-                </div>
-                <p className="mt-3 text-sm leading-relaxed text-ink">“{item.text}”</p>
-                <div className="mt-4 border-t border-line pt-3">
-                  <div className="text-sm font-bold text-ink">{item.name}</div>
-                  {(item.company || item.city) && (
-                    <div className="text-xs text-muted">
-                      {[item.company, item.city].filter(Boolean).join(' • ')}
-                    </div>
-                  )}
-                </div>
-              </article>
-            ))}
-          </div>
-        )}
-      </section>
     </div>
   );
 }
-

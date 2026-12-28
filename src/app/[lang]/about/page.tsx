@@ -248,11 +248,16 @@ export default async function AboutPage({
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {leadership.beyondBusiness.principles.map((p, idx) => {
               const Icon = PRINCIPLE_ICONS[idx % PRINCIPLE_ICONS.length];
+              const isCenteredLast = p.num === '07';
               return (
                 <Reveal
                   key={p.num}
                   delay={idx * 0.04}
-                  className="flex flex-col rounded-2xl border border-line bg-canvas p-6 transition hover:border-accent/55 hover:shadow-industrial"
+                  className={`flex flex-col rounded-2xl border border-line bg-canvas p-6 transition hover:border-accent/55 hover:shadow-industrial ${
+                    isCenteredLast
+                      ? 'md:col-span-2 md:mx-auto md:w-full md:max-w-[calc(50%-0.625rem)] lg:col-span-1 lg:col-start-2 lg:max-w-none'
+                      : ''
+                  }`}
                 >
                   <div className="flex items-center justify-between">
                     <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-accent-soft text-accent">

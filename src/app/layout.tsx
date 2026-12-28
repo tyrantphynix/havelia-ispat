@@ -74,7 +74,7 @@ export default function RootLayout({
         <link
           rel="preload"
           as="image"
-          href="/images/havelia-logo-client.jpg"
+          href="/images/havelia-logo-transparent.png"
           fetchPriority="high"
         />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />

@@ -36,7 +36,7 @@ export const CHANNEL_SECTIONS: SectionWeight[] = [
   { id: 'ISMC 300', label: 'ISMC 300 × 90 mm', kgPerMeter: 36.3 },
 ];
 
-export const TMT_DIAMETERS = [8, 10, 12, 16, 20, 25, 32];
+export const TMT_DIAMETERS = [6, 8, 10, 12, 16, 20, 25, 28, 32, 40];
 
 export function toMeters(length: number, unit: 'm' | 'ft'): number {
   return unit === 'ft' ? length * 0.3048 : length;

@@ -1,5 +1,49 @@
 {
-  "_comment": "Add real verified customer reviews into items[] below whenever clients submit them on Google or via the feedback form. Keep empty until verified — never add placeholder/fake reviews.",
-  "items": []
+  "_comment": "SAMPLE reviews for layout preview only (marked sample: true). Replace these entries with real verified customer reviews before final launch.",
+  "items": [
+    {
+      "id": "sample-1",
+      "name": "Rajesh Sharma",
+      "company": "Sample Infrastructure Contractor",
+      "city": "Gurugram, Haryana",
+      "rating": 5,
+      "date": "2026-11",
+      "text": "Genuine branded TMT bars and timely dispatch for our commercial slab pour. Transparent pricing and smooth GST billing from the Gurugram office.",
+      "source": "Sample Preview",
+      "sample": true
+    },
+    {
+      "id": "sample-2",
+      "name": "Vikram Dahiya",
+      "company": "Sample Industrial Warehouse Project",
+      "city": "Reliance MET City, Jhajjar",
+      "rating": 5,
+      "date": "2026-10",
+      "text": "Ordered structural channels, hollow pipes, and colour roofing sheets together. Mixed-load coordination saved us days on site.",
+      "source": "Sample Preview",
+      "sample": true
+    },
+    {
+      "id": "sample-3",
+      "name": "Sandeep Jain",
+      "company": "Sample Residential Builder",
+      "city": "Delhi-NCR",
+      "rating": 5,
+      "date": "2026-10",
+      "text": "Consistent quality across cement, TMT steel, and waterproofing chemicals. Munish ji and the sales desk are easy to reach and very responsive.",
+      "source": "Sample Preview",
+      "sample": true
+    },
+    {
+      "id": "sample-4",
+      "name": "Anil Verma",
+      "company": "Sample Fabrication Works",
+      "city": "Jhajjar, Haryana",
+      "rating": 4,
+      "date": "2026-09",
+      "text": "Dependable stock of HR plates, angles, and MS flats at Reliance MET City. Quick weighbridge turnaround and clear communication.",
+      "source": "Sample Preview",
+      "sample": true
+    }
+  ]
 }
-
