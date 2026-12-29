@@ -392,7 +392,7 @@ export function IntroLoader() {
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    const visibleMs = prefersReduced ? 400 : 2600;
+    const visibleMs = prefersReduced ? 400 : 3000;
     let unmountTimer: number | undefined;
 
     const fadeTimer = window.setTimeout(() => {

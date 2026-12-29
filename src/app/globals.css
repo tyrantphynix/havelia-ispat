@@ -116,7 +116,7 @@ select {
 
 .hi-loader-bar {
   transform-origin: left center;
-  animation: hi-loader-sweep 2.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation: hi-loader-sweep 2.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 html[lang='hi'] .loader-en {
