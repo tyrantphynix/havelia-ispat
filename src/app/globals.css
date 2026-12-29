@@ -109,17 +109,6 @@ select {
   }
 }
 
-@keyframes hi-flag-wave {
-  0%, 100% {
-    transform: translateY(0px) scaleY(1);
-    filter: brightness(1);
-  }
-  50% {
-    transform: translateY(-2.4px) scaleY(0.97);
-    filter: brightness(1.08);
-  }
-}
-
 .hi-loader-logo {
   animation: hi-loader-breathe 1.9s ease-in-out infinite;
   will-change: transform;
@@ -128,12 +117,6 @@ select {
 .hi-loader-bar {
   transform-origin: left center;
   animation: hi-loader-sweep 2.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.hi-flag-strip {
-  animation: hi-flag-wave 1.5s ease-in-out infinite;
-  transform-origin: center center;
-  will-change: transform;
 }
 
 html[lang='hi'] .loader-en {
@@ -157,8 +140,7 @@ html:not([lang='hi']) .loader-hi {
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
   .hi-loader-logo,
-  .hi-loader-bar,
-  .hi-flag-strip {
+  .hi-loader-bar {
     animation: none;
   }
 }
