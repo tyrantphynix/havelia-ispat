@@ -108,7 +108,7 @@ export function ReviewsClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
         {[
           { val: '27+', lbl: lang === 'hi' ? 'वर्षों का विश्वास' : 'Years of Trust' },
           { val: '29+', lbl: lang === 'hi' ? 'प्रमुख क्लाइंट्स' : 'Featured Clients' },
-          { val: '20+', lbl: lang === 'hi' ? 'साझेदार ब्रांड' : 'Partner Brands' },
+          { val: '21+', lbl: lang === 'hi' ? 'साझेदार ब्रांड' : 'Partner Brands' },
           { val: 'Pan India', lbl: lang === 'hi' ? 'पैन इंडिया सप्लाई' : 'Project Supply' },
         ].map((stat) => (
           <div

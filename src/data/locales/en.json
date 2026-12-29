@@ -69,7 +69,7 @@
     "ctaPrimary": "Explore Product Catalog",
     "ctaSecondary": "Steel Weight Calculator",
     "ctaQuote": "Request Bulk Quote",
-    "heroBadge1": "20+ Authorized Brands",
+    "heroBadge1": "21+ Authorized Brands",
     "heroBadge2": "Pan India Project Supplies",
     "heroBadge3": "Direct Warehouse Dispatch",
     "brandsEyebrow": "Authorized Partner Brands",
@@ -88,7 +88,7 @@
     "whyItems": [
       {
         "title": "100% Genuine Branded Stock",
-        "desc": "Direct sourcing across 20+ top manufacturers including Maithan, Tata, JSW, Jindal, SAIL, Kamdhenu, UltraTech, Bangur, Everest, HIL & Dr. Fixit."
+        "desc": "Direct sourcing across 21+ top manufacturers including Maithan, Tata, JSW, Jindal, SAIL, Kamdhenu, UltraTech, Bangur, Everest, HIL, Magicrete & Dr. Fixit."
       },
       {
         "title": "Pan India Supply",
@@ -118,7 +118,7 @@
     "subtitle": "Havelia Ispat Trading Pvt. Ltd. supplies steel, structural materials, cement, waterproofing, and RMC across India — starting work in 1999 and formally incorporating in 2004.",
     "storyTitle": "Built On Trust & Pan India Supply",
     "storyP1": "Beginning in 1999 with dedicated construction-material trading in Gurugram, we opened our formal office and established Havelia Ispat Trading Pvt. Ltd. in 2004. Today, most project dispatches move directly from company warehouses across India, while local retail continues across Delhi-NCR.",
-    "storyP2": "Operating from our Head Office in Gurugram alongside our industrial branch at Sector 7B, Reliance MET City (Jhajjar), we now supply 20+ leading brands and 21 product lines — including precast solutions, AAC blocks, fiber cement boards, Rapicon panels, heat insulation, and reputed-brand RMC.",
+    "storyP2": "Operating from our Head Office in Gurugram alongside our industrial branch at Sector 7B, Reliance MET City (Jhajjar), we now supply 21+ leading brands and 21 product lines — including precast solutions, AAC blocks, fiber cement boards, Rapicon panels, heat insulation, and reputed-brand RMC.",
     "timelineTitle": "Our Journey",
     "timeline": [
       {
@@ -177,7 +177,7 @@
   },
   "brandsPage": {
     "eyebrow": "Authorized Portfolio",
-    "title": "20+ Trusted Manufacturing Partners",
+    "title": "21+ Trusted Manufacturing Partners",
     "subtitle": "Every order is backed by genuine, mill-certified materials from India's most respected steel, pipe, cement, and construction chemical brands. Click any brand to view matching products.",
     "viewProducts": "View Matching Products",
     "logoSwapNote": "Official brand marks displayed as supplied for identification. Higher-resolution SVG/PNG files can be replaced anytime inside public/images/brands/."

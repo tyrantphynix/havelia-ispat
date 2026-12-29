@@ -602,7 +602,7 @@
       "en": "Precision-cut AAC blocks that reduce structural dead load, speed up masonry work, improve acoustic & thermal comfort, and cut mortar consumption across residential towers, factories, commercial offices, and industrial sheds.",
       "hi": "सटीक आकार के एएसी ब्लॉक जो इमारत का डेड लोड कम करते हैं, चिनाई की गति बढ़ाते हैं, बेहतर थर्मल व साउंड इंसुलेशन देते हैं और सीमेंट-मॉर्टार की बचत करते हैं।"
     },
-    "brands": ["hil", "ultratech"],
+    "brands": ["hil", "ultratech", "magicrete"],
     "specs": [
       { "label": { "en": "Standard Size", "hi": "मानक आकार" }, "value": "600 × 200 mm (Length × Height)" },
       { "label": { "en": "Thickness Options", "hi": "मोटाई विकल्प" }, "value": "75 mm, 100 mm, 125 mm, 150 mm, 200 mm, 225 mm" },

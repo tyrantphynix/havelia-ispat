@@ -92,9 +92,9 @@
     "shortCode": "KAMDHENU",
     "group": "steel-tmt",
     "origin": "India",
-    "accent": "#A10000",
-    "logoSrc": "/images/brands/kamdhenu.svg",
-    "logoScale": "lg",
+    "accent": "#E11B22",
+    "logoSrc": "/images/brands/kamdhenu.png",
+    "logoScale": "xl",
     "summary": {
       "en": "High-strength earthquake-resistant TMT steel bars trusted across India.",
       "hi": "देश भर में विश्वसनीय हाई-स्ट्रेंथ व भूकंप-रोधी कामधेनु टीएमटी सरिया।"
@@ -179,8 +179,8 @@
     "shortCode": "BANGUR",
     "group": "cement",
     "origin": "India",
-    "accent": "#0072BC",
-    "logoSrc": "/images/brands/bangur-cement.svg",
+    "accent": "#F26522",
+    "logoSrc": "/images/brands/bangur-cement.png",
     "logoScale": "lg",
     "summary": {
       "en": "Reliable OPC/PPC cement from Shree Cement delivering consistent strength and finish.",
@@ -237,8 +237,8 @@
     "shortCode": "EVEREST",
     "group": "boards-panels",
     "origin": "India",
-    "accent": "#004A98",
-    "logoSrc": "/images/brands/everest.svg",
+    "accent": "#E31E24",
+    "logoSrc": "/images/brands/everest.png",
     "logoScale": "lg",
     "summary": {
       "en": "Fiber cement boards, Rapicon prefab wall panels, and modern dry-wall building solutions.",
@@ -260,6 +260,21 @@
       "hi": "बिरला एयरोकॉन (HIL) फाइबर सीमेंट बोर्ड, वॉल पैनल और हल्के एएसी ब्लॉक।"
     },
     "productSlugs": ["fiber-cement-boards-rapicon-panels", "aac-blocks"]
+  },
+  {
+    "id": "magicrete",
+    "name": "Magicrete",
+    "shortCode": "MAGICRETE",
+    "group": "boards-panels",
+    "origin": "India",
+    "accent": "#17408B",
+    "logoSrc": "/images/brands/magicrete.svg",
+    "logoScale": "xl",
+    "summary": {
+      "en": "Leading AAC blocks, block-joining mortar, ready-mix plaster, and modern green walling solutions.",
+      "hi": "प्रमुख एएसी ब्लॉक, ब्लॉक-जॉइनिंग मोर्टार, रेडी-मिक्स प्लास्टर और आधुनिक वॉलिंग समाधान।"
+    },
+    "productSlugs": ["aac-blocks"]
   },
   {
     "id": "dr-fixit",

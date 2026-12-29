@@ -14,7 +14,12 @@ interface BrandTileProps {
  */
 export function BrandTile({ brand, compact = false }: BrandTileProps) {
   const isWideSmall =
-    brand.id === 'jk-lakshmi' || brand.id === 'rathi' || brand.id === 'tata-tiscon';
+    brand.id === 'jk-lakshmi' ||
+    brand.id === 'rathi' ||
+    brand.id === 'tata-tiscon' ||
+    brand.id === 'kamdhenu' ||
+    brand.id === 'everest' ||
+    brand.id === 'magicrete';
 
   const compactImgClass =
     brand.logoScale === 'xl'

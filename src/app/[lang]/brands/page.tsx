@@ -13,11 +13,11 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!isValidLang(lang)) return {};
   return {
-    title: lang === 'hi' ? '20+ अधिकृत साझेदार ब्रांड' : '20+ Authorized Partner Brands',
+    title: lang === 'hi' ? '21+ अधिकृत साझेदार ब्रांड' : '21+ Authorized Partner Brands',
     description:
       lang === 'hi'
-        ? 'मैथन स्टील, जिंदल, जेएसडब्ल्यू, सेल, टाटा टिस्कॉन, कामधेनु, एपीएल अपोलो, अल्ट्राटेक, अंबुजा, बांगड़ सीमेंट, एवरेस्ट, एचआईएल, डॉ. फिक्सिट और फॉसरोक सहित 20+ ब्रांड।'
-        : 'Explore 20+ authorized steel, pipe, cement, board, panel & waterproofing brands stocked by Havelia Ispat.',
+        ? 'मैथन स्टील, जिंदल, जेएसडब्ल्यू, सेल, टाटा टिस्कॉन, कामधेनु, एपीएल अपोलो, अल्ट्राटेक, अंबुजा, बांगड़ सीमेंट, एवरेस्ट, एचआईएल, मैजिक्रीट, डॉ. फिक्सिट और फॉसरोक सहित 21+ ब्रांड।'
+        : 'Explore 21+ authorized steel, pipe, cement, board, AAC block & waterproofing brands stocked by Havelia Ispat.',
     alternates: {
       canonical: `${company.domain}/${lang}/brands/`,
       languages: { en: `${company.domain}/en/brands/`, hi: `${company.domain}/hi/brands/` },
