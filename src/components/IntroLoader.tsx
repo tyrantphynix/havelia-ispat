@@ -2,13 +2,23 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 
+const SSR_SAFFRON_PATH =
+  'M56,44 L71.1,43.7 L86.3,43.1 L101.3,42.4 L116.4,41.7 L131.6,41.1 L146.7,41.1 L162,41.6 L177.3,42.6 L192.7,44.2 L208.2,46 L223.8,47.8 L239.4,49.5 L255,50.7 L270.6,51.4 L286.1,51.6 L301.4,51.5 L316.6,51.1 L331.6,50.5 L346.4,49.8 L361,48.8 L361,115.9 L346.4,117.3 L331.6,118.3 L316.6,119.1 L301.4,119.7 L286.1,119.9 L270.6,119.7 L255,118.9 L239.4,117.6 L223.8,115.8 L208.2,113.7 L192.7,111.7 L177.3,110 L162,108.9 L146.7,108.3 L131.6,108.3 L116.4,108.8 L101.3,109.6 L86.3,110.4 L71.1,111 L56,111.3 Z';
+const SSR_WHITE_PATH =
+  'M56,111.3 L71.1,111 L86.3,110.4 L101.3,109.6 L116.4,108.8 L131.6,108.3 L146.7,108.3 L162,108.9 L177.3,110 L192.7,111.7 L208.2,113.7 L223.8,115.8 L239.4,117.6 L255,118.9 L270.6,119.7 L286.1,119.9 L301.4,119.7 L316.6,119.1 L331.6,118.3 L346.4,117.3 L361,115.9 L361,183 L346.4,184.7 L331.6,186.1 L316.6,187.2 L301.4,187.9 L286.1,188.2 L270.6,188 L255,187.1 L239.4,185.7 L223.8,183.7 L208.2,181.5 L192.7,179.3 L177.3,177.5 L162,176.2 L146.7,175.5 L131.6,175.5 L116.4,176 L101.3,176.8 L86.3,177.6 L71.1,178.3 L56,178.7 Z';
+const SSR_GREEN_PATH =
+  'M56,178.7 L71.1,178.3 L86.3,177.6 L101.3,176.8 L116.4,176 L131.6,175.5 L146.7,175.5 L162,176.2 L177.3,177.5 L192.7,179.3 L208.2,181.5 L223.8,183.7 L239.4,185.7 L255,187.1 L270.6,188 L286.1,188.2 L301.4,187.9 L316.6,187.2 L331.6,186.1 L346.4,184.7 L361,183 L361,250.1 L346.4,252.2 L331.6,253.9 L316.6,255.2 L301.4,256.1 L286.1,256.5 L270.6,256.3 L255,255.3 L239.4,253.7 L223.8,251.6 L208.2,249.2 L192.7,246.9 L177.3,244.9 L162,243.5 L146.7,242.7 L131.6,242.7 L116.4,243.1 L101.3,244 L86.3,244.8 L71.1,245.6 L56,246 Z';
+const SSR_SPOKES = Array.from({ length: 24 }, (_, i) => i * 15);
+
 /**
  * Fluid 60fps per-pixel wind-wave Indian National Flag (Tiranga) for IntroLoader.
- * Uses a pinned travelling sine wave + secondary ripple and real slope-based 3D
- * dusk lighting on a crisp HTML5 canvas — zero vertical lines, zero cartoon seams.
+ * Pairs an instant Frame-0 SSR SVG (exact same coordinates at t=0.8) underneath a
+ * live HTML5 canvas so the flag appears simultaneously with the logo on first paint,
+ * then hands off seamlessly to the 60fps fluid wave with zero pop-in.
  */
 function RealisticDuskTiranga() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const [canvasReady, setCanvasReady] = useState(false);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -266,6 +276,7 @@ function RealisticDuskTiranga() {
     };
 
     renderFrame(0.8);
+    setCanvasReady(true);
 
     if (prefersReduced) return;
 
@@ -289,11 +300,79 @@ function RealisticDuskTiranga() {
       aria-label="Indian National Flag"
       role="img"
     >
-      <canvas
-        ref={canvasRef}
-        className="block h-auto w-[142px] sm:w-[180px] md:w-[214px]"
-        style={{ imageRendering: 'auto' }}
-      />
+      <div className="relative h-auto w-[142px] sm:w-[180px] md:w-[214px]">
+        {/* Instant Frame-0 SSR SVG — matches renderFrame(0.8) pixel-for-pixel so there is zero delay before hydration */}
+        <svg
+          viewBox="0 0 400 360"
+          aria-hidden="true"
+          className={`block h-auto w-full ${canvasReady ? 'opacity-0' : 'opacity-100'}`}
+        >
+          <defs>
+            <linearGradient id="ssr-pole" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="#1B212A" />
+              <stop offset="35%" stopColor="#9BA5B5" />
+              <stop offset="65%" stopColor="#4A5466" />
+              <stop offset="100%" stopColor="#10141B" />
+            </linearGradient>
+            <linearGradient id="ssr-pole-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stopColor="#FFFFFF" stopOpacity="1" />
+              <stop offset="72%" stopColor="#FFFFFF" stopOpacity="1" />
+              <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
+            </linearGradient>
+            <mask id="ssr-pole-mask">
+              <rect x="48" y="20" width="16" height="335" fill="url(#ssr-pole-fade)" />
+            </mask>
+            <radialGradient id="ssr-finial" cx="35%" cy="32%" r="65%">
+              <stop offset="0%" stopColor="#ECD094" />
+              <stop offset="55%" stopColor="#9E793B" />
+              <stop offset="100%" stopColor="#3B2A10" />
+            </radialGradient>
+            <linearGradient id="ssr-folds" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stopColor="#000000" stopOpacity="0.18" />
+              <stop offset="22%" stopColor="#FFE0B2" stopOpacity="0.12" />
+              <stop offset="48%" stopColor="#000000" stopOpacity="0.18" />
+              <stop offset="78%" stopColor="#FFE0B2" stopOpacity="0.14" />
+              <stop offset="100%" stopColor="#000000" stopOpacity="0.16" />
+            </linearGradient>
+          </defs>
+          <path d={SSR_SAFFRON_PATH} fill="#DD7E28" />
+          <path d={SSR_WHITE_PATH} fill="#DCD7CE" />
+          <path d={SSR_GREEN_PATH} fill="#186E2F" />
+          <g transform="translate(208.2, 147.6)">
+            <circle cx="0" cy="0" r="26" fill="none" stroke="#101D56" strokeWidth="3.6" />
+            <circle cx="0" cy="0" r="5" fill="#101D56" />
+            {SSR_SPOKES.map((deg) => (
+              <line
+                key={deg}
+                x1="0"
+                y1="0"
+                x2="0"
+                y2="-24.8"
+                stroke="#101D56"
+                strokeWidth="1.5"
+                transform={`rotate(${deg})`}
+              />
+            ))}
+          </g>
+          <path d={SSR_SAFFRON_PATH} fill="url(#ssr-folds)" />
+          <path d={SSR_WHITE_PATH} fill="url(#ssr-folds)" />
+          <path d={SSR_GREEN_PATH} fill="url(#ssr-folds)" />
+          <g mask="url(#ssr-pole-mask)">
+            <rect x="52" y="24" width="6.5" height="330" fill="url(#ssr-pole)" />
+          </g>
+          <rect x="50" y="24" width="10.5" height="4" fill="#8F6C2F" />
+          <circle cx="55.25" cy="19.5" r="6.8" fill="url(#ssr-finial)" />
+        </svg>
+
+        {/* Live 60fps fluid cloth-wave canvas swaps in immediately once hydrated */}
+        <canvas
+          ref={canvasRef}
+          className={`absolute inset-0 block h-full w-full ${
+            canvasReady ? 'opacity-100' : 'opacity-0'
+          }`}
+          style={{ imageRendering: 'auto' }}
+        />
+      </div>
     </div>
   );
 }
