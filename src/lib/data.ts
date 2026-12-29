@@ -26,6 +26,11 @@ export interface Product {
   category: string;
   badge?: { en: string; hi: string };
   image: string;
+  secondaryImage?: {
+    src: string;
+    alt: { en: string; hi: string };
+    caption: { en: string; hi: string };
+  };
   featured: boolean;
   defaultUnit: QuoteUnit;
   calculatorType: string;

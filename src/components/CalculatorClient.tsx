@@ -21,12 +21,14 @@ import {
   calcFlatKgPerMeter,
   calcPipeKgPerMeter,
   calcPlatePieceKg,
+  calcStirrupCutLengthMm,
   calcTmtKgPerMeter,
   calcTubeKgPerMeter,
   formatKg,
   formatMt,
   toMeters,
   type CalcTab,
+  type StirrupShape,
 } from '@/lib/calculator';
 import { useQuoteCart } from '@/context/QuoteCartContext';
 import { InfoTooltip } from './InfoTooltip';
@@ -54,6 +56,11 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
 
   // Dimension states
   const [tmtDia, setTmtDia] = useState<number>(12);
+  const [stirrupShape, setStirrupShape] = useState<StirrupShape>('rect');
+  const [stirrupHook, setStirrupHook] = useState<'135' | '90'>('135');
+  const [stirrupA, setStirrupA] = useState<number>(200);
+  const [stirrupB, setStirrupB] = useState<number>(350);
+  const [stirrupDia, setStirrupDia] = useState<number>(8);
   const [plateWidth, setPlateWidth] = useState<number>(1250);
   const [plateThick, setPlateThick] = useState<number>(6);
   const [pipeOd, setPipeOd] = useState<number>(60.3);
@@ -83,7 +90,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
     const tParam = searchParams.get('tab') as CalcTab | null;
     if (
       tParam &&
-      ['tmt', 'plate', 'pipe', 'tube', 'flat', 'angle', 'channel'].includes(tParam)
+      ['tmt', 'stirrup', 'plate', 'pipe', 'tube', 'flat', 'angle', 'channel'].includes(tParam)
     ) {
       setTab(tParam);
     }
@@ -94,6 +101,8 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
     if (next === 'tmt') {
       setLength(12);
       setLengthUnit('m');
+    } else if (next === 'stirrup') {
+      setPieces(100);
     } else if (next === 'plate') {
       setPlateLenMajor('2');
       setPlateLenMinor('500');
@@ -160,6 +169,25 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
         label = `TMT / Round Bar (${tmtDia} mm)`;
         detail = `${tmtDia} mm × ${length}${lengthUnit} × ${qty} pcs`;
         break;
+      case 'stirrup': {
+        const cutMm = calcStirrupCutLengthMm(
+          stirrupA,
+          stirrupB,
+          stirrupDia,
+          stirrupShape,
+          stirrupHook
+        );
+        const cutM = cutMm / 1000;
+        kgPerM = calcTmtKgPerMeter(stirrupDia);
+        pieceKg = kgPerM * cutM;
+        const sizeLabel =
+          stirrupShape === 'circular'
+            ? `Ø${stirrupA} mm ring`
+            : `${stirrupA}×${stirrupB} mm`;
+        label = `Stirrup / Ring (${stirrupDia} mm — ${sizeLabel})`;
+        detail = `Cut len ${Math.round(cutMm)} mm (${cutM.toFixed(2)} m) · ${stirrupHook}° hooks × ${qty} rings`;
+        break;
+      }
       case 'plate':
         pieceKg = calcPlatePieceKg(lenM, plateWidth, plateThick);
         kgPerM = lenM > 0 ? pieceKg / lenM : 0;
@@ -217,6 +245,11 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
     plateLenMinor,
     pieces,
     tmtDia,
+    stirrupShape,
+    stirrupHook,
+    stirrupA,
+    stirrupB,
+    stirrupDia,
     plateWidth,
     plateThick,
     pipeOd,
@@ -285,6 +318,12 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
 
   const tabs: { key: CalcTab; label: string }[] = [
     { key: 'tmt', label: dict.calculatorPage.tabTmt },
+    {
+      key: 'stirrup',
+      label:
+        (dict.calculatorPage as Record<string, string>).tabStirrup ||
+        (lang === 'hi' ? 'स्टिरप्स / रिंग्स' : 'Stirrups / Rings (Cut & Bend)'),
+    },
     { key: 'plate', label: dict.calculatorPage.tabPlate },
     { key: 'pipe', label: dict.calculatorPage.tabPipe },
     { key: 'tube', label: dict.calculatorPage.tabTube },
@@ -402,6 +441,203 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
                   </div>
                 </div>
               </div>
+            )}
+
+            {tab === 'stirrup' && (
+              <>
+                <div className="sm:col-span-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <label className={labelClass}>
+                      {lang === 'hi' ? 'रिंग / स्टिरप का आकार' : 'Ring / Stirrup Shape'}
+                    </label>
+                    <div className="flex gap-1.5">
+                      {(
+                        [
+                          { k: 'rect', l: lang === 'hi' ? 'चौकोर / आयताकार' : 'Rect / Square' },
+                          { k: 'circular', l: lang === 'hi' ? 'गोल (Circular)' : 'Circular' },
+                        ] as const
+                      ).map((sh) => (
+                        <button
+                          key={sh.k}
+                          type="button"
+                          onClick={() => setStirrupShape(sh.k)}
+                          className={`rounded-lg px-3 py-1 text-xs font-bold transition ${
+                            stirrupShape === sh.k
+                              ? 'bg-accent text-white'
+                              : 'border border-line bg-canvas text-ink hover:border-accent'
+                          }`}
+                        >
+                          {sh.l}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Clean inline SVG ring dimension diagram */}
+                  <div className="mt-3 flex items-center gap-4 rounded-xl border border-line bg-canvas p-3.5">
+                    <svg
+                      viewBox="0 0 120 76"
+                      className="h-16 w-28 shrink-0 text-accent"
+                      aria-hidden="true"
+                    >
+                      {stirrupShape === 'rect' ? (
+                        <>
+                          <rect
+                            x="24"
+                            y="14"
+                            width="72"
+                            height="46"
+                            rx="5"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="3.5"
+                          />
+                          <line x1="26" y1="16" x2="38" y2="27" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" />
+                          <line x1="26" y1="22" x2="37" y2="33" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" />
+                          <text x="60" y="72" textAnchor="middle" fill="currentColor" fontSize="11" fontWeight="700">
+                            A = {stirrupA || 0} mm
+                          </text>
+                          <text
+                            x="110"
+                            y="38"
+                            textAnchor="middle"
+                            fill="currentColor"
+                            fontSize="11"
+                            fontWeight="700"
+                            transform="rotate(-90 110 38)"
+                          >
+                            B = {stirrupB || 0}
+                          </text>
+                        </>
+                      ) : (
+                        <>
+                          <circle
+                            cx="60"
+                            cy="34"
+                            r="24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="3.5"
+                          />
+                          <line x1="42" y1="17" x2="53" y2="27" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" />
+                          <line x1="36" y1="34" x2="84" y2="34" stroke="currentColor" strokeWidth="1.2" strokeDasharray="3 3" />
+                          <text x="60" y="72" textAnchor="middle" fill="currentColor" fontSize="11" fontWeight="700">
+                            Ø = {stirrupA || 0} mm
+                          </text>
+                        </>
+                      )}
+                    </svg>
+                    <div className="text-xs leading-relaxed text-muted">
+                      <div className="font-bold text-ink">
+                        {lang === 'hi' ? 'कटिंग लंबाई / रिंग:' : 'Cut Length per Ring:'}{' '}
+                        <span className="text-accent">
+                          {Math.round(
+                            calcStirrupCutLengthMm(stirrupA, stirrupB, stirrupDia, stirrupShape, stirrupHook)
+                          )}{' '}
+                          mm (
+                          {(
+                            calcStirrupCutLengthMm(stirrupA, stirrupB, stirrupDia, stirrupShape, stirrupHook) /
+                            1000
+                          ).toFixed(2)}{' '}
+                          m)
+                        </span>
+                      </div>
+                      <p className="mt-1">
+                        {lang === 'hi'
+                          ? stirrupShape === 'rect'
+                            ? 'फॉर्मूला: 2(A + B) + 2×हुक − 3×(2d) मोड़ छूट (IS अभ्यास अनुसार)।'
+                            : 'फॉर्मूला: π × D + 2×हुक (IS अभ्यास अनुसार)।'
+                          : stirrupShape === 'rect'
+                            ? 'Formula: 2(A + B) + 2×hook − 3×(2d) bend deduction (indicative IS practice).'
+                            : 'Formula: π × D + 2×hook (indicative IS practice).'}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <label className={labelClass}>
+                    {stirrupShape === 'circular'
+                      ? lang === 'hi'
+                        ? 'रिंग व्यास D (mm)'
+                        : 'Ring Diameter D (mm)'
+                      : lang === 'hi'
+                        ? 'चौड़ाई A (mm)'
+                        : 'Side A (mm)'}
+                  </label>
+                  <input
+                    type="number"
+                    min={50}
+                    step="1"
+                    value={stirrupA}
+                    onChange={(e) => setStirrupA(parseFloat(e.target.value) || 0)}
+                    className={inputClass}
+                  />
+                </div>
+
+                {stirrupShape === 'rect' ? (
+                  <div>
+                    <label className={labelClass}>
+                      {lang === 'hi' ? 'ऊंचाई / गहराई B (mm)' : 'Side B (mm)'}
+                    </label>
+                    <input
+                      type="number"
+                      min={50}
+                      step="1"
+                      value={stirrupB}
+                      onChange={(e) => setStirrupB(parseFloat(e.target.value) || 0)}
+                      className={inputClass}
+                    />
+                  </div>
+                ) : (
+                  <div>
+                    <label className={labelClass}>
+                      {lang === 'hi' ? 'हुक प्रकार' : 'Hook Type'}
+                    </label>
+                    <select
+                      value={stirrupHook}
+                      onChange={(e) => setStirrupHook(e.target.value as '135' | '90')}
+                      className={inputClass}
+                    >
+                      <option value="135">135° Seismic (10d × 2)</option>
+                      <option value="90">90° Standard (9d × 2)</option>
+                    </select>
+                  </div>
+                )}
+
+                <div>
+                  <label className={labelClass}>
+                    {lang === 'hi' ? 'सरिया व्यास (mm)' : 'Bar Diameter (mm)'}
+                  </label>
+                  <select
+                    value={stirrupDia}
+                    onChange={(e) => setStirrupDia(parseInt(e.target.value, 10))}
+                    className={inputClass}
+                  >
+                    {[6, 8, 10, 12, 16].map((d) => (
+                      <option key={d} value={d}>
+                        {d} mm ({calcTmtKgPerMeter(d).toFixed(3)} kg/m)
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                {stirrupShape === 'rect' && (
+                  <div>
+                    <label className={labelClass}>
+                      {lang === 'hi' ? 'हुक प्रकार' : 'Hook Type'}
+                    </label>
+                    <select
+                      value={stirrupHook}
+                      onChange={(e) => setStirrupHook(e.target.value as '135' | '90')}
+                      className={inputClass}
+                    >
+                      <option value="135">135° Seismic (10d × 2)</option>
+                      <option value="90">90° Standard (9d × 2)</option>
+                    </select>
+                  </div>
+                )}
+              </>
             )}
 
             {tab === 'plate' && (
@@ -608,7 +844,7 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
                   </div>
                 </div>
               </div>
-            ) : (
+            ) : tab === 'stirrup' ? null : (
               <div>
                 <label className={labelClass}>{dict.calculatorPage.length}</label>
                 <div className="flex gap-2">
@@ -631,8 +867,14 @@ export function CalculatorClient({ lang, dict }: { lang: Lang; dict: Dictionary 
                 </div>
               </div>
             )}
-            <div className={tab === 'plate' ? 'sm:col-span-2' : ''}>
-              <label className={labelClass}>{dict.calculatorPage.pieces}</label>
+            <div className={tab === 'plate' || tab === 'stirrup' ? 'sm:col-span-2' : ''}>
+              <label className={labelClass}>
+                {tab === 'stirrup'
+                  ? lang === 'hi'
+                    ? 'रिंग्स की संख्या (Quantity)'
+                    : 'Quantity (Number of Rings)'
+                  : dict.calculatorPage.pieces}
+              </label>
               <input
                 type="number"
                 min={1}

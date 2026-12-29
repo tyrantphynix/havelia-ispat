@@ -1,4 +1,6 @@
-export type CalcTab = 'tmt' | 'plate' | 'pipe' | 'tube' | 'flat' | 'angle' | 'channel';
+export type CalcTab = 'tmt' | 'stirrup' | 'plate' | 'pipe' | 'tube' | 'flat' | 'angle' | 'channel';
+
+export type StirrupShape = 'rect' | 'circular';
 
 export interface SectionWeight {
   id: string;
@@ -108,6 +110,29 @@ export function toMeters(length: number, unit: 'm' | 'ft'): number {
 export function calcTmtKgPerMeter(diameterMm: number): number {
   if (diameterMm <= 0) return 0;
   return (diameterMm * diameterMm) / 162;
+}
+
+/**
+ * Approximate Cut & Bend Stirrup / Ring cutting length (mm) per IS / site BBS practice.
+ * - Rectangular / Square: 2 × (A + B) + 2 × hook (10d for 135° seismic, min 75 mm) - bend deduction (3×2d for 90° bends)
+ * - Circular: π × D + 2 × hook
+ */
+export function calcStirrupCutLengthMm(
+  aMm: number,
+  bMm: number,
+  diaMm: number,
+  shape: StirrupShape = 'rect',
+  hookType: '135' | '90' = '135'
+): number {
+  if (diaMm <= 0 || aMm <= 0) return 0;
+  const hookFactor = hookType === '135' ? 10 : 9;
+  const singleHookMm = Math.max(75, hookFactor * diaMm);
+  if (shape === 'circular') {
+    return Math.PI * aMm + 2 * singleHookMm;
+  }
+  if (bMm <= 0) return 0;
+  const bendDeduction = 3 * (2 * diaMm);
+  return Math.max(0, 2 * (aMm + bMm) + 2 * singleHookMm - bendDeduction);
 }
 
 /** Steel plate / sheet weight (kg) for a single piece */

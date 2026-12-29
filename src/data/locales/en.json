@@ -118,7 +118,7 @@
     "subtitle": "Havelia Ispat Trading Pvt. Ltd. supplies steel, structural materials, cement, waterproofing, and RMC across India — starting work in 1999 and formally incorporating in 2004.",
     "storyTitle": "Built On Trust & Pan India Supply",
     "storyP1": "Beginning in 1999 with dedicated construction-material trading in Gurugram, we opened our formal office and established Havelia Ispat Trading Pvt. Ltd. in 2004. Today, most project dispatches move directly from company warehouses across India, while local retail continues across Delhi-NCR.",
-    "storyP2": "Operating from our Head Office in Gurugram alongside our industrial branch at Sector 7B, Reliance MET City (Jhajjar), we now supply 21+ leading brands and 21 product lines — including precast solutions, AAC blocks, fiber cement boards, Rapicon panels, heat insulation, and reputed-brand RMC.",
+    "storyP2": "Operating from our Head Office in Gurugram alongside our industrial branch at Sector 7B, Reliance MET City (Jhajjar), we now supply 21+ leading brands and 23+ product lines — including Cut & Bend TMT bars & stirrups, paver blocks & readymade walls, precast solutions, AAC blocks, fiber cement boards, Rapicon panels, heat insulation, and reputed-brand RMC.",
     "timelineTitle": "Our Journey",
     "timeline": [
       {
@@ -134,7 +134,7 @@
       {
         "year": "2011",
         "title": "Leadership Transition",
-        "desc": "Mr. Munish Raj Garg took over the company's leadership with a vision to build a professionally managed, value-driven steel organisation."
+        "desc": "Munish Garg took over the company's leadership with a vision to build a professionally managed, value-driven steel organisation."
       },
       {
         "year": "Growth",
@@ -163,7 +163,7 @@
   "productsPage": {
     "eyebrow": "Product Catalog",
     "title": "Steel, Structural, Roofing & Construction Materials",
-    "subtitle": "Browse all 21 core product lines including precast solutions, AAC blocks, fiber cement boards, Rapicon panels, heat insulation & RMC. Filter by category or brand and add items to your Quote List.",
+    "subtitle": "Browse all 23+ core product lines including customized Cut & Bend TMT bars & stirrups, paver blocks & readymade walls, precast solutions, AAC blocks, fiber cement boards, Rapicon panels, heat insulation & RMC. Filter by category or brand and add items to your Quote List.",
     "brandFilterLabel": "Filter by Brand",
     "allBrands": "All Brands",
     "showingCount": "Showing {count} product lines",
@@ -187,6 +187,7 @@
     "title": "Steel Weight & Tonnage Calculator",
     "subtitle": "Quickly estimate approximate steel weights using standard engineering density (7,850 kg/m³) and IS nominal formulas. Add multiple items to build a material schedule and request a live quote.",
     "tabTmt": "TMT / Round Bar",
+    "tabStirrup": "Stirrups / Rings (Cut & Bend)",
     "tabPlate": "Plate / Sheet",
     "tabPipe": "Round Pipe (CHS)",
     "tabTube": "Square / Rect Tube",

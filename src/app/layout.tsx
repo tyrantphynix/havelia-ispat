@@ -77,6 +77,12 @@ export default function RootLayout({
           href="/images/havelia-logo-transparent.png"
           fetchPriority="high"
         />
+        <link
+          rel="preload"
+          as="image"
+          href="/images/jhajjar-hub-golden.jpg"
+          fetchPriority="high"
+        />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body className="min-h-screen bg-canvas font-sans text-ink antialiased selection:bg-accent selection:text-white">

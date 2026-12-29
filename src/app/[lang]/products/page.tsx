@@ -20,8 +20,8 @@ export async function generateMetadata({
         : 'Products Catalog — Steel, TMT, Pipes, Plates, Roofing & Cement',
     description:
       lang === 'hi'
-        ? 'प्रीकास्ट समाधान, एएसी ब्लॉक, फाइबर सीमेंट बोर्ड, रैपिकॉन पैनल, हीट इंसुलेशन व आरएमसी सहित हवेलिया इस्पात की 21 मुख्य उत्पाद श्रेणियाँ देखें।'
-        : 'Browse 21 core steel, structural, roofing, cement, precast, AAC blocks, fiber cement boards, heat insulation, waterproofing & RMC product lines.',
+        ? 'कट-बेंड टीएमटी व रिंग्स, पेवर ब्लॉक व रेडीमेड वॉल, प्रीकास्ट समाधान, एएसी ब्लॉक, फाइबर सीमेंट बोर्ड, रैपिकॉन पैनल, हीट इंसुलेशन व आरएमसी सहित हवेलिया इस्पात की 23+ मुख्य उत्पाद श्रेणियाँ देखें।'
+        : 'Browse 23+ core steel, cut-and-bend TMT & stirrups, structural, roofing, cement, paver blocks, precast, AAC blocks, fiber cement boards, heat insulation, waterproofing & RMC product lines.',
     alternates: {
       canonical: `${company.domain}/${lang}/products/`,
       languages: {

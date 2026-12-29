@@ -44,8 +44,8 @@ export async function generateMetadata({
         : 'About Us — Leadership, Vision & Values',
     description:
       lang === 'hi'
-        ? 'हवेलिया इस्पात ट्रेडिंग प्रा. लि. का परिचय — श्री मुनीश राज गर्ग का संदेश, विज़न एवं भविष्य की योजनाएँ, व्यवसाय से परे मूल्य और पैन इंडिया सप्लाई।'
-        : 'Learn about Havelia Ispat Trading Pvt. Ltd. — Chairman Munish Raj Garg’s message, vision, Beyond Business values, and Pan India supply from Gurugram & Reliance MET City (Jhajjar).',
+        ? 'हवेलिया इस्पात ट्रेडिंग प्रा. लि. का परिचय — मुनीश गर्ग का संदेश, विज़न एवं भविष्य की योजनाएँ, व्यवसाय से परे मूल्य और पैन इंडिया सप्लाई।'
+        : 'Learn about Havelia Ispat Trading Pvt. Ltd. — Chairman Munish Garg’s message, vision, Beyond Business values, and Pan India supply from Gurugram & Reliance MET City (Jhajjar).',
     alternates: {
       canonical: `${company.domain}/${lang}/about/`,
       languages: { en: `${company.domain}/en/about/`, hi: `${company.domain}/hi/about/` },
@@ -159,8 +159,8 @@ export default async function AboutPage({
                     <a
                       href={buildWhatsAppUrl(
                         lang === 'hi'
-                          ? 'नमस्ते मुनीश राज गर्ग जी, मुझे हवेलिया इस्पात से कोटेशन चाहिए।'
-                          : 'Hello Munish Raj Garg, I would like to request a quote from Havelia Ispat.',
+                          ? 'नमस्ते मुनीश गर्ग जी, मुझे हवेलिया इस्पात से कोटेशन चाहिए।'
+                          : 'Hello Munish Garg, I would like to request a quote from Havelia Ispat.',
                         company.contacts[0].whatsapp
                       )}
                       target="_blank"

@@ -677,5 +677,80 @@
       "en": ["PEB warehouse & factory under-deck roofing", "HVAC ducting & acoustic wall lining", "Cold storage & temperature-controlled rooms", "Commercial sheds & poultry farms"],
       "hi": ["पीईबी गोदाम व फैक्ट्री अंडर-डेक रूफिंग", "एचवीएसी डक्टिंग व साउंड इंसुलेशन", "कोल्ड स्टोरेज व तापमान-नियंत्रित कक्ष", "कमर्शियल शेड व पोल्ट्री फार्म"]
     }
+  },
+  {
+    "slug": "paver-blocks-readymade-walls",
+    "category": "precast-panels",
+    "badge": { "en": "Paver Blocks & Walls", "hi": "पेवर ब्लॉक व रेडीमेड वॉल" },
+    "image": "/images/paver-blocks-wall.jpg",
+    "featured": false,
+    "defaultUnit": "Pieces",
+    "calculatorType": "none",
+    "name": {
+      "en": "Paver Blocks & Readymade Wall Solutions",
+      "hi": "पेवर ब्लॉक व रेडीमेड बाउंड्री वॉल समाधान"
+    },
+    "shortDescription": {
+      "en": "Heavy-duty interlocking concrete paver blocks and factory-cast readymade precast boundary walls for fast site enclosures.",
+      "hi": "तेज़ व मजबूत निर्माण के लिए हेवी-ड्यूटी इंटरलॉकिंग पेवर ब्लॉक और फैक्ट्री-कास्ट रेडीमेड प्रीकास्ट बाउंड्री वॉल।"
+    },
+    "description": {
+      "en": "Complete external flooring and perimeter enclosure solutions combining high-strength interlocking concrete paver blocks (zigzag, I-shape, rectangular, and cobble) with rapid-install readymade precast concrete boundary walls, panels, and slotted posts. Ideal for factory yards, logistics parks, driveways, plots, schools, and residential townships.",
+      "hi": "फैक्ट्री यार्ड, लॉजिस्टिक्स पार्क, ड्राइववे, प्लॉट और आवासीय कॉलोनियों के लिए हाई-स्ट्रेंथ इंटरलॉकिंग कंक्रीट पेवर ब्लॉक (ज़िगज़ैग, आई-शेप, रेक्टेंगुलर) और तेज़ी से लगने वाली रेडीमेड प्रीकास्ट बाउंड्री वॉल पैनल व पोल का संपूर्ण समाधान।"
+    },
+    "brands": [],
+    "specs": [
+      { "label": { "en": "Paver Shapes", "hi": "पेवर आकार" }, "value": "Zigzag (Unipaver), I-Shape, Rectangular, Square, Cobble" },
+      { "label": { "en": "Thickness & Grade", "hi": "मोटाई व ग्रेड" }, "value": "60 mm, 80 mm, 100 mm | M30 / M40 / M50" },
+      { "label": { "en": "Boundary Wall Panels", "hi": "बाउंड्री वॉल पैनल" }, "value": "Precast RCC Slabs (50–75 mm) + Slotted H-Posts (6–12 ft)" },
+      { "label": { "en": "Supply Mode", "hi": "सप्लाई माध्यम" }, "value": "Direct trailer/truck dispatch across Pan India" }
+    ],
+    "applications": {
+      "en": ["Industrial parking, loading bays & factory yards", "Farmhouse, plot & warehouse boundary walls", "Driveways, footpaths & commercial plazas", "Rapid perimeter fencing for infra & solar sites"],
+      "hi": ["इंडस्ट्रियल पार्किंग, लोडिंग बे व फैक्ट्री यार्ड", "फार्महाउस, प्लॉट व गोदाम की बाउंड्री वॉल", "ड्राइववे, फुटपाथ व कमर्शियल प्लाज़ा", "इंफ्रा व सोलर साइट की तेज़ चारदीवारी"]
+    }
+  },
+  {
+    "slug": "cut-bend-tmt-stirrups-rings",
+    "category": "steel-tmt",
+    "badge": { "en": "Cut & Bend / Rings", "hi": "कट-बेंड व रिंग्स" },
+    "image": "/images/tmt-stirrups-cut-bend.jpg",
+    "secondaryImage": {
+      "src": "/images/rebar-cage-footing.jpg",
+      "alt": {
+        "en": "Readymade TMT column rebar cage and footing jali mat",
+        "hi": "रेडीमेड टीएमटी कॉलम रीबार केज व फुटिंग जाली"
+      },
+      "caption": {
+        "en": "Custom prefabricated column cages, footing mats (jali) & bent starter bars prepared as per project BBS drawings.",
+        "hi": "प्रोजेक्ट बीबीएस ड्राइंग के अनुसार तैयार कस्टम कॉलम केज, फुटिंग जाली व बेंडेड स्टार्टर बार।"
+      }
+    },
+    "featured": true,
+    "defaultUnit": "MT",
+    "calculatorType": "stirrup",
+    "name": {
+      "en": "Customized Length TMT Bars & Stirrups / Rings",
+      "hi": "कस्टमाइज़्ड लेंथ टीएमटी बार व स्टिरप्स / रिंग्स"
+    },
+    "shortDescription": {
+      "en": "Ready-to-tie cut-and-bend TMT steel bars, precision machine-bent stirrups/rings, column cages & footing mats per your BBS.",
+      "hi": "आपकी ड्राइंग व साइज़ के अनुसार मशीन से कटे व मुड़े टीएमटी सरिया, स्टिरप्स/रिंग्स, कॉलम केज और फुटिंग जाली।"
+    },
+    "description": {
+      "en": "Save site labor, electricity, storage space, and scrap wastage with factory-precision Cut & Bend TMT steel solutions. We cut straight bars to exact custom lengths and machine-bend stirrups (rings), L-bends, U-bends, cranks, chair bars, column cages, and footing mats (jali) directly from your Bar Bending Schedule (BBS) or site measurements.",
+      "hi": "फैक्ट्री में सटीक रूप से कटे और मुड़े (Cut & Bend) टीएमटी सरिया से साइट पर लेबर, बिजली, जगह और वेस्टेज की भारी बचत करें। आपकी बार बेंडिंग शेड्यूल (BBS) या नाप के अनुसार कस्टम लंबाई के सरिया, स्टिरप्स (रिंग्स), L/U-बेंड, क्रैंक, चेयर बार, कॉलम केज और फुटिंग जाली सीधे बांधने हेतु तैयार सप्लाई की जाती है।"
+    },
+    "brands": ["maithan-steel", "tata-tiscon", "jindal-steel-power", "jsw", "sail", "rathi", "kamdhenu"],
+    "specs": [
+      { "label": { "en": "Steel Grades & Sizes", "hi": "ग्रेड व साइज़" }, "value": "Fe 500D / Fe 550D | 6 mm to 40 mm (Custom Lengths)" },
+      { "label": { "en": "Stirrup / Ring Shapes", "hi": "रिंग / स्टिरप आकार" }, "value": "Rectangular, Square, Triangular, Circular, Diamond & Master Rings" },
+      { "label": { "en": "Custom Fabrication", "hi": "कस्टम फैब्रिकेशन" }, "value": "Cut-to-length bars, L/U-bends, Column Cages & Footing Jali (Mats)" },
+      { "label": { "en": "Key Advantage", "hi": "मुख्य लाभ" }, "value": "Zero scrap wastage, uniform 135° seismic hooks, faster RCC tying" }
+    ],
+    "applications": {
+      "en": ["RCC columns, plinth beams & lintel rings", "Isolated & raft footing mats (foundation jali)", "High-rise, factory & warehouse BBS packages", "Fast-track villas & commercial slab casting"],
+      "hi": ["आरसीसी कॉलम, प्लिंथ बीम व लिंटल रिंग्स", "फाउंडेशन फुटिंग जाली (मैट)", "फैक्ट्री, गोदाम व हाई-राइज़ BBS सप्लाई", "विला व कमर्शियल स्लैब का तेज़ निर्माण"]
+    }
   }
 ]

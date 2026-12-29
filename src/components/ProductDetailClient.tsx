@@ -97,6 +97,19 @@ export function ProductDetailClient({
                 className="aspect-[4/3] w-full object-cover"
               />
             </div>
+            {product.secondaryImage && (
+              <figure className="mt-4 overflow-hidden rounded-2xl border border-line bg-surface shadow-sm">
+                <img
+                  src={product.secondaryImage.src}
+                  alt={product.secondaryImage.alt[lang]}
+                  loading="lazy"
+                  className="aspect-[4/3] w-full object-cover"
+                />
+                <figcaption className="border-t border-line px-4 py-2.5 text-xs text-muted">
+                  {product.secondaryImage.caption[lang]}
+                </figcaption>
+              </figure>
+            )}
           </div>
 
           <div className="flex flex-col justify-center lg:col-span-6">
@@ -188,8 +201,40 @@ export function ProductDetailClient({
                 className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:underline"
               >
                 <Calculator className="h-4 w-4" />
-                {dict.productsPage.needWeightCalc}
+                {product.calculatorType === 'stirrup'
+                  ? lang === 'hi'
+                    ? 'स्टिरप / रिंग वज़न कैलकुलेटर खोलें (Cut & Bend)'
+                    : 'Estimate Ring Cut Length & Weight in Calculator'
+                  : dict.productsPage.needWeightCalc}
               </Link>
+            )}
+
+            {product.calculatorType === 'stirrup' && (
+              <div className="mt-4 rounded-xl border border-accent/35 bg-accent-soft/50 p-4">
+                <div className="text-xs font-bold uppercase tracking-wider text-accent">
+                  {lang === 'hi' ? 'कस्टम कट-बेंड / BBS कोटेशन' : 'Custom Cut & Bend / BBS Service'}
+                </div>
+                <p className="mt-1 text-xs leading-relaxed text-ink/85">
+                  {lang === 'hi'
+                    ? 'अपनी बार बेंडिंग शेड्यूल (BBS) ड्राइंग या रिंग साइज़ व मात्रा व्हाट्सऐप पर भेजें — हम फैक्ट्री से सटीक काटकर व मोड़कर सप्लाई करते हैं।'
+                    : 'Have a Bar Bending Schedule (BBS) or column/beam ring sizes? Share your drawing or dimensions on WhatsApp for ready-to-tie dispatch pricing.'}
+                </p>
+                <a
+                  href={buildWhatsAppUrl(
+                    lang === 'hi'
+                      ? 'नमस्ते हवेलिया इस्पात टीम, मुझे कस्टमाइज़्ड लेंथ टीएमटी बार / स्टिरप्स (रिंग्स) व कट-बेंड स्टील का कोटेशन चाहिए। मैं अपना साइज़ व BBS विवरण साझा कर रहा हूँ।'
+                      : 'Hello Havelia Ispat Team, I need a Cut & Bend quotation for customized length TMT bars / stirrups (rings). Sharing my sizes & BBS details shortly.'
+                  )}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex items-center gap-2 rounded-lg bg-[#1F9D55] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#198246]"
+                >
+                  <MessageCircle className="h-3.5 w-3.5" />
+                  {lang === 'hi'
+                    ? 'BBS / रिंग साइज़ व्हाट्सऐप पर भेजें'
+                    : 'Share BBS / Ring Sizes on WhatsApp'}
+                </a>
+              </div>
             )}
           </div>
         </div>

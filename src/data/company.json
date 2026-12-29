@@ -30,9 +30,9 @@
   "contacts": [
     {
       "id": "munish-garg",
-      "name": "Munish Raj Garg",
-      "nameHi": "मुनीश राज गर्ग",
-      "initials": "MRG",
+      "name": "Munish Garg",
+      "nameHi": "मुनीश गर्ग",
+      "initials": "MG",
       "role": {
         "en": "Chairman",
         "hi": "चेयरमैन (Chairman)"
@@ -87,7 +87,7 @@
       }
     },
     {
-      "value": "21",
+      "value": "23+",
       "label": {
         "en": "Core Product Lines",
         "hi": "मुख्य उत्पाद श्रेणियाँ"
