@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { Clock, ExternalLink, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { ExternalLink, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { LogoMark } from './LogoMark';
 import { company, locations } from '@/lib/data';
 import { buildWhatsAppUrl } from '@/lib/whatsapp';
@@ -41,10 +41,6 @@ export function Footer({ lang, dict }: { lang: Lang; dict: Dictionary }) {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/70">
               {dict.footer.aboutText}
             </p>
-            <div className="mt-5 flex items-center gap-2 text-xs text-white/70">
-              <Clock className="h-4 w-4 text-[#FF7A2F]" />
-              <span>{company.hours[lang]}</span>
-            </div>
           </div>
 
           {/* Quick Links */}

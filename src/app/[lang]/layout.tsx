@@ -40,7 +40,6 @@ export default async function LangLayout({
         postalCode: loc.postalCode,
         addressCountry: 'IN',
       },
-      openingHours: 'Mo-Sa 09:00-19:00',
       hasMap: loc.googleMapsUrl,
     })),
   };

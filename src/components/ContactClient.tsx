@@ -5,7 +5,6 @@ import Link from 'next/link';
 import {
   Building2,
   CheckCircle2,
-  Clock,
   ExternalLink,
   Mail,
   MapPin,
@@ -167,10 +166,6 @@ export function ContactClient({ lang, dict }: { lang: Lang; dict: Dictionary }) 
                 <p className="flex items-start gap-2 text-ink">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
                   <span>{loc.address[lang]}</span>
-                </p>
-                <p className="flex items-center gap-2">
-                  <Clock className="h-4 w-4 shrink-0 text-accent" />
-                  <span>{loc.hours[lang]}</span>
                 </p>
               </div>
 

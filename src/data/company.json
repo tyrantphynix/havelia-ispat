@@ -20,12 +20,12 @@
   "salesWhatsAppNumber": "919310155100",
   "gstNumber": "",
   "hours": {
-    "en": "Mon – Sat: 9:00 AM – 7:00 PM",
-    "hi": "सोमवार – शनिवार: सुबह 9:00 – शाम 7:00 बजे"
+    "en": "",
+    "hi": ""
   },
   "sundayHours": {
-    "en": "Sunday: Closed (Prior appointment for bulk dispatch)",
-    "hi": "रविवार: बंद (बल्क डिस्पैच केवल पूर्व सूचना पर)"
+    "en": "",
+    "hi": ""
   },
   "contacts": [
     {
