@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Lightbulb } from 'lucide-react';
 
 interface InfoTooltipProps {
@@ -16,8 +16,8 @@ interface InfoTooltipProps {
 }
 
 /**
- * Compact (i) hover/tap info card with scannable numbered steps,
- * subtle orange accent styling, and crisp readability in Light & Dark modes.
+ * Compact (i) hover/tap info card with viewport-aware fixed positioning so it
+ * never clips off the left or right screen edge on mobile or wrapped layouts.
  */
 export function InfoTooltip({
   title,
@@ -28,7 +28,45 @@ export function InfoTooltip({
   className = '',
 }: InfoTooltipProps) {
   const [open, setOpen] = useState(false);
+  const [coords, setCoords] = useState<{ top: number; left: number; width: number } | null>(
+    null
+  );
   const wrapRef = useRef<HTMLSpanElement>(null);
+  const btnRef = useRef<HTMLButtonElement>(null);
+  const tipRef = useRef<HTMLSpanElement>(null);
+
+  const updatePosition = useCallback(() => {
+    const btn = btnRef.current;
+    if (!btn || typeof window === 'undefined') return;
+    const rect = btn.getBoundingClientRect();
+    const vw = window.innerWidth;
+    const vh = window.innerHeight;
+    const margin = 12;
+    const desiredW = vw < 640 ? Math.min(320, vw - margin * 2) : 320;
+
+    let left: number;
+    if (align === 'right') {
+      left = rect.right - desiredW;
+    } else if (align === 'center') {
+      left = rect.left + rect.width / 2 - desiredW / 2;
+    } else {
+      left = rect.left;
+    }
+    left = Math.max(margin, Math.min(left, vw - desiredW - margin));
+
+    const estimatedH = tipRef.current?.offsetHeight || 220;
+    const spaceBelow = vh - rect.bottom - margin;
+    const top =
+      spaceBelow < estimatedH && rect.top > estimatedH + margin
+        ? Math.max(margin, rect.top - estimatedH - 10)
+        : Math.min(vh - margin - 40, rect.bottom + 10);
+
+    setCoords({ top, left, width: desiredW });
+  }, [align]);
+
+  useLayoutEffect(() => {
+    if (open) updatePosition();
+  }, [open, updatePosition]);
 
   useEffect(() => {
     if (!open) return;
@@ -40,22 +78,20 @@ export function InfoTooltip({
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(false);
     };
+    const onReposition = () => updatePosition();
     document.addEventListener('mousedown', onOutside);
     document.addEventListener('touchstart', onOutside);
     document.addEventListener('keydown', onKey);
+    window.addEventListener('resize', onReposition);
+    window.addEventListener('scroll', onReposition, true);
     return () => {
       document.removeEventListener('mousedown', onOutside);
       document.removeEventListener('touchstart', onOutside);
       document.removeEventListener('keydown', onKey);
+      window.removeEventListener('resize', onReposition);
+      window.removeEventListener('scroll', onReposition, true);
     };
-  }, [open]);
-
-  const posClass =
-    align === 'right'
-      ? 'right-0'
-      : align === 'center'
-        ? 'left-1/2 -translate-x-1/2'
-        : 'left-0';
+  }, [open, updatePosition]);
 
   return (
     <span
@@ -65,6 +101,7 @@ export function InfoTooltip({
       className={`relative inline-flex items-center align-middle ${className}`}
     >
       <button
+        ref={btnRef}
         type="button"
         onClick={(e) => {
           e.preventDefault();
@@ -84,8 +121,26 @@ export function InfoTooltip({
 
       {open && (
         <span
+          ref={tipRef}
           role="tooltip"
-          className={`absolute top-full z-50 mt-2.5 w-72 max-w-[calc(100vw-2rem)] overflow-hidden rounded-2xl border border-accent/30 bg-surface text-left font-sans text-xs font-normal normal-case tracking-normal text-ink shadow-2xl sm:w-80 ${posClass}`}
+          style={
+            coords
+              ? {
+                  position: 'fixed',
+                  top: coords.top,
+                  left: coords.left,
+                  width: coords.width,
+                  zIndex: 80,
+                }
+              : {
+                  position: 'fixed',
+                  top: -9999,
+                  left: -9999,
+                  width: 300,
+                  zIndex: 80,
+                }
+          }
+          className="overflow-hidden rounded-2xl border border-accent/30 bg-surface text-left font-sans text-xs font-normal normal-case tracking-normal text-ink shadow-2xl"
         >
           {/* Thin top orange accent bar */}
           <span

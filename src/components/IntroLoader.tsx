@@ -2,88 +2,177 @@
 
 import React, { useEffect, useState } from 'react';
 
-const FLAG_STRIPS = 12;
-
 /**
- * Pure CSS + exact Flag-Code-proportioned SVG Indian National Flag (Tiranga)
- * rendered only inside the IntroLoader with a dignified breeze-wave animation.
+ * Photorealistic dusk-lit Indian National Flag (Tiranga) for the IntroLoader sky.
+ * Uses subdued twilight-matched Flag Code colors, soft woven cloth folds, specular
+ * sunset highlights, and a gentle organic SVG cloth-displacement wave — zero harsh
+ * cartoon strips. Grounded on a tall brushed-steel flagpole rising behind the sky edge.
  */
-function WavingTiranga() {
+function RealisticDuskTiranga() {
   const spokes = Array.from({ length: 24 }, (_, i) => i * 15);
   return (
     <div
-      className="pointer-events-none absolute right-4 top-4 z-10 flex items-start gap-0 sm:right-8 sm:top-6"
+      className="pointer-events-none absolute right-3 top-3 z-10 select-none sm:right-8 sm:top-5 md:right-12 md:top-7"
       aria-label="Indian National Flag"
       role="img"
     >
-      {/* Subtle metallic flagpole with finial */}
-      <div className="flex flex-col items-center">
-        <span className="h-2.5 w-2.5 rounded-full bg-gradient-to-br from-[#FCD97E] via-[#D9A74A] to-[#8C641B] shadow-sm" />
-        <span className="h-20 w-[3px] rounded-b-full bg-gradient-to-b from-[#E5E7EB] via-[#9CA3AF] to-[#4B5563] sm:h-24" />
-      </div>
-
-      {/* 3:2 Tiranga cloth made of smoothly oscillating vertical slices */}
-      <div
-        className="relative mt-[6px] flex overflow-hidden rounded-r-[2px] shadow-[0_6px_18px_rgba(0,0,0,0.45)]"
-        style={{ width: 96, height: 64 }}
+      <svg
+        viewBox="0 0 240 230"
+        className="w-[126px] sm:w-[164px] md:w-[192px] overflow-visible"
+        aria-hidden="true"
       >
-        {Array.from({ length: FLAG_STRIPS }).map((_, idx) => {
-          const stripW = 96 / FLAG_STRIPS;
-          const xOffset = idx * stripW;
-          return (
-            <div
-              key={idx}
-              className="hi-flag-strip h-full shrink-0 overflow-hidden"
-              style={{
-                width: stripW + 0.6,
-                marginRight: -0.6,
-                animationDelay: `${idx * -0.11}s`,
-              }}
+        <defs>
+          {/* Ambient dusk-matched fabric tones (Flag Code accurate, naturally lit for evening sky) */}
+          <linearGradient id="tr-saffron" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#E68A32" />
+            <stop offset="32%" stopColor="#CC6D1F" />
+            <stop offset="56%" stopColor="#E08430" />
+            <stop offset="78%" stopColor="#A95414" />
+            <stop offset="100%" stopColor="#CA7226" />
+          </linearGradient>
+          <linearGradient id="tr-white" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#DDD8CF" />
+            <stop offset="32%" stopColor="#BFB9AF" />
+            <stop offset="56%" stopColor="#DBD5CC" />
+            <stop offset="78%" stopColor="#9A968E" />
+            <stop offset="100%" stopColor="#BDB8B0" />
+          </linearGradient>
+          <linearGradient id="tr-green" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#1D7A36" />
+            <stop offset="32%" stopColor="#135A26" />
+            <stop offset="56%" stopColor="#1C7233" />
+            <stop offset="78%" stopColor="#0D401B" />
+            <stop offset="100%" stopColor="#17642B" />
+          </linearGradient>
+
+          {/* Soft vertical cloth fold lighting (creases & highlights) */}
+          <linearGradient id="tr-folds" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stopColor="#000000" stopOpacity="0.24" />
+            <stop offset="14%" stopColor="#FFE0B8" stopOpacity="0.14" />
+            <stop offset="30%" stopColor="#000000" stopOpacity="0.28" />
+            <stop offset="48%" stopColor="#FFE8CC" stopOpacity="0.16" />
+            <stop offset="68%" stopColor="#000000" stopOpacity="0.32" />
+            <stop offset="84%" stopColor="#FFDDB5" stopOpacity="0.12" />
+            <stop offset="100%" stopColor="#000000" stopOpacity="0.22" />
+          </linearGradient>
+
+          {/* Subtle golden-hour backlight rim & ambient bottom shadow */}
+          <linearGradient id="tr-dusk" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stopColor="#FFD9A3" stopOpacity="0.18" />
+            <stop offset="22%" stopColor="#000000" stopOpacity="0" />
+            <stop offset="100%" stopColor="#05080F" stopOpacity="0.30" />
+          </linearGradient>
+
+          {/* Sleek dark anodized brushed-steel flagpole (horizontal + vertical fade) */}
+          <linearGradient id="tr-pole" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stopColor="#1F252E" />
+            <stop offset="35%" stopColor="#9AA3B2" />
+            <stop offset="65%" stopColor="#4B5565" />
+            <stop offset="100%" stopColor="#12161D" />
+          </linearGradient>
+          <linearGradient id="tr-pole-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stopColor="#FFFFFF" stopOpacity="1" />
+            <stop offset="65%" stopColor="#FFFFFF" stopOpacity="0.88" />
+            <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
+          </linearGradient>
+          <mask id="tr-pole-mask">
+            <rect x="28" y="8" width="16" height="225" fill="url(#tr-pole-fade)" />
+          </mask>
+
+          {/* Subtle brass finial */}
+          <radialGradient id="tr-finial" cx="35%" cy="32%" r="65%">
+            <stop offset="0%" stopColor="#E6C687" />
+            <stop offset="55%" stopColor="#9E793B" />
+            <stop offset="100%" stopColor="#3E2D12" />
+          </radialGradient>
+
+          {/* Soft cotton fabric grain + smooth gentle wind wave */}
+          <filter id="tr-cloth-wave" x="-12%" y="-18%" width="128%" height="140%">
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.012 0.032"
+              numOctaves="2"
+              seed="7"
+              result="waveNoise"
             >
-              <svg
-                viewBox="0 0 90 60"
-                width={96}
-                height={64}
-                style={{ transform: `translateX(-${xOffset}px)` }}
-                className="block max-w-none"
-                aria-hidden="true"
-              >
-                {/* Exact Flag Code bands: India Saffron / White / India Green */}
-                <rect x="0" y="0" width="90" height="20" fill="#FF9933" />
-                <rect x="0" y="20" width="90" height="20" fill="#FFFFFF" />
-                <rect x="0" y="40" width="90" height="20" fill="#138808" />
+              <animate
+                attributeName="baseFrequency"
+                values="0.011 0.028; 0.015 0.038; 0.011 0.028"
+                dur="4.4s"
+                repeatCount="indefinite"
+              />
+            </feTurbulence>
+            <feDisplacementMap
+              in="SourceGraphic"
+              in2="waveNoise"
+              scale="6.5"
+              xChannelSelector="R"
+              yChannelSelector="G"
+              result="rippled"
+            />
+            <feDropShadow dx="0" dy="8" stdDeviation="8" floodColor="#02050A" floodOpacity="0.55" />
+          </filter>
 
-                {/* 24-spoke Navy Blue Ashoka Chakra centered in white band */}
-                <g transform="translate(45, 30)">
-                  <circle cx="0" cy="0" r="8.2" fill="none" stroke="#000080" strokeWidth="1.25" />
-                  <circle cx="0" cy="0" r="1.45" fill="#000080" />
-                  {spokes.map((deg) => (
-                    <line
-                      key={deg}
-                      x1="0"
-                      y1="0"
-                      x2="0"
-                      y2="-7.8"
-                      stroke="#000080"
-                      strokeWidth="0.6"
-                      transform={`rotate(${deg})`}
-                    />
-                  ))}
-                </g>
+          {/* Exact gentle breeze-curved 3:2 flag silhouette clip */}
+          <clipPath id="tr-shape">
+            <path d="M 38 22 C 74 14, 108 28, 146 21 C 176 15, 200 22, 218 18 L 218 106 C 198 111, 174 103, 146 109 C 108 117, 74 102, 38 110 Z" />
+          </clipPath>
+        </defs>
 
-                {/* Subtle cloth fold sheen */}
-                <rect
-                  x={idx * (90 / FLAG_STRIPS)}
-                  y="0"
-                  width={90 / FLAG_STRIPS + 0.5}
-                  height="60"
-                  fill={idx % 2 === 0 ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)'}
+        {/* Tall atmospheric flagpole fading smoothly into the twilight sky */}
+        <g mask="url(#tr-pole-mask)">
+          <rect
+            x="33.8"
+            y="14"
+            width="4.4"
+            height="215"
+            rx="1.8"
+            fill="url(#tr-pole)"
+          />
+        </g>
+        <circle cx="36" cy="11.5" r="4.8" fill="url(#tr-finial)" />
+        <rect x="32.6" y="15.5" width="6.8" height="2.4" rx="1" fill="#8C6A2E" />
+
+        {/* Subtle halyard rope along pole */}
+        <path
+          d="M 38.5 22 Q 39.2 66 38.5 110"
+          fill="none"
+          stroke="rgba(220,224,232,0.35)"
+          strokeWidth="0.9"
+        />
+
+        {/* Realistic waving cloth body with dusk lighting & crease shading */}
+        <g filter="url(#tr-cloth-wave)" className="hi-realistic-flag">
+          <g clipPath="url(#tr-shape)">
+            {/* Three dusk-lit cotton bands */}
+            <rect x="34" y="10" width="190" height="40" fill="url(#tr-saffron)" />
+            <rect x="34" y="50" width="190" height="30" fill="url(#tr-white)" />
+            <rect x="34" y="80" width="190" height="42" fill="url(#tr-green)" />
+
+            {/* Authentic 24-spoke Navy Blue Ashoka Chakra blended into fabric tone */}
+            <g transform="translate(128, 65) skewY(-3) scale(0.95, 1)" opacity="0.92">
+              <circle cx="0" cy="0" r="11.2" fill="none" stroke="#101D54" strokeWidth="1.7" />
+              <circle cx="0" cy="0" r="2.0" fill="#101D54" />
+              {spokes.map((deg) => (
+                <line
+                  key={deg}
+                  x1="0"
+                  y1="0"
+                  x2="0"
+                  y2="-10.8"
+                  stroke="#101D54"
+                  strokeWidth="0.82"
+                  transform={`rotate(${deg})`}
                 />
-              </svg>
-            </div>
-          );
-        })}
-      </div>
+              ))}
+            </g>
+
+            {/* Realistic cloth crease folds & golden-hour dusk tint */}
+            <rect x="34" y="10" width="190" height="114" fill="url(#tr-folds)" />
+            <rect x="34" y="10" width="190" height="114" fill="url(#tr-dusk)" />
+          </g>
+        </g>
+      </svg>
     </div>
   );
 }
@@ -91,7 +180,7 @@ function WavingTiranga() {
 /**
  * Intro loader featuring:
  * - Real Reliance MET City (Jhajjar) warehouse backdrop
- * - Dignified waving Tiranga in the top-right corner (loader only)
+ * - Dusk-lit realistic waving Tiranga blended into the twilight sky (loader only)
  * - Transparent Havelia Ispat logo (no spinning rings) + full company name
  */
 export function IntroLoader() {
@@ -148,14 +237,11 @@ export function IntroLoader() {
         aria-hidden="true"
       />
 
-      {/* Waving Indian National Flag — Loader only */}
-      <WavingTiranga />
+      {/* Realistic dusk-lit waving Indian National Flag — Loader only */}
+      <RealisticDuskTiranga />
 
       {/* Subtle warm radial glow behind logo */}
-      <div
-        className="pointer-events-none relative h-0 w-0"
-        aria-hidden="true"
-      >
+      <div className="pointer-events-none relative h-0 w-0" aria-hidden="true">
         <div className="absolute -left-40 -top-12 h-80 w-80 rounded-full bg-[#FF7A2F]/22 blur-3xl sm:-left-48 sm:h-96 sm:w-96" />
       </div>
 

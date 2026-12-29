@@ -6,12 +6,14 @@
     "group": "steel-tmt",
     "origin": "India",
     "accent": "#C93326",
-    "logoSrc": "/images/brands/maithan-steel.png",
+    "logoSrc": "/images/brands/maithan-steel.svg",
     "summary": {
       "en": "High-ductility TMT reinforcement steel for residential and industrial RCC works.",
       "hi": "रेजिडेंशियल और इंडस्ट्रियल आरसीसी निर्माण के लिए डक्टाइल टीएमटी बार।"
     },
-    "productSlugs": ["tmt-steel-bars"]
+    "productSlugs": [
+      "tmt-steel-bars"
+    ]
   },
   {
     "id": "jindal-steel-power",
@@ -20,12 +22,17 @@
     "group": "steel-tmt",
     "origin": "India",
     "accent": "#C4551A",
-    "logoSrc": "/images/brands/jindal-steel-power.png",
+    "logoSrc": "/images/brands/jindal-steel-power.svg",
     "summary": {
       "en": "Structural beams, rails, plates, and high-strength TMT steel bars.",
       "hi": "स्ट्रक्चरल बीम, प्लेट और हाई-स्ट्रेंथ टीएमटी स्टील बार।"
     },
-    "productSlugs": ["tmt-steel-bars", "steel-sections-angles", "structural-channels", "steel-plates-sheets"]
+    "productSlugs": [
+      "tmt-steel-bars",
+      "steel-sections-angles",
+      "structural-channels",
+      "steel-plates-sheets"
+    ]
   },
   {
     "id": "jsw",
@@ -34,12 +41,18 @@
     "group": "steel-tmt",
     "origin": "India",
     "accent": "#1E5AA8",
-    "logoSrc": "/images/brands/jsw.png",
+    "logoSrc": "/images/brands/jsw.svg",
     "summary": {
       "en": "Hot-rolled & cold-rolled coils, sheets, colour roofing, and TMT bars.",
       "hi": "एचआर/सीआर कॉइल, शीट्स, कलर रूफिंग और टीएमटी बार।"
     },
-    "productSlugs": ["steel-coils", "steel-plates-sheets", "colour-roofing-sheets", "tmt-steel-bars", "chequered-plates"]
+    "productSlugs": [
+      "steel-coils",
+      "steel-plates-sheets",
+      "colour-roofing-sheets",
+      "tmt-steel-bars",
+      "chequered-plates"
+    ]
   },
   {
     "id": "sail",
@@ -48,13 +61,19 @@
     "group": "steel-tmt",
     "origin": "India",
     "accent": "#1B4A82",
-    "logoSrc": "/images/brands/sail.png",
+    "logoSrc": "/images/brands/sail.svg",
     "logoScale": "lg",
     "summary": {
       "en": "Trusted government-enterprise structural steel, plates, channels, and angles.",
       "hi": "विश्वसनीय स्ट्रक्चरल स्टील, प्लेट, चैनल और एंगल।"
     },
-    "productSlugs": ["steel-sections-angles", "structural-channels", "steel-plates-sheets", "chequered-plates", "tmt-steel-bars"]
+    "productSlugs": [
+      "steel-sections-angles",
+      "structural-channels",
+      "steel-plates-sheets",
+      "chequered-plates",
+      "tmt-steel-bars"
+    ]
   },
   {
     "id": "rathi",
@@ -63,13 +82,16 @@
     "group": "steel-tmt",
     "origin": "India",
     "accent": "#B32B2B",
-    "logoSrc": "/images/brands/rathi.png",
+    "logoSrc": "/images/brands/rathi.svg",
     "logoScale": "xl",
     "summary": {
       "en": "Precision TMT bars and rebars known across North India for consistency.",
       "hi": "उत्तर भारत में प्रसिद्ध उच्च गुणवत्ता वाले टीएमटी सरिया।"
     },
-    "productSlugs": ["tmt-steel-bars", "steel-stock-sections"]
+    "productSlugs": [
+      "tmt-steel-bars",
+      "steel-stock-sections"
+    ]
   },
   {
     "id": "tata-tiscon",
@@ -84,7 +106,9 @@
       "en": "Super-ductile TMT rebars engineered for seismic resilience and superior bond strength.",
       "hi": "भूकंप-रोधी और बेहतर ग्रिप वाले सुपर डक्टाइल टीएमटी सरिया।"
     },
-    "productSlugs": ["tmt-steel-bars"]
+    "productSlugs": [
+      "tmt-steel-bars"
+    ]
   },
   {
     "id": "kamdhenu",
@@ -93,13 +117,15 @@
     "group": "steel-tmt",
     "origin": "India",
     "accent": "#E11B22",
-    "logoSrc": "/images/brands/kamdhenu.png",
+    "logoSrc": "/images/brands/kamdhenu.svg",
     "logoScale": "xl",
     "summary": {
       "en": "High-strength earthquake-resistant TMT steel bars trusted across India.",
       "hi": "देश भर में विश्वसनीय हाई-स्ट्रेंथ व भूकंप-रोधी कामधेनु टीएमटी सरिया।"
     },
-    "productSlugs": ["tmt-steel-bars"]
+    "productSlugs": [
+      "tmt-steel-bars"
+    ]
   },
   {
     "id": "jindal-hissar",
@@ -108,12 +134,15 @@
     "group": "pipes-structural",
     "origin": "India",
     "accent": "#CC2929",
-    "logoSrc": "/images/brands/jindal-hissar.png",
+    "logoSrc": "/images/brands/jindal-hissar.svg",
     "summary": {
       "en": "Renowned mild steel, galvanized pipes, and industrial tubular sections.",
       "hi": "प्रसिद्ध एमएस, जीआई पाइप और इंडस्ट्रियल ट्यूबलर सेक्शन।"
     },
-    "productSlugs": ["pipes-tubes", "steel-stock-sections"]
+    "productSlugs": [
+      "pipes-tubes",
+      "steel-stock-sections"
+    ]
   },
   {
     "id": "apl-apollo",
@@ -122,12 +151,16 @@
     "group": "pipes-structural",
     "origin": "India",
     "accent": "#0C9AB3",
-    "logoSrc": "/images/brands/apl-apollo.png",
+    "logoSrc": "/images/brands/apl-apollo.svg",
     "summary": {
       "en": "Structural steel tubes (SHS/RHS/CHS) and pre-galvanized pipes for PEB & fabrication.",
       "hi": "पीईबी और फैब्रिकेशन के लिए एसएचएस/आरएचएस/सीएचएस पाइप और ट्यूब।"
     },
-    "productSlugs": ["pipes-tubes", "profile-sheets", "metal-roofing-sheets"]
+    "productSlugs": [
+      "pipes-tubes",
+      "profile-sheets",
+      "metal-roofing-sheets"
+    ]
   },
   {
     "id": "tata-structura",
@@ -136,12 +169,16 @@
     "group": "pipes-structural",
     "origin": "India",
     "accent": "#2E4A7D",
-    "logoSrc": "/images/brands/tata-structura.png",
+    "logoSrc": "/images/brands/tata-structura.svg",
     "summary": {
       "en": "High-yield hollow structural sections built for warehouses, canopies, and modern sheds.",
       "hi": "गोदाम, कैनोपी और आधुनिक शेड के लिए उच्च-क्षमता वाले हॉलो सेक्शन।"
     },
-    "productSlugs": ["pipes-tubes", "steel-sections-angles", "structural-channels"]
+    "productSlugs": [
+      "pipes-tubes",
+      "steel-sections-angles",
+      "structural-channels"
+    ]
   },
   {
     "id": "ultratech",
@@ -150,13 +187,17 @@
     "group": "cement",
     "origin": "India",
     "accent": "#C98D00",
-    "logoSrc": "/images/brands/ultratech.png",
+    "logoSrc": "/images/brands/ultratech.svg",
     "logoScale": "lg",
     "summary": {
       "en": "India's flagship OPC/PPC cement for structural concreting, plaster, and industrial floors.",
       "hi": "स्ट्रक्चरल कंक्रीट, प्लास्टर और इंडस्ट्रियल फ्लोरिंग के लिए प्रमुख सीमेंट।"
     },
-    "productSlugs": ["cement-building-materials", "waterproofing-solutions", "aac-blocks"]
+    "productSlugs": [
+      "cement-building-materials",
+      "waterproofing-solutions",
+      "aac-blocks"
+    ]
   },
   {
     "id": "ambuja-cement",
@@ -171,7 +212,9 @@
       "en": "High compressive strength cement designed for durable foundations and slabs.",
       "hi": "मजबूत नींव और स्लैब के लिए उच्च क्षमता वाला सीमेंट।"
     },
-    "productSlugs": ["cement-building-materials"]
+    "productSlugs": [
+      "cement-building-materials"
+    ]
   },
   {
     "id": "bangur-cement",
@@ -180,13 +223,15 @@
     "group": "cement",
     "origin": "India",
     "accent": "#F26522",
-    "logoSrc": "/images/brands/bangur-cement.png",
+    "logoSrc": "/images/brands/bangur-cement.svg",
     "logoScale": "lg",
     "summary": {
       "en": "Reliable OPC/PPC cement from Shree Cement delivering consistent strength and finish.",
       "hi": "श्री सीमेंट का भरोसेमंद बांगड़ सीमेंट — निरंतर मजबूती और उत्कृष्ट फिनिश।"
     },
-    "productSlugs": ["cement-building-materials"]
+    "productSlugs": [
+      "cement-building-materials"
+    ]
   },
   {
     "id": "jk-lakshmi",
@@ -195,13 +240,15 @@
     "group": "cement",
     "origin": "India",
     "accent": "#A61E22",
-    "logoSrc": "/images/brands/jk-lakshmi.png",
+    "logoSrc": "/images/brands/jk-lakshmi.svg",
     "logoScale": "xl",
     "summary": {
       "en": "Reliable OPC and PPC grades trusted for consistent setting and finish quality.",
       "hi": "निरंतर सेटिंग और उत्कृष्ट फिनिश के लिए भरोसेमंद ओपीसी/पीपीसी सीमेंट।"
     },
-    "productSlugs": ["cement-building-materials"]
+    "productSlugs": [
+      "cement-building-materials"
+    ]
   },
   {
     "id": "jk-super-strong",
@@ -210,12 +257,14 @@
     "group": "cement",
     "origin": "India",
     "accent": "#C41E22",
-    "logoSrc": "/images/brands/jk-super-strong.png",
+    "logoSrc": "/images/brands/jk-super-strong.svg",
     "summary": {
       "en": "High-early-strength cement suited for rapid commercial and heavy civil work.",
       "hi": "तेज कमर्शियल और हेवी सिविल निर्माण के लिए हाई-स्ट्रेंथ सीमेंट।"
     },
-    "productSlugs": ["cement-building-materials"]
+    "productSlugs": [
+      "cement-building-materials"
+    ]
   },
   {
     "id": "jsw-cement",
@@ -224,12 +273,14 @@
     "group": "cement",
     "origin": "India",
     "accent": "#1B569D",
-    "logoSrc": "/images/brands/jsw-cement.png",
+    "logoSrc": "/images/brands/jsw-cement.svg",
     "summary": {
       "en": "Eco-efficient green slag cement engineered for long-term corrosion resistance.",
       "hi": "दीर्घकालिक मजबूती और जंग-रोधी क्षमता के लिए ग्रीन स्लैग सीमेंट।"
     },
-    "productSlugs": ["cement-building-materials"]
+    "productSlugs": [
+      "cement-building-materials"
+    ]
   },
   {
     "id": "everest",
@@ -238,13 +289,15 @@
     "group": "boards-panels",
     "origin": "India",
     "accent": "#E31E24",
-    "logoSrc": "/images/brands/everest.png",
+    "logoSrc": "/images/brands/everest.svg",
     "logoScale": "lg",
     "summary": {
       "en": "Fiber cement boards, Rapicon prefab wall panels, and modern dry-wall building solutions.",
       "hi": "फाइबर सीमेंट बोर्ड, रैपिकॉन प्रीफैब वॉल पैनल और आधुनिक ड्राई-वॉल समाधान।"
     },
-    "productSlugs": ["fiber-cement-boards-rapicon-panels"]
+    "productSlugs": [
+      "fiber-cement-boards-rapicon-panels"
+    ]
   },
   {
     "id": "hil",
@@ -259,7 +312,10 @@
       "en": "Birla Aerocon (HIL / BirlaNu) fiber cement boards, wall panels, and lightweight AAC blocks.",
       "hi": "बिरला एयरोकॉन (HIL) फाइबर सीमेंट बोर्ड, वॉल पैनल और हल्के एएसी ब्लॉक।"
     },
-    "productSlugs": ["fiber-cement-boards-rapicon-panels", "aac-blocks"]
+    "productSlugs": [
+      "fiber-cement-boards-rapicon-panels",
+      "aac-blocks"
+    ]
   },
   {
     "id": "magicrete",
@@ -274,7 +330,9 @@
       "en": "Leading AAC blocks, block-joining mortar, ready-mix plaster, and modern green walling solutions.",
       "hi": "प्रमुख एएसी ब्लॉक, ब्लॉक-जॉइनिंग मोर्टार, रेडी-मिक्स प्लास्टर और आधुनिक वॉलिंग समाधान।"
     },
-    "productSlugs": ["aac-blocks"]
+    "productSlugs": [
+      "aac-blocks"
+    ]
   },
   {
     "id": "dr-fixit",
@@ -289,7 +347,9 @@
       "en": "Complete waterproofing coatings, damp-proof compounds, and concrete admixtures.",
       "hi": "संपूर्ण वॉटरप्रूफिंग कोटिंग, डैम्प-प्रूफ और कंक्रीट एडमिक्सचर।"
     },
-    "productSlugs": ["waterproofing-solutions"]
+    "productSlugs": [
+      "waterproofing-solutions"
+    ]
   },
   {
     "id": "fosroc",
@@ -298,11 +358,13 @@
     "group": "waterproofing",
     "origin": "India",
     "accent": "#C62828",
-    "logoSrc": "/images/brands/fosroc.png",
+    "logoSrc": "/images/brands/fosroc.svg",
     "summary": {
       "en": "Industrial construction chemicals, non-shrink grouts, sealants, and repair mortars.",
       "hi": "इंडस्ट्रियल कंस्ट्रक्शन केमिकल, ग्राउट, सीलेंट और रिपेयर मोर्टार।"
     },
-    "productSlugs": ["waterproofing-solutions"]
+    "productSlugs": [
+      "waterproofing-solutions"
+    ]
   }
 ]
