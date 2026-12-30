@@ -41,6 +41,10 @@ export interface Product {
   extraBrands?: ExtraBrand[];
   specs: ProductSpec[];
   applications: { en: string[]; hi: string[] };
+  highlights?: {
+    title: { en: string; hi: string };
+    items: { en: string[]; hi: string[] };
+  };
 }
 
 export interface Brand {

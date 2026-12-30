@@ -738,16 +738,54 @@
       "hi": "आपकी ड्राइंग व साइज़ के अनुसार मशीन से कटे व मुड़े टीएमटी सरिया, स्टिरप्स/रिंग्स, कॉलम केज और फुटिंग जाली।"
     },
     "description": {
-      "en": "Save site labor, electricity, storage space, and scrap wastage with factory-precision Cut & Bend TMT steel solutions. We cut straight bars to exact custom lengths and machine-bend stirrups (rings), L-bends, U-bends, cranks, chair bars, column cages, and footing mats (jali) directly from your Bar Bending Schedule (BBS) or site measurements.",
-      "hi": "फैक्ट्री में सटीक रूप से कटे और मुड़े (Cut & Bend) टीएमटी सरिया से साइट पर लेबर, बिजली, जगह और वेस्टेज की भारी बचत करें। आपकी बार बेंडिंग शेड्यूल (BBS) या नाप के अनुसार कस्टम लंबाई के सरिया, स्टिरप्स (रिंग्स), L/U-बेंड, क्रैंक, चेयर बार, कॉलम केज और फुटिंग जाली सीधे बांधने हेतु तैयार सप्लाई की जाती है।"
+      "en": "While TMT rebars are supplied in standard 12-meter lengths, nearly 90% of reinforcement steel is actually used in cut & bend form. Traditional on-site cutting causes steel wastage, cost overruns, labour dependency, space constraints, inconsistent quality, and project delays. We offer factory-processed Cut & Bend TMT bars, stirrups (rings), L/U-bends, cranks, chair bars, column cages, and footing mats (jali) — manufactured with automated machinery and advanced optimization systems strictly as per your approved Bar Bending Schedule (BBS) and delivered ready for direct installation in primary brands including Maithan Steel, Tata Tiscon, Jindal Steel & Power, JSW, SAIL, Rathi, Kamdhenu, and RINL / VSP (Vizag Steel).",
+      "hi": "हालाँकि टीएमटी सरिया मानक 12 मीटर की लंबाई में आता है, लेकिन लगभग 90% रीइंफोर्समेंट स्टील का उपयोग कट एवं बेंड रूप में होता है। साइट पर पारंपरिक कटाई से वेस्टेज, अतिरिक्त लागत, लेबर निर्भरता, जगह की कमी और प्रोजेक्ट देरी होती है। हम आपकी स्वीकृत बार बेंडिंग शेड्यूल (BBS) के अनुसार ऑटोमेटेड मशीनरी और आधुनिक ऑप्टिमाइज़ेशन सिस्टम से तैयार फैक्ट्री-प्रोसेस्ड कट-बेंड टीएमटी सरिया, स्टिरप्स/रिंग्स, L/U-बेंड, कॉलम केज और फुटिंग जाली सीधे लगाने हेतु तैयार सप्लाई करते हैं — मैथन, टाटा टिस्कॉन, जिंदल, जेएसडब्ल्यू, सेल, राठी, कामधेनु और आरआईएनएल / वीएसपी (RINL / VSP — विज़ाग स्टील) जैसे प्रमुख ब्रांडों में उपलब्ध।"
     },
     "brands": ["maithan-steel", "tata-tiscon", "jindal-steel-power", "jsw", "sail", "rathi", "kamdhenu"],
+    "extraBrands": [
+      {
+        "name": "RINL / VSP (Vizag Steel)",
+        "accent": "#1E4B8F",
+        "note": {
+          "en": "Visakhapatnam Steel Plant • Cut & Bend TMT",
+          "hi": "विशाखापत्तनम स्टील प्लांट • कट-बेंड टीएमटी"
+        }
+      }
+    ],
     "specs": [
       { "label": { "en": "Steel Grades & Sizes", "hi": "ग्रेड व साइज़" }, "value": "Fe 500D / Fe 550D | 6 mm to 40 mm (Custom Lengths)" },
+      { "label": { "en": "Processing", "hi": "प्रोसेसिंग" }, "value": "Automated Cut & Bend Machinery with BBS Optimization" },
       { "label": { "en": "Stirrup / Ring Shapes", "hi": "रिंग / स्टिरप आकार" }, "value": "Rectangular, Square, Triangular, Circular, Diamond & Master Rings" },
       { "label": { "en": "Custom Fabrication", "hi": "कस्टम फैब्रिकेशन" }, "value": "Cut-to-length bars, L/U-bends, Column Cages & Footing Jali (Mats)" },
-      { "label": { "en": "Key Advantage", "hi": "मुख्य लाभ" }, "value": "Zero scrap wastage, uniform 135° seismic hooks, faster RCC tying" }
+      { "label": { "en": "Primary Brands", "hi": "प्रमुख ब्रांड" }, "value": "Maithan, Tata Tiscon, Jindal, JSW, SAIL, Rathi, Kamdhenu & RINL / VSP" },
+      { "label": { "en": "Key Advantage", "hi": "मुख्य लाभ" }, "value": "Zero scrap & pilferage, uniform 135° seismic hooks, 5–15% cost savings" }
     ],
+    "highlights": {
+      "title": {
+        "en": "Why Cut & Bend TMT",
+        "hi": "कट एवं बेंड टीएमटी क्यों चुनें"
+      },
+      "items": {
+        "en": [
+          "BBS-Based Precision — exact lengths & bends per approved structural drawings",
+          "Zero Steel Wastage & Pilferage at site",
+          "Faster Site Execution — delivered tagged & ready for direct installation",
+          "Reduced Labour Dependency & on-site cutting equipment",
+          "Space & Working Capital Savings across tight urban & industrial sites",
+          "Better Project Control with consistent quality & predictable schedules",
+          "Savings up to 5–15% on Total Steel Cost"
+        ],
+        "hi": [
+          "BBS-आधारित सटीकता — स्वीकृत ड्राइंग के अनुसार सटीक लंबाई व मोड़",
+          "साइट पर स्टील वेस्टेज और चोरी (Pilferage) से पूर्ण मुक्ति",
+          "तेज़ प्रोजेक्ट निष्पादन — सीधे बांधने हेतु टैग व तैयार डिलीवरी",
+          "कम लेबर निर्भरता और साइट कटिंग मशीनों की बचत",
+          "जगह और वर्किंग कैपिटल की उल्लेखनीय बचत",
+          "एकसमान गुणवत्ता और समयबद्ध सप्लाई के साथ बेहतर प्रोजेक्ट कंट्रोल",
+          "कुल स्टील लागत पर 5–15% तक की बचत"
+        ]
+      }
+    },
     "applications": {
       "en": ["RCC columns, plinth beams & lintel rings", "Isolated & raft footing mats (foundation jali)", "High-rise, factory & warehouse BBS packages", "Fast-track villas & commercial slab casting"],
       "hi": ["आरसीसी कॉलम, प्लिंथ बीम व लिंटल रिंग्स", "फाउंडेशन फुटिंग जाली (मैट)", "फैक्ट्री, गोदाम व हाई-राइज़ BBS सप्लाई", "विला व कमर्शियल स्लैब का तेज़ निर्माण"]

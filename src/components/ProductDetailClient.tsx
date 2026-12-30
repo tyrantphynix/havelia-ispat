@@ -280,6 +280,35 @@ export function ProductDetailClient({
           </div>
         </div>
 
+        {/* Optional Highlights Checklist (e.g. Why Cut & Bend TMT) */}
+        {product.highlights && (
+          <div className="mt-10 overflow-hidden rounded-2xl border border-accent/35 bg-surface p-6 sm:p-8">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="font-display text-2xl font-bold uppercase text-ink sm:text-3xl">
+                {product.highlights.title[lang]}
+              </h2>
+              <span className="rounded-full bg-accent-soft px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-accent">
+                {lang === 'hi' ? '5–15% तक लागत बचत' : 'Up to 5–15% Cost Savings'}
+              </span>
+            </div>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {product.highlights.items[lang].map((item, idx) => (
+                <li
+                  key={item}
+                  className={`flex items-start gap-3 rounded-xl border border-line bg-canvas px-4 py-3.5 text-sm font-semibold text-ink ${
+                    idx === product.highlights!.items[lang].length - 1
+                      ? 'border-accent/40 bg-accent-soft/45 sm:col-span-2 lg:col-span-3'
+                      : ''
+                  }`}
+                >
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         {/* Available Brands */}
         {(productBrands.length > 0 || (product.extraBrands && product.extraBrands.length > 0)) && (
           <div className="mt-12">
